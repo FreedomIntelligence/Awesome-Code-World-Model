@@ -3,28 +3,39 @@
 # Code World Models
 
 <p>
-  An open research hub for Code World Models —<br>
-  curated literature, forthcoming survey, benchmarks, and post-trained models.<br>
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
+  An open research hub for <strong>Code World Models</strong> · <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p>
+  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-5b7c99?style=for-the-badge&labelColor=3b4452" alt="01 Survey &amp; Atlas — Live Hub"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/02_Benchmarks-In_Progress-8c82a3?style=for-the-badge&labelColor=3b4452" alt="02 Benchmarks — In Progress"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/03_Open_Models-In_Progress-7b9a8d?style=for-the-badge&labelColor=3b4452" alt="03 Open Models — In Progress"></a>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-234-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#motivation) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-234-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
 </div>
 
 <a id="motivation"></a>
-## Overview
-
-As coding agents become increasingly capable of generating, executing, and refining complex programs, **code** is emerging as a principled substrate for world modeling. Beyond predicting pixels, code world models provide **explicit dynamics, persistent state, and programmable interaction**—offering a complementary path toward controllable, editable, and verifiable worlds.
-
+<a id="research-series"></a>
 <a id="upcoming-releases"></a>
-As part of our ongoing research effort, we plan to release a series of open resources on Code World Models—including a comprehensive **survey**, **benchmarks** for executable dynamics and renderable worlds, and **post-training recipes and open models**.
+## Our Series of Work
 
-> **Contribute & Collaborate:** PRs, paper suggestions, and research collaborations are warmly welcome. Contact [@YihDu](https://github.com/YihDu) and [@MichaelCao0](https://github.com/MichaelCao0), or open an issue on [GitHub](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/issues).
+As coding agents become increasingly capable of writing, executing, and refining complex programs, **code** is emerging as a principled substrate for world modeling—providing **explicit dynamics, persistent state, and programmable interaction** beyond pixel prediction.
+
+Follow our ongoing series of open works on **Code World Models**:
+
+| Work | Focus | Status |
+|---|---|---|
+| **01&nbsp;·&nbsp;Survey** | L0–L4 transition paradigm taxonomy, observation contracts, evaluation obligations, and curated literature. | [Interactive&nbsp;Hub&nbsp;↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/)<br>Survey&nbsp;PDF&nbsp;*(coming&nbsp;soon)* |
+| **02&nbsp;·&nbsp;Benchmarks** | Standardized evaluation for executable dynamics, state fidelity, and renderable world simulation. | `In Progress` |
+| **03&nbsp;·&nbsp;Open&nbsp;Models** | Open modeling methods, post-training recipes, and executable world model checkpoints. | `In Progress` |
+
+> **Collaborate & Contribute:** We welcome paper recommendations, PRs, and research collaborations. Contact [@YihDu](https://github.com/YihDu) and [@MichaelCao0](https://github.com/MichaelCao0), or open an issue on [GitHub](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/issues).
 
 <a id="contents"></a>
 <a id="taxonomy"></a>

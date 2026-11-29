@@ -365,7 +365,7 @@ def badge_row(data, survey_links):
          'Survey PDF', survey_links['arxiv_url'])
         if survey_links['arxiv_url'] else
         ('https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568',
-         'Survey PDF coming soon', '#motivation')
+         'Survey PDF coming soon', '#research-series')
     )
     items = [
         (f"https://img.shields.io/badge/Papers-{len(data['papers'])}-6c8ba8?style=flat-square&labelColor=4a5568", 'Papers', '#paper-collection'),

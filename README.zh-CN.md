@@ -3,28 +3,39 @@
 # Code World Models
 
 <p>
-  代码世界模型开放研究主页 —<br>
-  精选文献、即将发布的综述、评测基准与后训练模型。<br>
-  <a href="README.md">English</a> · <strong>简体中文</strong>
+  <strong>代码世界模型</strong>开放研究主页 · <a href="README.md">English</a> · <strong>简体中文</strong>
+</p>
+
+<p>
+  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-5b7c99?style=for-the-badge&labelColor=3b4452" alt="01 综述与图谱 — 在线主页"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/02_%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86-%E6%8E%A8%E8%BF%9B%E4%B8%AD-8c82a3?style=for-the-badge&labelColor=3b4452" alt="02 评测基准 — 推进中"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/03_%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-%E6%8E%A8%E8%BF%9B%E4%B8%AD-7b9a8d?style=for-the-badge&labelColor=3b4452" alt="03 开源模型 — 推进中"></a>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-234-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#motivation) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-234-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
 </div>
 
 <a id="motivation"></a>
-## 概述
-
-随着编码智能体在生成、执行和迭代改进复杂程序方面的能力不断增强，**代码**正成为世界建模的一种严谨而有前景的表示基底。除了预测像素，代码世界模型还提供**显式动力学、持久状态与可编程交互**，为构建可控、可编辑、可验证的世界提供了一条互补路径。
-
+<a id="research-series"></a>
 <a id="upcoming-releases"></a>
-作为我们持续研究工作的一部分，我们将陆续开源一系列围绕代码世界模型的研究成果，包括系统**综述（Survey）**、面向可执行动力学与可渲染世界的**评测基准（Benchmarks）**，以及**后训练方法与开源模型（Post-Training & Models）**。
+## 系列工作
 
-> **欢迎贡献与合作：** 非常欢迎提交 PR、推荐论文以及开展研究合作。欢迎联系 [@YihDu](https://github.com/YihDu) 和 [@MichaelCao0](https://github.com/MichaelCao0)，或在 [GitHub](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/issues) 提交 Issue 参与讨论。
+随着编码智能体在生成、执行与迭代修正复杂程序方面的能力不断提升，**代码**正成为世界建模的一种严谨表示基底——在像素预测之外提供**显式动力学、持久状态与可编程交互**。
+
+持续关注我们在 **Code World Models** 方向推进的一系列开源工作：
+
+| 工作 | 核心内容 | 状态 |
+|---|---|---|
+| **01&nbsp;·&nbsp;综述与图谱** | L0–L4 转移范式谱系、观测契约、评测义务与动态文献库。 | [交互主页&nbsp;↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/)<br>综述&nbsp;PDF&nbsp;*（即将发布）* |
+| **02&nbsp;·&nbsp;评测基准** | 面向可执行动力学、状态保真度与可渲染世界仿真的标准化评测套件。 | `推进中` |
+| **03&nbsp;·&nbsp;开源模型** | 开源建模方法、后训练配方与代码世界模型权重。 | `推进中` |
+
+> **欢迎合作与贡献：** 欢迎提交 PR、推荐论文以及开展研究合作。请联系 [@YihDu](https://github.com/YihDu) 和 [@MichaelCao0](https://github.com/MichaelCao0)，或在 [GitHub](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/issues) 提交 Issue 参与讨论。
 
 <a id="contents"></a>
 <a id="taxonomy"></a>
