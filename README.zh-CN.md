@@ -1,15 +1,22 @@
+<a id="code-world-models"></a>
 <div align="center">
 
-# Code World Models
+<a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Code World Models — 综述 · 评测基准 · 开源模型" src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
 <p>
   <strong>代码世界模型</strong>开放研究主页 · <a href="README.md">English</a> · <strong>简体中文</strong>
 </p>
 
 <p>
-  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-5b7c99?style=for-the-badge&labelColor=3b4452" alt="01 综述与图谱 — 在线主页"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/02_%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86-%E6%8E%A8%E8%BF%9B%E4%B8%AD-8c82a3?style=for-the-badge&labelColor=3b4452" alt="02 评测基准 — 推进中"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/03_%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-%E6%8E%A8%E8%BF%9B%E4%B8%AD-7b9a8d?style=for-the-badge&labelColor=3b4452" alt="03 开源模型 — 推进中"></a>
+  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-d95d39?style=for-the-badge&labelColor=1c1917" alt="01 综述与图谱 — 在线主页"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/02_%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86-%E6%8E%A8%E8%BF%9B%E4%B8%AD-57534e?style=for-the-badge&labelColor=1c1917" alt="02 评测基准 — 推进中"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/03_%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-%E6%8E%A8%E8%BF%9B%E4%B8%AD-57534e?style=for-the-badge&labelColor=1c1917" alt="03 开源模型 — 推进中"></a>
 </p>
 
 <!-- BADGES:BEGIN -->

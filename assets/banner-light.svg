@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" fill="none">
+  <defs>
+    <clipPath id="clipB2B">
+      <rect width="960" height="200" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipB2B)">
+    <!-- Warm editorial ivory paper surface -->
+    <rect width="960" height="200" fill="#faf8f5"/>
+
+    <!-- Abstract Architectural Mark: 3 Offset Solid Isometric Planes -->
+    <g transform="translate(181, 38)">
+      <!-- Bottom slab: warm stone -->
+      <path d="M62 68 L108 90 L62 112 L16 90 Z" fill="#e7e3dc" stroke="#1c1917" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Middle slab: obsidian ink -->
+      <path d="M62 42 L108 64 L62 86 L16 64 Z" fill="#1c1917"/>
+      <!-- Top slab: modern terracotta vermilion -->
+      <path d="M62 16 L108 38 L62 60 L16 38 Z" fill="#d95d39"/>
+      <!-- Crisp geometric notch on top slab -->
+      <path d="M62 29 L78 37 L62 45 L46 37 Z" fill="#faf8f5"/>
+    </g>
+
+    <!-- Editorial Typography -->
+    <g transform="translate(333, 62)">
+      <text x="0" y="36" fill="#1c1917" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="48" font-weight="800" letter-spacing="-1.8">Code World Models</text>
+
+      <g transform="translate(2, 66)">
+        <rect x="0" y="-9" width="8" height="8" rx="4" fill="#d95d39"/>
+        <text x="18" y="0" fill="#1c1917" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4">SURVEY</text>
+        <text x="86" y="0" fill="#c7c2b9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">·</text>
+        <text x="104" y="0" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="500" letter-spacing="0.4">BENCHMARKS</text>
+        <text x="206" y="0" fill="#c7c2b9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">·</text>
+        <text x="224" y="0" fill="#57534e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="500" letter-spacing="0.4">OPEN MODELS</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="958.5" height="198.5" rx="13.25" stroke="#e7e3dc" stroke-width="1.5"/>
+</svg>

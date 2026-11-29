@@ -1,15 +1,22 @@
+<a id="code-world-models"></a>
 <div align="center">
 
-# Code World Models
+<a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Code World Models — Survey · Benchmarks · Open Models" src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
 <p>
   An open research hub for <strong>Code World Models</strong> · <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <p>
-  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-5b7c99?style=for-the-badge&labelColor=3b4452" alt="01 Survey &amp; Atlas — Live Hub"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/02_Benchmarks-In_Progress-8c82a3?style=for-the-badge&labelColor=3b4452" alt="02 Benchmarks — In Progress"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/03_Open_Models-In_Progress-7b9a8d?style=for-the-badge&labelColor=3b4452" alt="03 Open Models — In Progress"></a>
+  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-d95d39?style=for-the-badge&labelColor=1c1917" alt="01 Survey &amp; Atlas — Live Hub"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/02_Benchmarks-In_Progress-57534e?style=for-the-badge&labelColor=1c1917" alt="02 Benchmarks — In Progress"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/03_Open_Models-In_Progress-57534e?style=for-the-badge&labelColor=1c1917" alt="03 Open Models — In Progress"></a>
 </p>
 
 <!-- BADGES:BEGIN -->
