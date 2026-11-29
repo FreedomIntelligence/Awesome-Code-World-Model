@@ -10,7 +10,7 @@ FAMILIES = {
     'code_as_world': 'Code-as-World-type · Whitebox Worlds + Generative Rendering',
     'vibeworlding': 'VibeWorlding-type · Agentic 3D World Construction',
 }
-UNASSIGNED_GROUPS = {'gui', 'benchmark', 'survey'}
+UNASSIGNED_GROUPS = {'gui', 'benchmark', 'comparator', 'survey'}
 
 
 def outputs(root, catalogue):

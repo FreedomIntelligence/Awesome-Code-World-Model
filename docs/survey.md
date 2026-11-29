@@ -1,8 +1,8 @@
 # Code World Models
 
-**Executable Dynamics, Persistent Worlds, and Renderable Observations**
+**From Executable Programs to Interactive World Simulation**
 
-This is the home for the survey and its companion literature collection. The manuscript is in preparation; the resources below provide the current research questions, organization, and evidence framework.
+This is the home for the survey and its companion literature collection. The manuscript is in preparation; the resources below provide the current research questions, L0–L4 paradigm framework, organization, and evidence obligations.
 
 ## Publication links
 
@@ -19,9 +19,17 @@ The survey links and citation indicator are reserved for publication. Their URLs
 2. How are world programs acquired from specifications, interaction, and visual evidence, then verified and revised?
 3. What evidence connects these design choices to world fidelity, persistent-state consistency, and agent utility?
 
-## Classification and writing discussion
+## Survey structure & organization
 
-The working manuscript title is *Programmatic World Models: A Survey*. The collection title above is retained while organization is discussed. Start with the [three-family taxonomy](coarse-taxonomy.md) and [paper master list](paper-master-list.md). The [writing plan](survey-outline.md) explains how the three families can organize the manuscript while lifecycle chapters compare shared mechanisms.
+The manuscript title is ***Code World Models: From Executable Programs to Interactive World Simulation***, connecting model-based agents that learn programs of unknown environments with code-driven generative visual worlds:
+
+1. **§1–§2 Foundations & Genealogy** — Interactive world formulation ($s_{t+1} \sim F(s_t, a_t)$, $o_{t+1} \sim G(s_{t+1}, a_t)$), world program vs. executor vs. authoritative state, and scope boundaries.
+2. **§3 World Modeling Paradigms (L0–L4)** — Five transition paradigms sorted by which component computes $s_{t+1}$: hand-written engines (L0), LLM next-state predictors (L1), agent-built code world models (L2), code + learned shared dynamics candidates (L3), and learned dynamics over pixels or explicit state (L4).
+3. **§4–§6 Internal Mechanisms & Six Trade-offs (T1–T6)** — Representation and authoritative-state auditing (§4), observation contract $c_t = \Pi(s_t, v_t), o_t = R_\theta(c_t, h_t, r_t)$ and four feedback paths (§5), and dual-timescale state update vs. mechanism revision (§6).
+4. **§7 Evaluation & Benchmarking (B1–B4)** — Four-level evaluation hierarchy (visual realization, executable interaction, causal dynamics, and world-model learning) paired with five evidence obligations.
+5. **§8 Open Challenges** — Adaptive code/neural allocation, visual program induction, open-ended world expansion, runtime code–video reconciliation, and real-time scaling.
+
+For browsing the 260+ curated sources by what code carries in the world, start with the [three-family taxonomy](coarse-taxonomy.md) and [paper master list](paper-master-list.md).
 
 A related survey, [Video Generation Meets Agent Harness](https://arxiv.org/abs/2610.40191), reviews agent harnesses around video generation, agentic world modeling, and recursive self-improvement. Our scope is narrower and complementary: the code representation must carry executable dynamics, persistent state/rules, simulator extensions, or editable 3D-world construction.
 

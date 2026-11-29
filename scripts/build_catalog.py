@@ -35,6 +35,12 @@ OTHER_GROUPS = {
         'title_zh': '评测基准',
         'description_zh': '评测基准与诊断研究，按评测对象分组。',
     },
+    'comparator': {
+        'title': 'Paradigm Comparators (L0 / L1 / L4)',
+        'description': 'Non-code world models, LLM next-state predictors, spatial-memory video models, and reference baselines cited in the survey for cross-paradigm comparison.',
+        'title_zh': '范式对照（L0 / L1 / L4）',
+        'description_zh': '综述中用于跨范式对比的非代码世界模型、LLM 逐步预测器、空间记忆视频模型与基线参照工作。',
+    },
 }
 UNASSIGNED_GROUPS = {*OTHER_GROUPS, 'survey'}
 BENCHMARK_TARGETS = {
@@ -193,8 +199,8 @@ def catalogue(data, localized=None):
                   f'*{description}*', '', *paper_table(subset, localized), '',
                   '[↑ 返回总览](#contents)' if localized else '[↑ Back to overview](#contents)']
     lines += ['', '<a id="papers-other"></a>', '### 其他' if localized else '### Other', '',
-              '*不属于三类主线的记录，分为 GUI 世界模型与评测基准两组。*' if localized else
-              '*Records outside the three primary families: GUI world models and benchmarks.*']
+              '*不属于三类主线的记录，分为 GUI 世界模型、评测基准与综述范式对照三组。*' if localized else
+              '*Records outside the three primary families: GUI world models, benchmarks, and survey paradigm comparators.*']
     for gid, spec in OTHER_GROUPS.items():
         subset = group_papers(data, gid)
         title = spec['title_zh'] if localized else spec['title']
@@ -278,17 +284,18 @@ def navigation(data, localized=None):
         lines.append(f"| **[{index:02d} · {short_title}](#papers-{sid})** | {carries} | {question} | **{count}** |")
     gui_n = len(group_papers(data, 'gui'))
     bench_n = len(group_papers(data, 'benchmark'))
+    comp_n = len(group_papers(data, 'comparator'))
     survey_n = len(group_papers(data, 'survey'))
-    other_total = gui_n + bench_n + survey_n
+    other_total = gui_n + bench_n + comp_n + survey_n
     if localized:
         lines.append(
-            f"| **[其他](#papers-other)** | GUI 世界、评测与综述 | "
-            f"[GUI 世界模型](#papers-other-gui) ({gui_n}) · [评测基准](#papers-other-benchmark) ({bench_n}) · [相关综述](#related-surveys) ({survey_n}) | **{other_total}** |"
+            f"| **[其他](#papers-other)** | GUI 世界、评测、范式对照与综述 | "
+            f"[GUI 世界模型](#papers-other-gui) ({gui_n}) · [评测基准](#papers-other-benchmark) ({bench_n}) · [范式对照](#papers-other-comparator) ({comp_n}) · [相关综述](#related-surveys) ({survey_n}) | **{other_total}** |"
         )
     else:
         lines.append(
-            f"| **[Other](#papers-other)** | GUI worlds, benchmarks & surveys | "
-            f"[GUI World Models](#papers-other-gui) ({gui_n}) · [Benchmarks](#papers-other-benchmark) ({bench_n}) · [Related Surveys](#related-surveys) ({survey_n}) | **{other_total}** |"
+            f"| **[Other](#papers-other)** | GUI worlds, benchmarks, comparators & surveys | "
+            f"[GUI World Models](#papers-other-gui) ({gui_n}) · [Benchmarks](#papers-other-benchmark) ({bench_n}) · [Comparators](#papers-other-comparator) ({comp_n}) · [Related Surveys](#related-surveys) ({survey_n}) | **{other_total}** |"
         )
     return '\n'.join(lines)
 
@@ -318,6 +325,7 @@ def annotated_catalogue(data):
             lines += ['', '</details>']
     blocks = [('Other · GUI world models', 'GUI, web, and computer-use world models kept outside the three families.', group_papers(data, 'gui')),
               ('Other · Benchmarks', 'Benchmarks and diagnostic studies. The README and master list group them by what they evaluate.', group_papers(data, 'benchmark')),
+              ('Other · Paradigm comparators', 'Non-code world models and paradigm anchors cited in the survey for L0–L4 comparison.', group_papers(data, 'comparator')),
               ('Related surveys', 'Surveys compared against in the README.', group_papers(data, 'survey'))]
     for heading, note, unassigned in blocks:
         if not unassigned:

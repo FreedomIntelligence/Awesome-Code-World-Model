@@ -14,14 +14,14 @@
 </p>
 
 <p>
-  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-d95d39?style=for-the-badge&labelColor=1c1917" alt="01 Survey &amp; Atlas — Live Hub"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/02_Benchmarks-In_Progress-57534e?style=for-the-badge&labelColor=1c1917" alt="02 Benchmarks — In Progress"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/03_Open_Models-In_Progress-57534e?style=for-the-badge&labelColor=1c1917" alt="03 Open Models — In Progress"></a>
+  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-444444?style=for-the-badge&labelColor=111111" alt="01 Survey &amp; Atlas — Live Hub"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/02_Benchmarks-In_Progress-9e9e9e?style=for-the-badge&labelColor=111111" alt="02 Benchmarks — In Progress"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/03_Open_Models-In_Progress-9e9e9e?style=for-the-badge&labelColor=111111" alt="03 Open Models — In Progress"></a>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-234-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-264-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -54,18 +54,35 @@ As coding agents become increasingly capable of writing, executing, and refining
 | Family | Code Carries | Core Question | Papers |
 |---|---|---|---:|
 | **[01 · WorldCoder-type](#papers-worldcoder)** | State & dynamics only | Does code predict action consequences and support planning? | **54** |
-| **[02 · Code-as-World-type](#papers-code_as_world)** | Whitebox world + generative rendering | Can executable state & rules drive a generatively rendered world? | **40** |
+| **[02 · Code-as-World-type](#papers-code_as_world)** | Whitebox world + generative rendering | Can executable state & rules drive a generatively rendered world? | **46** |
 | **[03 · VibeWorlding-type](#papers-vibeworlding)** | Full 3D world | Can an agent write and edit a full 3D world in code? | **54** |
-| **[Other](#papers-other)** | GUI worlds, benchmarks & surveys | [GUI World Models](#papers-other-gui) (26) · [Benchmarks](#papers-other-benchmark) (46) · [Related Surveys](#related-surveys) (14) | **86** |
+| **[Other](#papers-other)** | GUI worlds, benchmarks, comparators & surveys | [GUI World Models](#papers-other-gui) (26) · [Benchmarks](#papers-other-benchmark) (47) · [Comparators](#papers-other-comparator) (23) · [Related Surveys](#related-surveys) (14) | **110** |
 
 <!-- NAVIGATION:END -->
+
+<details>
+<summary><strong>Survey Framework: L0–L4 Transition Paradigms &amp; B1–B4 Evaluation Hierarchy</strong></summary>
+
+Our survey (*Code World Models: From Executable Programs to Interactive World Simulation*) organizes world simulators by **which component computes the next state $s_{t+1}$**, complementing the three-family browsing catalogue above:
+
+| Level | Transition Paradigm | Representative Systems |
+|---|---|---|
+| **L0** | Hand-written game &amp; physics engines | MuJoCo, Unity, GameWM |
+| **L1** | Language models predicting next state directly | RAP, ByteSized32-SP, WebDreamer |
+| **L2** | **Code world models built by agents (Survey Core)** | WorldCoder, Twin, CWM, PWM, State WMs, Matrix-Game 4.0, Web WMs |
+| **L3** | Code &amp; learned models sharing dynamics *(candidates)* | Oneira, UniState, WorldRuler |
+| **L4** | Learned dynamics (implicit frames or explicit state) | GameNGen, PlayGen2, MASS, StatePlay |
+
+Benchmarks are evaluated across four levels (**B1** Visual Realization · **B2** Executable &amp; Interactive Worlds · **B3** World Dynamics &amp; Causal Reasoning · **B4** World Model Learning &amp; Adaptation). See [Survey Hub](docs/survey.md) and the [Interactive Site ↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/).
+
+</details>
 
 <a id="paper-collection"></a>
 ## Paper Collection
 
 <!-- CATALOG:BEGIN -->
 
-**234 sources** · updated through **2026-11-29** · ordered by date (newest first). Full metadata in the [annotated catalogue](docs/catalogue.md) and [master list](docs/paper-master-list.md).
+**264 sources** · updated through **2026-11-29** · ordered by date (newest first). Full metadata in the [annotated catalogue](docs/catalogue.md) and [master list](docs/paper-master-list.md).
 
 <a id="papers-worldcoder"></a>
 ### 01 · WorldCoder-type · Programmatic Dynamics (54)
@@ -132,7 +149,7 @@ As coding agents become increasingly capable of writing, executing, and refining
 [↑ Back to overview](#contents)
 
 <a id="papers-code_as_world"></a>
-### 02 · Code-as-World-type · Whitebox Worlds + Generative Rendering (40)
+### 02 · Code-as-World-type · Whitebox Worlds + Generative Rendering (46)
 
 *Code keeps persistent state and rules over a whitebox/proxy world; a generative renderer supplies appearance.*
 
@@ -145,6 +162,7 @@ As coding agents become increasingly capable of writing, executing, and refining
 | `2026` | **A Mesh to Remember: Persistent Appearance for Interactive Video Worlds (M2R)** | A few-step causal video renderer that stores generated appearance features directly on object mesh surfaces and retrieves them via rasterization on revisit, transferring zero-shot to coding-agent worlds at 720p 40 FPS. | [PDF](https://arxiv.org/abs/2611.32445) |
 | `2026` | **Eidetic Code World Model (Paintress)** | Couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory (separating confidence-gated writing from refined reading) to retain generated visual appearance across camera revisits, paired with the Expedition-33 benchmark. | [PDF](https://arxiv.org/abs/2611.28878) |
 | `2026` | **Zing-1.0: A Playable World System Built on Controllable Rendering** | An executable engine resolves player actions under world rules and emits proxy video to a block-causal streaming renderer synchronized with simulation updates. | [PDF](https://arxiv.org/abs/2611.27336) |
+| `2026` | **Coda-DaVinci: Reimagining Video Generation with Code2Video** | Empirical study cited in §5.2 comparing coarse versus medium programmatic proxy granularity and prompt grounding in code-to-video synthesis. | [PDF](https://arxiv.org/abs/2611.26595) |
 | `2026` | **ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds** | Autoregressive video diffusion renderer with dynamic-context learning, recurrent history compression and cross-representation flow alignment for sustained rendering from game-engine proxies. | [PDF](https://arxiv.org/abs/2611.25838) |
 | `2026` | **WorldRuler: Interactive World Modeling under Configurable Rules** | Organizes user-defined rules, dependencies and object states in an executable 3D rule graph coupled in a closed loop with video generation and perceptual feedback across save-and-load. | [PDF](https://arxiv.org/abs/2611.24869) |
 | `2026` | **Code World Model 2.0: Towards Infinite Controllable Video Generation (Invoker-Render)** | Pairs bidirectional creation and four-step causal streaming via ProForcing over multi-granularity structural proxies, an appearance reference and language, while the upstream engine supplies state and motion. | [PDF](https://arxiv.org/abs/2611.22925) |
@@ -160,6 +178,7 @@ As coding agents become increasingly capable of writing, executing, and refining
 | `2026` | **BoxWorld: Let World Engines Control and Video Generators Render** | A coding agent turns user rules into a Box World Engine exposing persistent attributes and status variables; a state renderer converts the stream into interactive video. | [PDF](https://arxiv.org/abs/2610.36371) |
 | `2026` | **Mundo: Customized World Model** | Images are reconstructed into an editable 3D proxy. A scene program specifies objects and physical parameters; scripts and usually MuJoCo evolve state. Proxy frames condition a video renderer together with context views. | [Project](https://mundo-world-model.github.io/) |
 | `2026` | **AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark** | Renders agent-built game blockouts into entity-consistent video while preserving layout, camera, entity timing, and count changes. | [PDF](https://arxiv.org/abs/2610.31466) |
+| `2026` | **UniState: Unifying Memory and Intervention for Controllable World Simulation** | L3 shared-dynamics system: combines prescribed 6-DoF object-motion interventions with video-generated physical responses whose updated geometry and latents write back into persistent 3D memory. | [PDF](https://arxiv.org/abs/2610.25414) |
 | `2026` | **SolarRenderer: Few-Step Generative Reference Rendering** | Adapts a frozen video backbone with control and acceleration LoRAs to turn aligned structural video into detailed video, including streaming generation. | [PDF](https://arxiv.org/abs/2610.28630) |
 | `2026` | **Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds** | A coding agent turns player requests into executable game rules; an engine owns persistent state, while a causal video model renders detailed views from low-poly proxies. | [PDF](https://arxiv.org/abs/2610.27999) |
 | `2026` | **State World Models: Execute the Rules, Generate the Pixels** | A coding agent writes a typed game definition; a runtime executes rules over semantic and spatial state before a frozen video renderer, then admits rule-compatible visual feedback. | [PDF](https://arxiv.org/abs/2610.26811) |
@@ -176,8 +195,12 @@ As coding agents become increasingly capable of writing, executing, and refining
 | `2026` | **Programmable World Model** | Programmable World Model compiles persistent engine state, including nonvisual facts, into controls for video generation. | [PDF](https://arxiv.org/abs/2609.10540) |
 | `2026` | **Magpie: Real-Time World Renderer for Interactive Games** | Magpie combines persistent game-engine state and rules with a whitebox-conditioned interactive neural renderer. | [PDF](https://arxiv.org/abs/2608.27168) |
 | `2026` | **Code World Model: Coding Agent as World Brain** | Code World Model separates a coding world brain from a visual world engine through executable proxy representations. | [PDF](https://arxiv.org/abs/2608.25927) |
+| `2026` | **VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System** | Offline Code-as-CoT pipeline (§5.1): coding agent synthesizes Blender simulation drafts up front for bidirectional video diffusion rather than interactive step-by-step action response. | [PDF](https://arxiv.org/abs/2607.27380) |
 | `2026` | **Generative World Renderer at the Speed of Play (AlayaRenderer-Flash)** | Distills a G-buffer and prompt-conditioned generative world renderer into a few-step autoregressive streaming model running at over 30 FPS when paired with a physics engine. | [PDF](https://arxiv.org/abs/2607.18703) |
 | `2025` | **Web World Models** | Web World Models uses typed web state and code-defined rules as the substrate for persistent, generative worlds. | [PDF](https://arxiv.org/abs/2512.23676) |
+| `2025` | **PhysGen3D: Crafting a Miniature Interactive World from a Single Image** | Crafts miniature interactive 3D scenes from a single image and renders deformed meshes through Mitsuba3 PBR compositing (§5.1). | [PDF](https://arxiv.org/abs/2503.20746) |
+| `2024` | **PhysGen: Rigid-Body Physics-Grounded Image-to-Video Generation** | Simulates 2D rigid-body dynamics from a single image to warp silhouettes before diffusion video refinement (§5.1–§5.2). | [PDF](https://arxiv.org/abs/2409.18964) |
+| `2024` | **GPT4Motion: Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning** | Offline precursor (§5.1): GPT writes Blender physics scripts to pre-render depth and edge sequences that guide single-clip text-to-video diffusion. | [PDF](https://openaccess.thecvf.com/content/CVPR2024W/CVPM/html/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.html) |
 
 [↑ Back to overview](#contents)
 
@@ -248,7 +271,7 @@ As coding agents become increasingly capable of writing, executing, and refining
 <a id="papers-other"></a>
 ### Other
 
-*Records outside the three primary families: GUI world models and benchmarks.*
+*Records outside the three primary families: GUI world models, benchmarks, and survey paradigm comparators.*
 
 <a id="papers-other-gui"></a>
 #### GUI World Models (26)
@@ -290,12 +313,12 @@ As coding agents become increasingly capable of writing, executing, and refining
 </details>
 
 <a id="papers-other-benchmark"></a>
-#### Benchmarks (46)
+#### Benchmarks (47)
 
 *Benchmarks and diagnostic studies, grouped by what they evaluate.*
 
 <details>
-<summary>46 records</summary>
+<summary>47 records</summary>
 
 **Evaluating state-level dynamics (WorldCoder-type)**
 
@@ -361,7 +384,44 @@ As coding agents become increasingly capable of writing, executing, and refining
 | `2026` | **WorldOracle: Benchmarking Action-Conditioned World Models against Real-World Executions** | Evaluates action-conditioned robot world-model rollouts against paired physical executions across state correctness, spatial alignment, local interaction fidelity and multiview coherence. | [PDF](https://arxiv.org/abs/2610.18826) |
 | `2026` | **Can Video World Models Track Unobserved World States? (Visual Shell Game)** | Uses an action-conditioned video Shell Game and S_5 swap-tracking analysis to test whether video world models maintain revisable unobserved world states across long swap chains. | [PDF](https://arxiv.org/abs/2608.30692) |
 | `2026` | **Current World Models Lack a Persistent State Core (WRBench)** | Treats camera lookaway as an observability intervention across 9,600 videos from 23 models to test whether unobserved events keep evolving rather than freezing until revisited. | [PDF](https://arxiv.org/abs/2606.20545) |
+| `2025` | **LoopNav: Benchmarking Spatial Consistency in World Models** | Evaluates spatial loop-closure consistency when interactive world models revisit previously traversed viewpoints (§7). | [PDF](https://arxiv.org/abs/2505.22976) |
 | `2025` | **WorldModelBench: Judging Video Generation Models As World Models** | WorldModelBench evaluates video world models using instruction adherence, physical plausibility, and human preferences. | [PDF](https://arxiv.org/abs/2502.20694) |
+
+</details>
+
+<a id="papers-other-comparator"></a>
+#### Paradigm Comparators (L0 / L1 / L4) (23)
+
+*Non-code world models, LLM next-state predictors, spatial-memory video models, and reference baselines cited in the survey for cross-paradigm comparison.*
+
+<details>
+<summary>23 records</summary>
+
+| Year | Paper | Summary | Link |
+|---|---|---|:-:|
+| `2026` | **PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State** | L4 explicit-state neural world model: learns to update a 3D occupancy grid and tracked entities with a neural network in real time while ray-casting depth/semantic maps to a diffusion renderer. | [PDF](https://arxiv.org/abs/2611.07867) |
+| `2026` | **Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion** | Uses holistic 4D scene reconstruction as dense geometric conditioning for controllable video diffusion (§5.1). | [PDF](https://arxiv.org/abs/2610.25276) |
+| `2026` | **Genie 4: Interactive Multimodal World Simulation in Project Genie** | Combines Gemini-based live reasoning and mid-session text steering with real-time 24 FPS video and audio world simulation; kept unlabeled in L0–L4 because internal state representation is undisclosed. | [PDF](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) |
+| `2026` | **MASS: Multiplayer World Models with Authoritative Shared State** | L4 multiplayer neural world model maintaining an authoritative shared typed state updated by a learned neural logic engine and decoded independently per player camera. | [PDF](https://arxiv.org/abs/2608.06257) |
+| `2026` | **StatePlay: State-Aware Game World Models for Mechanics-Consistent Generation** | Couples explicit game state variables and visual latents via bidirectional joint attention for mechanics-consistent neural game generation. | [PDF](https://arxiv.org/abs/2607.26754) |
+| `2026` | **Latent Spatial Memory for Video World Models (LSM-World)** | Stores and queries compressed latent spatial memory tensors to improve viewpoint revisit consistency in video world models. | [PDF](https://arxiv.org/abs/2606.09828) |
+| `2026` | **MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines** | Editable multiplayer diffusion game engine reading intermediate denoiser features to predict incremental pose updates across shared levels. | [PDF](https://arxiv.org/abs/2603.06679) |
+| `2026` | **Beyond Pixel Histories: World Models with Persistent 3D State** | L4 persistent-3D neural world model predicting voxel world-frame updates conditioned on actions and past pixel latents beyond short frame histories. | [PDF](https://arxiv.org/abs/2603.03482) |
+| `2026` | **LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models** | Conditions video trajectory re-rendering on compressed 3D scene latents from large 4D reconstruction models to avoid propagating explicit point-cloud noise (§5.1). | [PDF](https://arxiv.org/abs/2601.14674) |
+| `2026` | **VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control** | Uses 4D Gaussian geometric control maps to steer camera and multi-object motion in video diffusion (§5.1). | [PDF](https://arxiv.org/abs/2601.05138) |
+| `2026` | **MotionStream: Real-Time Video Generation with Interactive Motion Controls** | Real-time causal streaming video generator conditioned on live interactive 2D motion trajectories (§5.1 temporal availability contrast). | [PDF](https://arxiv.org/abs/2511.01266) |
+| `2025` | **Spatia: Video Generation with Updatable Spatial Memory** | Maintains an updatable 3D spatial point-cloud memory from generated frames and retrieves camera-aligned views to condition long-horizon video generation. | [PDF](https://arxiv.org/abs/2512.15716) |
+| `2025` | **CWM: An Open-Weights LLM for Research on Code Generation with World Models (Meta FAIR CWM)** | Open-weights LLM trained on Python execution traces to reason about software execution; included for terminology disambiguation against interactive Code World Models. | [PDF](https://arxiv.org/abs/2510.02387) |
+| `2025` | **GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control** | Uses an explicit 3D point-cloud cache rendered from depth to enforce precise camera control and multi-view consistency in video diffusion (§5.1). | [PDF](https://arxiv.org/abs/2503.03751) |
+| `2025` | **CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation** | 3D-aware bounding-box and camera-pose conditioning framework for controllable text-to-video generation (§5.1). | [PDF](https://arxiv.org/abs/2502.08639) |
+| `2025` | **MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation** | Disentangles 3D-aware object bounding-box trajectories and camera shot design for controllable image-to-video synthesis (§5.1). | [PDF](https://arxiv.org/abs/2502.04299) |
+| `2025` | **Motion Prompting: Controlling Video Generation with Motion Trajectories** | Controls bidirectional video generation with sparse or dense 2D point-track trajectories specified prior to sampling (§5.1). | [PDF](https://arxiv.org/abs/2412.02700) |
+| `2024` | **Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents (WebDreamer)** | Uses an LLM directly as an L1 world model to simulate natural-language web-page outcomes of candidate actions before committing irreversible steps. | [PDF](https://arxiv.org/abs/2411.06559) |
+| `2024` | **Diffusion Models Are Real-Time Game Engines (GameNGen)** | L4 frame-space neural game engine simulating DOOM in real time via an action-conditioned diffusion model over recent frame history without explicit code state. | [PDF](https://arxiv.org/abs/2408.14837) |
+| `2024` | **Can Language Models Serve as Text-Based World Simulators? (ByteSized32-State-Prediction)** | L1 paradigm anchor: tests prompted LLMs directly predicting JSON state transitions across 32 text games, revealing arithmetic and multi-step constraint drift without code execution. | [PDF](https://arxiv.org/abs/2406.06485) |
+| `2023` | **Reasoning with Language Model is Planning with World Model (RAP)** | L1 paradigm anchor: repurposes a prompted LLM directly as a symbolic world model predicting textual next states inside Monte Carlo Tree Search without an executable program. | [PDF](https://arxiv.org/abs/2305.14992) |
+| `2023` | **Mastering Diverse Domains through World Models (DreamerV3)** | Canonical L4 latent world model that compresses observations into learned recurrent latent states for imagination-based policy learning across diverse domains. | [PDF](https://arxiv.org/abs/2301.04104) |
+| `2018` | **World Models (World Models (Ha & Schmidhuber))** | Foundational L4 latent world model compressing observations via a VAE and predicting future latent transitions with a recurrent MDN-RNN. | [PDF](https://arxiv.org/abs/1803.10122) |
 
 </details>
 

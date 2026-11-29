@@ -1358,6 +1358,7 @@
     if (p.section === 'vibeworlding') return zh ? '03 · 3D 世界构建' : '03 · VibeWorlding';
     if (p.unassigned_group === 'gui') return zh ? '其他 · GUI 世界模型' : 'Other · GUI';
     if (p.unassigned_group === 'benchmark') return zh ? `基准 · ${p.benchmark_target}` : `Benchmark · ${p.benchmark_target}`;
+    if (p.unassigned_group === 'comparator') return zh ? `范式对照 · ${p.paradigm}` : `Comparator · ${p.paradigm}`;
     if (p.unassigned_group === 'survey') return zh ? '相关综述' : 'Related Survey';
     if (p.unassigned_group === 'survey_ref') {
       if (p.paradigm === 'Context') return zh ? '综述引用 · 条件渲染上下文' : 'Survey Ref · Context';
@@ -1373,6 +1374,11 @@
     if (p.section === 'vibeworlding') return 'teal';
     if (p.unassigned_group === 'benchmark') return 'amber';
     if (p.unassigned_group === 'gui') return 'purple';
+    if (p.unassigned_group === 'comparator') {
+      if (p.paradigm === 'L1') return 'amber';
+      if (p.paradigm === 'L4') return 'blue';
+      return 'sand';
+    }
     if (p.unassigned_group === 'survey_ref') {
       if (p.paradigm === 'L3') return 'sand';
       if (p.paradigm === 'L0') return 'teal';

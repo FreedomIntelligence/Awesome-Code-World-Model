@@ -12,6 +12,7 @@ LABELS = {
 }
 GROUP_LABELS = {'gui': 'Other · GUI world models / 其他 · GUI 世界模型',
                 'benchmark': 'Other · Benchmarks / 其他 · 评测基准',
+                'comparator': 'Other · Paradigm comparators / 其他 · 范式对照',
                 'survey': 'Related survey / 相关综述'}
 GROUP_ORDER = list(GROUP_LABELS)
 

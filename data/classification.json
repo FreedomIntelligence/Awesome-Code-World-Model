@@ -2992,6 +2992,391 @@
       "unassigned_group": "survey",
       "comparison": "It surveys coding agents that write and test programs for physical robots, labs, and controllers broadly—covering policies, rewards, tasks, and simulators under a physical-CI testing lens. Our survey focuses specifically on world models whose executable code carries persistent world state, transition rules, or 3D structure across L0–L4 transition authority and rendering contracts.",
       "comparison_zh": "该综述从“物理世界即测试集”的广义视角梳理面向机器人、实验室与控制器的编程智能体（涵盖策略、奖励、任务与仿真测试）；本综述则聚焦于以可执行代码承载持久世界状态、转移规则或 3D 结构的世界模型及其 L0–L4 决定权与渲染契约。"
+    },
+    {
+      "id": "2305.14992",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2305.14992"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.25414",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.25414"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "1803.10122",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/1803.10122"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2408.14837",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2408.14837"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.07867",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.07867"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2608.06257",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2608.06257"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2603.03482",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.03482"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2512.15716",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2512.15716"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2606.09828",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.09828"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2603.06679",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.06679"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2607.26754",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2607.26754"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "deepmind2026genie4",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "lv2024gpt4motion",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2024W/CVPM/html/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.html"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2607.27380",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2607.27380"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2611.26595",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.26595"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2601.14674",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2601.14674"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2511.01266",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2511.01266"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2409.18964",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2409.18964"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2503.20746",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2503.20746"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2503.03751",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2503.03751"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2412.02700",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2412.02700"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2502.04299",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2502.04299"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2502.08639",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2502.08639"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2601.05138",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2601.05138"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.25276",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.25276"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2505.22976",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2505.22976"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2411.06559",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "unassigned_group": "comparator",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2411.06559"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2301.04104",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "unassigned_group": "comparator",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2301.04104"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2510.02387",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "unassigned_group": "comparator",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2510.02387"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2406.06485",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "unassigned_group": "comparator",
+      "source_provenance": "survey_manuscript",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2406.06485"
+      ],
+      "evidence_depth": "targeted_fulltext",
+      "annotated_on": "2026-11-29"
     }
   ]
 }

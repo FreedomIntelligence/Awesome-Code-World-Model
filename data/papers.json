@@ -8270,6 +8270,969 @@
       ],
       "summary": "Surveys agentic intelligence for the physical world where coding agents write, test, and repair programs for robots, laboratories, and controllers—treating physical trials, simulators, traces, and formal checks as the test suite.",
       "evidence_notes": "Reviews robot policies alongside reward/task/world generation programs and verification costs."
+    },
+    {
+      "id": "2305.14992",
+      "citation_key": "hao2023rap",
+      "title": "Reasoning with Language Model is Planning with World Model",
+      "authors": [
+        "Shibo Hao",
+        "Yi Gu",
+        "Haodi Ma",
+        "Joshua Jiahua Hong",
+        "Zhen Wang",
+        "Daisy Zhe Wang",
+        "Zhiting Hu"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-05-24",
+      "source_url": "https://arxiv.org/abs/2305.14992",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l1-prompted-state",
+        "llm-planning",
+        "mcts"
+      ],
+      "summary": "L1 paradigm anchor: repurposes a prompted LLM directly as a symbolic world model predicting textual next states inside Monte Carlo Tree Search without an executable program.",
+      "alias": "RAP",
+      "arxiv_id": "2305.14992",
+      "evidence_notes": "External paradigm anchor / comparator cited in the Survey manuscript outside the three code-world families."
+    },
+    {
+      "id": "2610.25414",
+      "citation_key": "jeong2026unistate",
+      "title": "UniState: Unifying Memory and Intervention for Controllable World Simulation",
+      "authors": [
+        "Jaeseok Jeong",
+        "Kyungmook Choi",
+        "Sohyun Chung",
+        "Youngsik Yun",
+        "Youngjung Uh"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10-22",
+      "source_url": "https://arxiv.org/abs/2610.25414",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "l3-writeback",
+        "3d-memory",
+        "intervention"
+      ],
+      "summary": "L3 shared-dynamics system: combines prescribed 6-DoF object-motion interventions with video-generated physical responses whose updated geometry and latents write back into persistent 3D memory.",
+      "alias": "UniState",
+      "arxiv_id": "2610.25414",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "1803.10122",
+      "citation_key": "ha2018worldmodels",
+      "title": "World Models",
+      "authors": [
+        "David Ha",
+        "Jürgen Schmidhuber"
+      ],
+      "year": 2018,
+      "first_public_date": "2018-03-27",
+      "source_url": "https://arxiv.org/abs/1803.10122",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "latent-dynamics",
+        "foundation"
+      ],
+      "summary": "Foundational L4 latent world model compressing observations via a VAE and predicting future latent transitions with a recurrent MDN-RNN.",
+      "alias": "World Models (Ha & Schmidhuber)",
+      "arxiv_id": "1803.10122",
+      "evidence_notes": "External paradigm anchor / comparator cited in the Survey manuscript outside the three code-world families."
+    },
+    {
+      "id": "2408.14837",
+      "citation_key": "valevski2024gamengen",
+      "title": "Diffusion Models Are Real-Time Game Engines",
+      "authors": [
+        "Dani Valevski",
+        "Yaniv Leviathan",
+        "Moab Arar",
+        "Shlomi Fruchter"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-08-27",
+      "source_url": "https://arxiv.org/abs/2408.14837",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "frame-diffusion",
+        "real-time"
+      ],
+      "summary": "L4 frame-space neural game engine simulating DOOM in real time via an action-conditioned diffusion model over recent frame history without explicit code state.",
+      "alias": "GameNGen",
+      "arxiv_id": "2408.14837",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2611.07867",
+      "citation_key": "zhang2026playgen2",
+      "title": "PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State",
+      "authors": [
+        "Jihai Zhang",
+        "Yuhan Zhou",
+        "Junyou Li",
+        "Deheng Ye",
+        "Qi Dou",
+        "Yu Cheng"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-05",
+      "source_url": "https://arxiv.org/abs/2611.07867",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "explicit-3d-state",
+        "real-time"
+      ],
+      "summary": "L4 explicit-state neural world model: learns to update a 3D occupancy grid and tracked entities with a neural network in real time while ray-casting depth/semantic maps to a diffusion renderer.",
+      "alias": "PlayGen2",
+      "arxiv_id": "2611.07867",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2608.06257",
+      "citation_key": "cai2026mass",
+      "title": "MASS: Multiplayer World Models with Authoritative Shared State",
+      "authors": [
+        "Ziqi Cai",
+        "Siqi Yang",
+        "Yimu Wang",
+        "Zixian Gao",
+        "Yunheng Liu",
+        "Shuchen Weng",
+        "Erwin Wu",
+        "Kaipeng Zhang",
+        "Boxin Shi"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-08-06",
+      "source_url": "https://arxiv.org/abs/2608.06257",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "multiplayer",
+        "explicit-typed-state"
+      ],
+      "summary": "L4 multiplayer neural world model maintaining an authoritative shared typed state updated by a learned neural logic engine and decoded independently per player camera.",
+      "alias": "MASS",
+      "arxiv_id": "2608.06257",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2603.03482",
+      "citation_key": "garcin2026persist",
+      "title": "Beyond Pixel Histories: World Models with Persistent 3D State",
+      "authors": [
+        "Samuel Garcin",
+        "Thomas Walker",
+        "Steven McDonagh",
+        "Tim Pearce",
+        "Hakan Bilen",
+        "Tianyu He",
+        "Kaixin Wang",
+        "Jiang Bian"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-03-04",
+      "source_url": "https://arxiv.org/abs/2603.03482",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "3d-memory",
+        "latent-dynamics"
+      ],
+      "summary": "L4 persistent-3D neural world model predicting voxel world-frame updates conditioned on actions and past pixel latents beyond short frame histories.",
+      "alias": "PERSIST",
+      "arxiv_id": "2603.03482",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2512.15716",
+      "citation_key": "zhao2025spatia",
+      "title": "Spatia: Video Generation with Updatable Spatial Memory",
+      "authors": [
+        "Jinjing Zhao",
+        "Fangyun Wei",
+        "Zhening Liu",
+        "Hongyang Zhang",
+        "Chang Xu",
+        "Yan Lu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-12-17",
+      "source_url": "https://arxiv.org/abs/2512.15716",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "spatial-memory",
+        "video-generation"
+      ],
+      "summary": "Maintains an updatable 3D spatial point-cloud memory from generated frames and retrieves camera-aligned views to condition long-horizon video generation.",
+      "alias": "Spatia",
+      "arxiv_id": "2512.15716",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2606.09828",
+      "citation_key": "wang2026lsmworld",
+      "title": "Latent Spatial Memory for Video World Models",
+      "authors": [
+        "Weijie Wang",
+        "Haoyu Zhao",
+        "Yifan Yang",
+        "Feng Chen",
+        "Zeyu Zhang",
+        "Yefei He",
+        "Zicheng Duan",
+        "Donny Y. Chen",
+        "Yuqing Yang",
+        "Bohan Zhuang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06-09",
+      "source_url": "https://arxiv.org/abs/2606.09828",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "latent-spatial-memory"
+      ],
+      "summary": "Stores and queries compressed latent spatial memory tensors to improve viewpoint revisit consistency in video world models.",
+      "alias": "LSM-World",
+      "arxiv_id": "2606.09828",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2603.06679",
+      "citation_key": "po2026multigen",
+      "title": "MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines",
+      "authors": [
+        "Ryan Po",
+        "David Junhao Zhang",
+        "Amir Hertz",
+        "Gordon Wetzstein",
+        "Neal Wadhwa",
+        "Nataniel Ruiz"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-03-06",
+      "source_url": "https://arxiv.org/abs/2603.06679",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "multiplayer",
+        "diffusion-engine"
+      ],
+      "summary": "Editable multiplayer diffusion game engine reading intermediate denoiser features to predict incremental pose updates across shared levels.",
+      "alias": "MultiGen",
+      "arxiv_id": "2603.06679",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2607.26754",
+      "citation_key": "cwm_2607_26754",
+      "title": "StatePlay: State-Aware Game World Models for Mechanics-Consistent Generation",
+      "authors": [
+        "Zijun Lin",
+        "Zeqing Wang",
+        "Cheston Tan",
+        "Bihan Wen",
+        "Yeying Jin"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07-26",
+      "source_url": "https://arxiv.org/abs/2607.26754",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-neural-wm",
+        "game-variables",
+        "joint-attention"
+      ],
+      "summary": "Couples explicit game state variables and visual latents via bidirectional joint attention for mechanics-consistent neural game generation.",
+      "alias": "StatePlay",
+      "arxiv_id": "2607.26754",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "deepmind2026genie4",
+      "citation_key": "deepmind2026genie4",
+      "title": "Genie 4: Interactive Multimodal World Simulation in Project Genie",
+      "authors": [
+        "Google DeepMind"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10-01",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "unlabeled-reference",
+        "real-time-world",
+        "multimodal"
+      ],
+      "summary": "Combines Gemini-based live reasoning and mid-session text steering with real-time 24 FPS video and audio world simulation; kept unlabeled in L0–L4 because internal state representation is undisclosed.",
+      "alias": "Genie 4",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "lv2024gpt4motion",
+      "citation_key": "lv2024gpt4motion",
+      "title": "GPT4Motion: Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning",
+      "authors": [
+        "Jiaxi Lv",
+        "Yi Huang",
+        "Mingfu Yan",
+        "Jiancheng Huang",
+        "Jianzhuang Liu",
+        "Yifan Liu",
+        "Yafei Wen",
+        "Xiaoxin Chen",
+        "Shifeng Chen"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-06-17",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024W/CVPM/html/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.html",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "historical",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "offline-proxy",
+        "blender-script",
+        "code-for-video"
+      ],
+      "summary": "Offline precursor (§5.1): GPT writes Blender physics scripts to pre-render depth and edge sequences that guide single-clip text-to-video diffusion.",
+      "alias": "GPT4Motion",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2607.27380",
+      "citation_key": "li2026videococo",
+      "title": "VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System",
+      "authors": [
+        "Haodong Li",
+        "Tianfei Ren",
+        "Xiaoxiao Ma",
+        "Chunmei Qing",
+        "Zhen Fang",
+        "Sipeng He",
+        "Ziyu Guo",
+        "Haoyu Wu",
+        "Juanxi Tian",
+        "Yihang Zou",
+        "Ruichuan An",
+        "Dongzhi Jiang",
+        "Boxue Yang",
+        "Ji Xie",
+        "Xu Huang",
+        "Wenhao Yan",
+        "Jialv Zou",
+        "Zhengrong Yue",
+        "Yaxin Luo",
+        "Xiaotong Li",
+        "Yuzhu Wang",
+        "Junyan Ye",
+        "Jinjing Zhao",
+        "Zehui Chen",
+        "Lin Chen",
+        "Renye Yan",
+        "Feng Zhao",
+        "Pheng-Ann Heng"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07-27",
+      "source_url": "https://arxiv.org/abs/2607.27380",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "adjacent",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "offline-proxy",
+        "code-as-cot",
+        "blender"
+      ],
+      "summary": "Offline Code-as-CoT pipeline (§5.1): coding agent synthesizes Blender simulation drafts up front for bidirectional video diffusion rather than interactive step-by-step action response.",
+      "alias": "VideoCoCo",
+      "arxiv_id": "2607.27380",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2611.26595",
+      "citation_key": "ji2026codadavinci",
+      "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+      "authors": [
+        "Yiyan Ji",
+        "Qixun Wang",
+        "Yang Shi",
+        "Zhuoran Zhang",
+        "Yifan Xu",
+        "Tengfei Liu",
+        "Yuqi Tang",
+        "Xiaohan Zhang",
+        "Shujie Li",
+        "Jiafu Tang",
+        "Xuanyu Zhu",
+        "Xinyu Liu",
+        "Yan He",
+        "Yushuo Guan",
+        "Zihao Wang",
+        "Xianghua Ying",
+        "Shixuan Liu",
+        "Haotian Wang",
+        "Wenjing Yang",
+        "Zhaoxiang Zhang",
+        "Yuanxing Zhang",
+        "Pengfei Wan",
+        "Jiaheng Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-20",
+      "source_url": "https://arxiv.org/abs/2611.26595",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "adjacent",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "proxy-granularity",
+        "code-for-video"
+      ],
+      "summary": "Empirical study cited in §5.2 comparing coarse versus medium programmatic proxy granularity and prompt grounding in code-to-video synthesis.",
+      "alias": "Coda-DaVinci",
+      "arxiv_id": "2611.26595",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2601.14674",
+      "citation_key": "xie2026lavr",
+      "title": "LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models",
+      "authors": [
+        "Mingyang Xie",
+        "Naeemullah Khan",
+        "Tianyi Wang",
+        "Nitesh Dhingra",
+        "Seonghyeon Nam",
+        "Hongyi Yang",
+        "Zhuo Hui",
+        "Christopher A. Metzler",
+        "Andrea Vedaldi",
+        "Hamed Pirsiavash"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-01-15",
+      "source_url": "https://arxiv.org/abs/2601.14674",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "latent-conditioning",
+        "4d-reconstruction"
+      ],
+      "summary": "Conditions video trajectory re-rendering on compressed 3D scene latents from large 4D reconstruction models to avoid propagating explicit point-cloud noise (§5.1).",
+      "alias": "LaVR",
+      "arxiv_id": "2601.14674",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2511.01266",
+      "citation_key": "shin2026motionstream",
+      "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+      "authors": [
+        "Joonghyuk Shin",
+        "Zhengqi Li",
+        "Richard Zhang",
+        "Jun-Yan Zhu",
+        "Jaesik Park",
+        "Eli Shechtman",
+        "Xun Huang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026",
+      "source_url": "https://arxiv.org/abs/2511.01266",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "streaming-video",
+        "motion-control",
+        "real-time"
+      ],
+      "summary": "Real-time causal streaming video generator conditioned on live interactive 2D motion trajectories (§5.1 temporal availability contrast).",
+      "alias": "MotionStream",
+      "arxiv_id": "2511.01266",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2409.18964",
+      "citation_key": "liu2024physgen",
+      "title": "PhysGen: Rigid-Body Physics-Grounded Image-to-Video Generation",
+      "authors": [
+        "Shaowei Liu",
+        "Zhongzheng Ren",
+        "Saurabh Gupta",
+        "Shenlong Wang"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-09-27",
+      "source_url": "https://arxiv.org/abs/2409.18964",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "historical",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "physics-to-video",
+        "rigid-body"
+      ],
+      "summary": "Simulates 2D rigid-body dynamics from a single image to warp silhouettes before diffusion video refinement (§5.1–§5.2).",
+      "alias": "PhysGen",
+      "arxiv_id": "2409.18964",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2503.20746",
+      "citation_key": "chen2025physgen3d",
+      "title": "PhysGen3D: Crafting a Miniature Interactive World from a Single Image",
+      "authors": [
+        "Boyuan Chen",
+        "Hanxiao Jiang",
+        "Shaowei Liu",
+        "Saurabh Gupta",
+        "Yunzhu Li",
+        "Hao Zhao",
+        "Shenlong Wang"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-03-26",
+      "source_url": "https://arxiv.org/abs/2503.20746",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "adjacent",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "physics-to-video",
+        "pbr-rendering"
+      ],
+      "summary": "Crafts miniature interactive 3D scenes from a single image and renders deformed meshes through Mitsuba3 PBR compositing (§5.1).",
+      "alias": "PhysGen3D",
+      "arxiv_id": "2503.20746",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2503.03751",
+      "citation_key": "ren2025gen3c",
+      "title": "GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control",
+      "authors": [
+        "Xuanchi Ren",
+        "Tianchang Shen",
+        "Jiahui Huang",
+        "Huan Ling",
+        "Yifan Lu",
+        "Merlin Nimier-David",
+        "Thomas M{\\\"u}ller",
+        "Alexander Keller",
+        "Sanja Fidler",
+        "Jun Gao"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-03-05",
+      "source_url": "https://arxiv.org/abs/2503.03751",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "3d-cache",
+        "camera-control"
+      ],
+      "summary": "Uses an explicit 3D point-cloud cache rendered from depth to enforce precise camera control and multi-view consistency in video diffusion (§5.1).",
+      "alias": "GEN3C",
+      "arxiv_id": "2503.03751",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2412.02700",
+      "citation_key": "geng2025motionprompting",
+      "title": "Motion Prompting: Controlling Video Generation with Motion Trajectories",
+      "authors": [
+        "Daniel Geng",
+        "Charles Herrmann",
+        "Junhwa Hur",
+        "Forrester Cole",
+        "Serena Zhang",
+        "Tobias Pfaff",
+        "Tatiana Lopez-Guevara",
+        "Carl Doersch",
+        "Yusuf Aytar",
+        "Michael Rubinstein",
+        "Chen Sun",
+        "Oliver Wang",
+        "Andrew Owens",
+        "Deqing Sun"
+      ],
+      "year": 2025,
+      "first_public_date": "2025",
+      "source_url": "https://arxiv.org/abs/2412.02700",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "point-tracks",
+        "offline-conditioning"
+      ],
+      "summary": "Controls bidirectional video generation with sparse or dense 2D point-track trajectories specified prior to sampling (§5.1).",
+      "alias": "Motion Prompting",
+      "arxiv_id": "2412.02700",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2502.04299",
+      "citation_key": "xing2025motioncanvas",
+      "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
+      "authors": [
+        "Jinbo Xing",
+        "Long Mai",
+        "Cusuh Ham",
+        "Jiahui Huang",
+        "Aniruddha Mahapatra",
+        "Chi-Wing Fu",
+        "Tien-Tsin Wong",
+        "Feng Liu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-02-06",
+      "source_url": "https://arxiv.org/abs/2502.04299",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "camera-object-motion",
+        "cinematic-control"
+      ],
+      "summary": "Disentangles 3D-aware object bounding-box trajectories and camera shot design for controllable image-to-video synthesis (§5.1).",
+      "alias": "MotionCanvas",
+      "arxiv_id": "2502.04299",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2502.08639",
+      "citation_key": "wang2025cinemaster",
+      "title": "CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation",
+      "authors": [
+        "Qinghe Wang",
+        "Yawen Luo",
+        "Xiaoyu Shi",
+        "Xu Jia",
+        "Huchuan Lu",
+        "Tianfan Xue",
+        "Xintao Wang",
+        "Pengfei Wan",
+        "Di Zhang",
+        "Kun Gai"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-02-12",
+      "source_url": "https://arxiv.org/abs/2502.08639",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "3d-bboxes",
+        "cinematic-control"
+      ],
+      "summary": "3D-aware bounding-box and camera-pose conditioning framework for controllable text-to-video generation (§5.1).",
+      "alias": "CineMaster",
+      "arxiv_id": "2502.08639",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2601.05138",
+      "citation_key": "zheng2026versecrafter",
+      "title": "VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control",
+      "authors": [
+        "Sixiao Zheng",
+        "Minghao Yin",
+        "Wenbo Hu",
+        "Xiaoyu Li",
+        "Ying Shan",
+        "Yanwei Fu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-01-08",
+      "source_url": "https://arxiv.org/abs/2601.05138",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "4d-geometry",
+        "gaussian-trajectories"
+      ],
+      "summary": "Uses 4D Gaussian geometric control maps to steer camera and multi-object motion in video diffusion (§5.1).",
+      "alias": "VerseCrafter",
+      "arxiv_id": "2601.05138",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2610.25276",
+      "citation_key": "lan2026holo4d",
+      "title": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion",
+      "authors": [
+        "Yushi Lan",
+        "Zeren Jiang",
+        "Koichi Namekata",
+        "Xingang Pan",
+        "Chuanxia Zheng",
+        "Andrea Vedaldi"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10-22",
+      "source_url": "https://arxiv.org/abs/2610.25276",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "4d-reconstruction",
+        "geometric-control"
+      ],
+      "summary": "Uses holistic 4D scene reconstruction as dense geometric conditioning for controllable video diffusion (§5.1).",
+      "alias": "Holo4D",
+      "arxiv_id": "2610.25276",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2505.22976",
+      "citation_key": "lian2025loopnav",
+      "title": "LoopNav: Benchmarking Spatial Consistency in World Models",
+      "authors": [
+        "Kewei Lian",
+        "Shaofei Cai",
+        "Yitao Liang",
+        "Anji Liu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-05-29",
+      "source_url": "https://arxiv.org/abs/2505.22976",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "spatial-consistency",
+        "loop-closure",
+        "video-wm-eval"
+      ],
+      "summary": "Evaluates spatial loop-closure consistency when interactive world models revisit previously traversed viewpoints (§7).",
+      "alias": "LoopNav",
+      "arxiv_id": "2505.22976",
+      "evidence_notes": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator."
+    },
+    {
+      "id": "2411.06559",
+      "citation_key": "gu2024webdreamer",
+      "title": "Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents",
+      "alias": "WebDreamer",
+      "authors": [
+        "Yu Gu",
+        "Kai Zhang",
+        "Yuting Ning",
+        "Boyuan Zheng",
+        "Boyu Gou",
+        "Tianci Xue",
+        "Cheng Chang",
+        "Sanjari Srivastava",
+        "Yanan Xie",
+        "Peng Qi",
+        "Huan Sun",
+        "Yu Su"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-11-10",
+      "source_url": "https://arxiv.org/abs/2411.06559",
+      "arxiv_id": "2411.06559",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l1-llm-predictor",
+        "web-agent",
+        "model-based-planning"
+      ],
+      "summary": "Uses an LLM directly as an L1 world model to simulate natural-language web-page outcomes of candidate actions before committing irreversible steps.",
+      "evidence_notes": "Survey §3 Table 1 L1 paradigm anchor: per-step LLM outcome simulation without an executable world program."
+    },
+    {
+      "id": "2301.04104",
+      "citation_key": "hafner2023dreamerv3",
+      "title": "Mastering Diverse Domains through World Models",
+      "alias": "DreamerV3",
+      "authors": [
+        "Danijar Hafner",
+        "Jurgis Pasukonis",
+        "Jimmy Ba",
+        "Timothy Lillicrap"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-01-10",
+      "source_url": "https://arxiv.org/abs/2301.04104",
+      "arxiv_id": "2301.04104",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l4-learned-dynamics",
+        "latent-world-model",
+        "reinforcement-learning"
+      ],
+      "summary": "Canonical L4 latent world model that compresses observations into learned recurrent latent states for imagination-based policy learning across diverse domains.",
+      "evidence_notes": "Survey §1 and §4.1 implicit-state L4 comparator: latent vectors support policy learning but cannot be queried or edited by name."
+    },
+    {
+      "id": "2510.02387",
+      "citation_key": "meta2025cwmllm",
+      "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+      "alias": "Meta FAIR CWM",
+      "authors": [
+        "Meta FAIR CodeGen Team"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-10-02",
+      "source_url": "https://arxiv.org/abs/2510.02387",
+      "arxiv_id": "2510.02387",
+      "review_depth": "abstract",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "terminology-disambiguation",
+        "code-execution-modeling",
+        "llm"
+      ],
+      "summary": "Open-weights LLM trained on Python execution traces to reason about software execution; included for terminology disambiguation against interactive Code World Models.",
+      "evidence_notes": "Survey §2.3 terminology boundary: models software execution rather than simulating interactive worlds."
+    },
+    {
+      "id": "2406.06485",
+      "citation_key": "wang2024bytesized",
+      "title": "Can Language Models Serve as Text-Based World Simulators?",
+      "alias": "ByteSized32-State-Prediction",
+      "authors": [
+        "Ruoyao Wang",
+        "Graham Todd",
+        "Ziang Xiao",
+        "Xingdi Yuan",
+        "Marc-Alexandre Côté",
+        "Peter Clark",
+        "Peter Jansen"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-06-10",
+      "source_url": "https://arxiv.org/abs/2406.06485",
+      "arxiv_id": "2406.06485",
+      "review_depth": "targeted_fulltext",
+      "reviewed_on": "2026-11-29",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "l1-llm-predictor",
+        "text-world-simulator",
+        "json-state"
+      ],
+      "summary": "L1 paradigm anchor: tests prompted LLMs directly predicting JSON state transitions across 32 text games, revealing arithmetic and multi-step constraint drift without code execution.",
+      "evidence_notes": "External paradigm anchor / comparator cited in the Survey manuscript outside the three code-world families."
     }
   ]
 }

@@ -14,14 +14,14 @@
 </p>
 
 <p>
-  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-d95d39?style=for-the-badge&labelColor=1c1917" alt="01 综述与图谱 — 在线主页"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/02_%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86-%E6%8E%A8%E8%BF%9B%E4%B8%AD-57534e?style=for-the-badge&labelColor=1c1917" alt="02 评测基准 — 推进中"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/03_%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-%E6%8E%A8%E8%BF%9B%E4%B8%AD-57534e?style=for-the-badge&labelColor=1c1917" alt="03 开源模型 — 推进中"></a>
+  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-444444?style=for-the-badge&labelColor=111111" alt="01 综述与图谱 — 在线主页"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/02_%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86-%E6%8E%A8%E8%BF%9B%E4%B8%AD-9e9e9e?style=for-the-badge&labelColor=111111" alt="02 评测基准 — 推进中"></a>
+  <a href="#research-series"><img src="https://img.shields.io/badge/03_%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-%E6%8E%A8%E8%BF%9B%E4%B8%AD-9e9e9e?style=for-the-badge&labelColor=111111" alt="03 开源模型 — 推进中"></a>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-234-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-264-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -54,18 +54,35 @@
 | 分类主线 | 代码承担内容 | 核心问题 | 文献数 |
 |---|---|---|---:|
 | **[01 · WorldCoder-type](#papers-worldcoder)** | 纯状态与动力学 | 代码能否预测动作后果并支持规划？ | **54** |
-| **[02 · Code-as-World-type](#papers-code_as_world)** | 白模世界 + 生成式渲染 | 代码维护的白模状态与规则能否驱动生成式渲染？ | **40** |
+| **[02 · Code-as-World-type](#papers-code_as_world)** | 白模世界 + 生成式渲染 | 代码维护的白模状态与规则能否驱动生成式渲染？ | **46** |
 | **[03 · VibeWorlding-type](#papers-vibeworlding)** | 完整 3D 世界 | agent 能否用代码构建并编辑完整 3D 世界？ | **54** |
-| **[其他](#papers-other)** | GUI 世界、评测与综述 | [GUI 世界模型](#papers-other-gui) (26) · [评测基准](#papers-other-benchmark) (46) · [相关综述](#related-surveys) (14) | **86** |
+| **[其他](#papers-other)** | GUI 世界、评测、范式对照与综述 | [GUI 世界模型](#papers-other-gui) (26) · [评测基准](#papers-other-benchmark) (47) · [范式对照](#papers-other-comparator) (23) · [相关综述](#related-surveys) (14) | **110** |
 
 <!-- NAVIGATION:END -->
+
+<details>
+<summary><strong>综述核心框架：L0–L4 转移范式谱系与 B1–B4 评测层级</strong></summary>
+
+本综述（*Code World Models: From Executable Programs to Interactive World Simulation*）以**由哪个组件计算下一状态 $s_{t+1}$**为主线组织各类世界模拟器，与上方三类文献检索主线互补：
+
+| 层级 | 转移范式 | 代表系统 |
+|---|---|---|
+| **L0** | 手写游戏与物理引擎 | MuJoCo, Unity, GameWM |
+| **L1** | 语言模型逐步预测下一状态 | RAP, ByteSized32-SP, WebDreamer |
+| **L2** | **智能体构建的代码世界模型（综述主体）** | WorldCoder, Twin, CWM, PWM, State WMs, Matrix-Game 4.0, Web WMs |
+| **L3** | 代码与学习模型共享动力学 *（候选项）* | Oneira, UniState, WorldRuler |
+| **L4** | 学习型动力学（隐式帧历史或显式状态网络） | GameNGen, PlayGen2, MASS, StatePlay |
+
+评测体系按四级能力组织（**B1** 视觉呈现 · **B2** 可执行交互世界 · **B3** 世界动力学与因果推理 · **B4** 世界模型学习与自适应）。详见 [综述主页](docs/survey.md) 与 [交互站点 ↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/)。
+
+</details>
 
 <a id="paper-collection"></a>
 ## 文献目录
 
 <!-- CATALOG:BEGIN -->
 
-**234 条文献来源** · 截止 **2026-11-29** · 按发布日期倒序排列。完整信息见[详细核查表](docs/catalogue.md)与[全量论文总表](docs/paper-master-list.md)。
+**264 条文献来源** · 截止 **2026-11-29** · 按发布日期倒序排列。完整信息见[详细核查表](docs/catalogue.md)与[全量论文总表](docs/paper-master-list.md)。
 
 <a id="papers-worldcoder"></a>
 ### 01 · WorldCoder-type · 程序化动力学 (54)
@@ -132,7 +149,7 @@
 [↑ 返回总览](#contents)
 
 <a id="papers-code_as_world"></a>
-### 02 · Code-as-World-type · 白模世界 + 生成式渲染 (40)
+### 02 · Code-as-World-type · 白模世界 + 生成式渲染 (46)
 
 *代码维护白模/proxy 世界的持久状态与规则，由生成式渲染器补全外观。*
 
@@ -145,6 +162,7 @@
 | `2026` | **A Mesh to Remember: Persistent Appearance for Interactive Video Worlds (M2R)** | M2R（Mesh to Remember）在物体网格表面持久化存储渲染特征并在重返视角时通过光栅化检索，支持动态与多智能体共享外观，零样本迁移至编码智能体生成的 3D 世界（720p 40 FPS）。 | [PDF](https://arxiv.org/abs/2611.32445) |
 | `2026` | **Eidetic Code World Model (Paintress)** | Paintress 将可执行几何 proxy 与共享度量坐标系下的 3D Gaussian 外观记忆耦合，分离写入与读出路径以消除回看时的纹理漂移，并提出 Expedition-33 外观保持基准。 | [PDF](https://arxiv.org/abs/2611.28878) |
 | `2026` | **Zing-1.0: A Playable World System Built on Controllable Rendering** | Zing-1.0 由可执行引擎按世界规则解析玩家动作并生成代理视频，交由与仿真更新同步的分块因果流式渲染器生成可玩画面。 | [PDF](https://arxiv.org/abs/2611.27336) |
+| `2026` | **Coda-DaVinci: Reimagining Video Generation with Code2Video** | 综述 §5.2 代理粒度实证对照：系统比较粗粒度与中等粒度程序代理及文本接地方式对生成质量与泄漏的影响。 | [PDF](https://arxiv.org/abs/2611.26595) |
 | `2026` | **ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds** | ContextRenderer 面向游戏引擎多样化动态代理提出动态上下文学习与循环历史压缩，在长程交互中保持条件跟随与视觉连续性。 | [PDF](https://arxiv.org/abs/2611.25838) |
 | `2026` | **WorldRuler: Interactive World Modeling under Configurable Rules** | WorldRuler 用可执行三维规则图组织用户自定义规则、依赖与跨存取档物体状态，并与视频生成及感知反馈构成闭环。 | [PDF](https://arxiv.org/abs/2611.24869) |
 | `2026` | **Code World Model 2.0: Towards Infinite Controllable Video Generation (Invoker-Render)** | Invoker-Render（Code World Model 2.0）通过 ProForcing 在多粒度结构代理、外观参考与文本条件下统一双向创作与四步因果流式渲染，由上游引擎锁定状态与运动。 | [PDF](https://arxiv.org/abs/2611.22925) |
@@ -160,6 +178,7 @@
 | `2026` | **BoxWorld: Let World Engines Control and Video Generators Render** | 编码智能体把用户规则写成 Box World Engine，由持久属性和状态变量驱动神经视频渲染，并提出成对状态控制评测。 | [PDF](https://arxiv.org/abs/2610.36371) |
 | `2026` | **Mundo: Customized World Model** | 从图像重建可编辑的三维代理场景；场景程序指定对象和物理参数，脚本及通常采用的 MuJoCo 推进状态，代理帧与参考视图共同控制视频渲染。 | [Project](https://mundo-world-model.github.io/) |
 | `2026` | **AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark** | 把编码智能体生成的游戏 blockout 渲染成保持实体、布局和时序一致的高质量视频；属于 renderer 相邻工作。 | [PDF](https://arxiv.org/abs/2610.31466) |
+| `2026` | **UniState: Unifying Memory and Intervention for Controllable World Simulation** | L3 共享动力学代表：将显式指定的 6-DoF 物体运动干预与视频模型生成的物理响应结合，并将生成后的几何与潜特征写回持久三维记忆。 | [PDF](https://arxiv.org/abs/2610.25414) |
 | `2026` | **SolarRenderer: Few-Step Generative Reference Rendering** | 通过控制与加速 LoRA 适配冻结视频骨干，将对齐的结构视频转成细节视频，并支持流式生成。 | [PDF](https://arxiv.org/abs/2610.28630) |
 | `2026` | **Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds** | 编码智能体把玩家要求写成游戏代码与规则；引擎维护持久状态，因果视频模型根据低模画面生成细节视图。 | [PDF](https://arxiv.org/abs/2610.27999) |
 | `2026` | **State World Models: Execute the Rules, Generate the Pixels** | 编码智能体生成有类型的游戏定义；运行时先执行语义与空间状态规则，再调用冻结视频渲染器，之后接收与规则兼容的视觉反馈。 | [PDF](https://arxiv.org/abs/2610.26811) |
@@ -176,8 +195,12 @@
 | `2026` | **Programmable World Model** | Programmable World Model 将包含非视觉事实的持久引擎状态，编译为视频生成控制信号。 | [PDF](https://arxiv.org/abs/2609.10540) |
 | `2026` | **Magpie: Real-Time World Renderer for Interactive Games** | Magpie 将持久的游戏引擎状态与规则，连接到由白盒观测驱动的交互式神经渲染器。 | [PDF](https://arxiv.org/abs/2608.27168) |
 | `2026` | **Code World Model: Coding Agent as World Brain** | Code World Model 通过可执行代理表示，连接编码世界大脑与视觉世界引擎。 | [PDF](https://arxiv.org/abs/2608.25927) |
+| `2026` | **VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System** | 综述 §5.1 离线对照：编码智能体预先生成 Blender 物理草稿用于双向视频渲染（属单段预固定结构，非在线动作交互世界模型）。 | [PDF](https://arxiv.org/abs/2607.27380) |
 | `2026` | **Generative World Renderer at the Speed of Play (AlayaRenderer-Flash)** | AlayaRenderer-Flash 将接收物理引擎结构化状态与 G-buffer 的生成式世界渲染器蒸馏为逾 30 FPS 的少步因果流式模型，支持实时可玩交互。 | [PDF](https://arxiv.org/abs/2607.18703) |
 | `2025` | **Web World Models** | Web World Models 以类型化 Web 状态和代码定义的规则，支撑持久的生成式世界。 | [PDF](https://arxiv.org/abs/2512.23676) |
+| `2025` | **PhysGen3D: Crafting a Miniature Interactive World from a Single Image** | 从单图构建小型三维可交互物理场景并通过 Mitsuba3 物理渲染合成阴影与运动（综述 §5.1 常规图形管线对照）。 | [PDF](https://arxiv.org/abs/2503.20746) |
+| `2024` | **PhysGen: Rigid-Body Physics-Grounded Image-to-Video Generation** | 从单张图像提取二维刚体仿真轮廓并经扩散精修生成视频（综述 §5.1–§5.2 物理先验渲染对照）。 | [PDF](https://arxiv.org/abs/2409.18964) |
+| `2024` | **GPT4Motion: Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning** | 综述 §5.1 离线先驱：由 GPT 编写 Blender 物理脚本预渲染深度与边缘序列，引导单段视频扩散生成（无在线交互闭环）。 | [PDF](https://openaccess.thecvf.com/content/CVPR2024W/CVPM/html/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.html) |
 
 [↑ 返回总览](#contents)
 
@@ -248,7 +271,7 @@
 <a id="papers-other"></a>
 ### 其他
 
-*不属于三类主线的记录，分为 GUI 世界模型与评测基准两组。*
+*不属于三类主线的记录，分为 GUI 世界模型、评测基准与综述范式对照三组。*
 
 <a id="papers-other-gui"></a>
 #### GUI 世界模型 (26)
@@ -290,12 +313,12 @@
 </details>
 
 <a id="papers-other-benchmark"></a>
-#### 评测基准 (46)
+#### 评测基准 (47)
 
 *评测基准与诊断研究，按评测对象分组。*
 
 <details>
-<summary>46 条记录</summary>
+<summary>47 条记录</summary>
 
 **评测 纯状态动力学（WorldCoder-type）**
 
@@ -361,7 +384,44 @@
 | `2026` | **WorldOracle: Benchmarking Action-Conditioned World Models against Real-World Executions** | 以配对真实执行评估动作条件机器人世界模型，覆盖状态正确性、交互空间对齐、局部交互保真及多视角动作一致性。 | [PDF](https://arxiv.org/abs/2610.18826) |
 | `2026` | **Can Video World Models Track Unobserved World States? (Visual Shell Game)** | 通过动作条件“三杯猜球”视频测试与置换群状态追踪分析，检验视频世界模型能否在长交换序列与视野外演化中维护可修订的隐藏世界状态。 | [PDF](https://arxiv.org/abs/2608.30692) |
 | `2026` | **Current World Models Lack a Persistent State Core (WRBench)** | WRBench 将移开镜头作为可观测性干预，在 23 个模型的 9,600 段视频上检验视野外物理事件是否随时间持续演化而非停滞在离开瞬间。 | [PDF](https://arxiv.org/abs/2606.20545) |
+| `2025` | **LoopNav: Benchmarking Spatial Consistency in World Models** | 评测交互式世界模型在闭环重访历史视角时的空间一致性（综述 §7 评测对照）。 | [PDF](https://arxiv.org/abs/2505.22976) |
 | `2025` | **WorldModelBench: Judging Video Generation Models As World Models** | WorldModelBench 从指令遵从、物理合理性和人类偏好评价视频世界模型。 | [PDF](https://arxiv.org/abs/2502.20694) |
+
+</details>
+
+<a id="papers-other-comparator"></a>
+#### 范式对照（L0 / L1 / L4） (23)
+
+*综述中用于跨范式对比的非代码世界模型、LLM 逐步预测器、空间记忆视频模型与基线参照工作。*
+
+<details>
+<summary>23 条记录</summary>
+
+| 年份 | 论文 | 核心机制与简介 | 链接 |
+|---|---|---|:-:|
+| `2026` | **PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State** | L4 显式三维状态神经世界模型：用神经网络实时更新三维占据网格与实体状态，并投射深度/语义图驱动扩散渲染器（显式状态 ≠ 执行代码）。 | [PDF](https://arxiv.org/abs/2611.07867) |
+| `2026` | **Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion** | 以整体四维几何重建作为密集结构条件控制视频扩散生成（综述 §5.1）。 | [PDF](https://arxiv.org/abs/2610.25276) |
+| `2026` | **Genie 4: Interactive Multimodal World Simulation in Project Genie** | 结合 Gemini 实时推理、会话中文本调控与 24 FPS 音视频交互世界生成；因内部状态表征未公开，按综述 §3.2 严谨原则作为无标签外部对照。 | [PDF](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) |
+| `2026` | **MASS: Multiplayer World Models with Authoritative Shared State** | L4 多人共享状态神经世界模型：由学习型神经逻辑网络更新权威共享类型化状态，并按各玩家视角前馈解码画面。 | [PDF](https://arxiv.org/abs/2608.06257) |
+| `2026` | **StatePlay: State-Aware Game World Models for Mechanics-Consistent Generation** | 通过双向联合注意力耦合显式游戏状态变量与视觉潜变量，提升神经游戏生成的机制一致性。 | [PDF](https://arxiv.org/abs/2607.26754) |
+| `2026` | **Latent Spatial Memory for Video World Models (LSM-World)** | 通过存储与查询压缩的潜空间三维记忆张量，提升视频世界模型在视角重访时的空间一致性。 | [PDF](https://arxiv.org/abs/2606.09828) |
+| `2026` | **MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines** | 面向多人共享关卡的扩散游戏引擎，读取去噪器中间特征预测增量位姿更新。 | [PDF](https://arxiv.org/abs/2603.06679) |
+| `2026` | **Beyond Pixel Histories: World Models with Persistent 3D State** | L4 持久三维神经世界模型，结合历史像素潜变量与动作预测体素世界状态更新，缓解纯帧历史遗忘。 | [PDF](https://arxiv.org/abs/2603.03482) |
+| `2026` | **LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models** | 综述 §5.1 条件传输对照：利用 4D 重建模型的压缩三维场景潜特征替代显式点云投影，减轻上游几何重建噪声传递。 | [PDF](https://arxiv.org/abs/2601.14674) |
+| `2026` | **VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control** | 利用四维几何控制图同时引导视频生成中的相机轨迹与多物体运动（综述 §5.1）。 | [PDF](https://arxiv.org/abs/2601.05138) |
+| `2026` | **MotionStream: Real-Time Video Generation with Interactive Motion Controls** | 综述 §5.1 实时因果轨迹流式视频生成代表，展示在线流式条件注入与离线全序列草稿的时序差异。 | [PDF](https://arxiv.org/abs/2511.01266) |
+| `2025` | **Spatia: Video Generation with Updatable Spatial Memory** | 从生成视频帧维护可更新三维空间点云记忆，并检索视角对齐参考图以保持长程视频空间一致性。 | [PDF](https://arxiv.org/abs/2512.15716) |
+| `2025` | **CWM: An Open-Weights LLM for Research on Code Generation with World Models (Meta FAIR CWM)** | Meta FAIR 推出的开源权重代码大模型，基于 Python 执行轨迹训练以推理程序行为；收录于此用于与交互式代码世界模型（CWM）做术语消歧。 | [PDF](https://arxiv.org/abs/2510.02387) |
+| `2025` | **GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control** | 利用深度构建显式三维点云缓存投影引导精确相机控制与多视角一致视频生成（综述 §5.1）。 | [PDF](https://arxiv.org/abs/2503.03751) |
+| `2025` | **CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation** | 基于三维包围盒与显式相机位姿条件的文本生视频控制框架（综述 §5.1）。 | [PDF](https://arxiv.org/abs/2502.08639) |
+| `2025` | **MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation** | 解耦三维感知的物体运动轨迹与相机运镜控制以生成可控镜头（综述 §5.1）。 | [PDF](https://arxiv.org/abs/2502.04299) |
+| `2025` | **Motion Prompting: Controlling Video Generation with Motion Trajectories** | 在采样前给定稀疏或稠密二维点追踪轨迹以控制双向视频生成（综述 §5.1 运动对应接口）。 | [PDF](https://arxiv.org/abs/2412.02700) |
+| `2024` | **Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents (WebDreamer)** | WebDreamer 直接让 LLM 作为 L1 世界模型预测候选网页动作的自然语言结果，在执行不可逆操作前进行基于模型的规划比较。 | [PDF](https://arxiv.org/abs/2411.06559) |
+| `2024` | **Diffusion Models Are Real-Time Game Engines (GameNGen)** | L4 纯帧空间神经游戏引擎代表，基于近期帧历史与动作条件扩散模型实时模拟 DOOM，无显式代码状态。 | [PDF](https://arxiv.org/abs/2408.14837) |
+| `2024` | **Can Language Models Serve as Text-Based World Simulators? (ByteSized32-State-Prediction)** | L1 范式关键诊断：评测大模型在 32 个文本游戏中直接预测 JSON 状态转移，揭示缺少代码执行器时的计数与规则漂移。 | [PDF](https://arxiv.org/abs/2406.06485) |
+| `2023` | **Reasoning with Language Model is Planning with World Model (RAP)** | L1 范式核心代表：在无中间可执行程序的情况下，直接用提示大模型预测文本下一状态并配合 MCTS 搜索规划。 | [PDF](https://arxiv.org/abs/2305.14992) |
+| `2023` | **Mastering Diverse Domains through World Models (DreamerV3)** | DreamerV3 是经典的 L4 隐式潜变量世界模型，将观测压缩为学习式潜状态并在想象轨迹中跨领域训练策略。 | [PDF](https://arxiv.org/abs/2301.04104) |
+| `2018` | **World Models (World Models (Ha & Schmidhuber))** | 经典 L4 隐空间世界模型奠基作，用 VAE 压缩视觉帧并由循环网络 MDN-RNN 学习潜状态演化。 | [PDF](https://arxiv.org/abs/1803.10122) |
 
 </details>
 
