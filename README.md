@@ -34,7 +34,8 @@
 
 As coding agents become increasingly capable of writing, executing, and refining complex programs, **code** is emerging as a principled substrate for world modeling—providing **explicit dynamics, persistent state, and programmable interaction** beyond pixel prediction.
 
-Follow our ongoing series of open works on **Code World Models**:
+> [!NOTE]
+> **Our Mission** — Despite rapid progress, code world modeling remains fragmented, with ad-hoc interfaces across coding agents, executable state engines, and renderers that rarely adapt cleanly across settings. Through this series of open works, we aim to establish a coherent research foundation with **unified, adaptive interfaces and principled standards** for the field.
 
 | Work | Focus | Status |
 |---|---|---|
