@@ -10,11 +10,9 @@
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-201-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#motivation) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-234-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#motivation) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
-
-<p><img src="./assets/banner.png" alt="以程序构建可执行世界：代码、持久状态与渲染观测" width="960"></p>
 
 </div>
 
@@ -36,10 +34,10 @@
 
 | 分类主线 | 代码承担内容 | 核心问题 | 文献数 |
 |---|---|---|---:|
-| **[01 · WorldCoder-type](#papers-worldcoder)** | 纯状态与动力学 | 代码能否预测动作后果并支持规划？ | **50** |
-| **[02 · Code-as-World-type](#papers-code_as_world)** | 白模世界 + 生成式渲染 | 代码维护的白模状态与规则能否驱动生成式渲染？ | **31** |
-| **[03 · VibeWorlding-type](#papers-vibeworlding)** | 完整 3D 世界 | agent 能否用代码构建并编辑完整 3D 世界？ | **45** |
-| **[其他](#papers-other)** | GUI 世界、评测与综述 | [GUI 世界模型](#papers-other-gui) (25) · [评测基准](#papers-other-benchmark) (37) · [相关综述](#related-surveys) (13) | **75** |
+| **[01 · WorldCoder-type](#papers-worldcoder)** | 纯状态与动力学 | 代码能否预测动作后果并支持规划？ | **54** |
+| **[02 · Code-as-World-type](#papers-code_as_world)** | 白模世界 + 生成式渲染 | 代码维护的白模状态与规则能否驱动生成式渲染？ | **40** |
+| **[03 · VibeWorlding-type](#papers-vibeworlding)** | 完整 3D 世界 | agent 能否用代码构建并编辑完整 3D 世界？ | **54** |
+| **[其他](#papers-other)** | GUI 世界、评测与综述 | [GUI 世界模型](#papers-other-gui) (26) · [评测基准](#papers-other-benchmark) (46) · [相关综述](#related-surveys) (14) | **86** |
 
 <!-- NAVIGATION:END -->
 
@@ -48,20 +46,24 @@
 
 <!-- CATALOG:BEGIN -->
 
-**201 条文献来源** · 截止 **2026-11-26** · 按发布日期倒序排列。完整信息见[详细核查表](docs/catalogue.md)与[全量论文总表](docs/paper-master-list.md)。
+**234 条文献来源** · 截止 **2026-11-29** · 按发布日期倒序排列。完整信息见[详细核查表](docs/catalogue.md)与[全量论文总表](docs/paper-master-list.md)。
 
 <a id="papers-worldcoder"></a>
-### 01 · WorldCoder-type · 程序化动力学 (50)
+### 01 · WorldCoder-type · 程序化动力学 (54)
 
 *纯状态层面的可执行动力学：转移机制、世界程序归纳、规划与模型修复，不生成外观。*
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Do We Still Need Reinforcement Learning When We Can Read the World Model?** | 研究让编码智能体直接阅读可读环境源码（readable world models）以归纳并迭代修正可执行策略规则，无需任务特定 RL 训练即可匹敌或超越传统 RL。 | [PDF](https://arxiv.org/abs/2611.34656) |
 | `2026` | **CodeWAM: A Code World Action Model for End-to-End Autonomous Driving** | CodeWAM 用可执行代码推演候选规划下的自车运动状态，并与学习式视觉场景模型联合评估端到端驾驶未来后果。 | [PDF](https://arxiv.org/abs/2611.32483) |
+| `2026` | **ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation** | ABSClaw 将自然语言需求编译为基于人口普查、地理与真实网络数据及 26 种原子状态转移操作的可执行社会仿真世界，并提出含 193 项任务的 ABSBench。 | [PDF](https://arxiv.org/abs/2611.24517) |
+| `2026` | **Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines** | Spatial Harness 将视觉场景表示成物理引擎中的显式可执行世界状态，由推理器执行视角变换并借助引擎测量与诊断视图支撑 VLM 空间推理。 | [PDF](https://arxiv.org/abs/2611.11344) |
 | `2026` | **Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description to Evaluation** | 叙事事件写成带前置条件与效果的操作。三种叙事管理器在同一组事实和目标上行动，生成的故事轨迹可以按规划序列比较。 | [PDF](https://arxiv.org/abs/2611.02807) |
 | `2026` | **Algebraic World Model: From Exploration to Proofs** | 通过可执行 Python 假设、类型化规则和 Lean 证明探索未知游戏中的可达性与不可达性。 | [PDF](https://arxiv.org/abs/2610.40503) |
 | `2026` | **PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds** | 由 VLM 提出可执行物理世界，确定性物理引擎验证反事实分支并生成可验证的训练任务。 | [PDF](https://arxiv.org/abs/2610.34921) |
 | `2026` | **Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players (AutoTavern)** | 自我改进的研究 agent 构建并验证 Hearthstone Battlegrounds 模拟器，再训练对手和游戏 agent；作为相邻可执行环境工作保留。 | [PDF](https://arxiv.org/abs/2610.33845) |
+| `2026` | **Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning** | Tempo-Zero 构建“可执行环境—执行验证自博弈—规则演化”闭环，运行程序渲染带精确事件时间戳真值的视频以训练时序视频推理。 | [PDF](https://arxiv.org/abs/2610.32433) |
 | `2026` | **LLM Agents as Suppliers of Physical System Models: Calibration and Acceptance in Modelica** | 研究编码智能体根据描述与数据组合、校准可执行 Modelica 物理系统模型，并以行为拟合、物理不变量与可解释性进行验收。 | [PDF](https://arxiv.org/abs/2610.25019) |
 | `2026` | **Neurosymbolic Learning of Interpretable World Models (CGWM)** | 学习视觉概念落地，而无可学习参数的预测器执行给定时序逻辑转移规则；通过符号想象轨迹进行可微规划。 | [PDF](https://arxiv.org/abs/2610.19955) |
 | `2026` | **A Declared World Model: Language Models Write the Rules of the Scene They are Shown** | 语言模型根据带标签场景图编写世界规则，由确定性引擎检查动作并计算下一状态；实验检验规则能否迁移到未见布局。 | [PDF](https://www.preprints.org/manuscript/202610.1139) |
@@ -111,19 +113,28 @@
 [↑ 返回总览](#contents)
 
 <a id="papers-code_as_world"></a>
-### 02 · Code-as-World-type · 白模世界 + 生成式渲染 (31)
+### 02 · Code-as-World-type · 白模世界 + 生成式渲染 (40)
 
 *代码维护白模/proxy 世界的持久状态与规则，由生成式渲染器补全外观。*
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Neural Rendering Compiler: Generative Video Models as Programmable Renderers (NeurCo)** | Neural Rendering Compiler（NeurCo）先自动探测冻结视频模型的能力手册，再将对象、约束、事件与相机的中间表示编译为模型特定执行策略，将视频模型抽象为可编程渲染器（附 VComBench）。 | [PDF](https://arxiv.org/abs/2611.34680) |
+| `2026` | **DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering** | DemoFoundry 结合编码智能体与生成式渲染合成逼真机器人演示：智能体既构建真值-proxy 视频对训练渲染器，又编写可执行物理仿真程序输出 proxy 视频并转译为写实观测。 | [PDF](https://arxiv.org/abs/2611.34671) |
+| `2026` | **Simulator-as-Proxy World Model for Robot Manipulation (SimPWM)** | SimPWM 用无参规则物理仿真器维护机械臂与物体 3D proxy 再由视频模型渲染，并通过冻结仿真物体的反事实扰动检验视频渲染器是否真正遵循底层仿真状态。 | [PDF](https://arxiv.org/abs/2611.32786) |
+| `2026` | **MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction** | MAGPIE 让编码智能体编写并校验可执行 Blender 3D proxy 场景以显式规划多参考主体布局，再以 proxy 渲染结果作为视觉计划引导图像生成器合成最终画面。 | [PDF](https://arxiv.org/abs/2611.32462) |
+| `2026` | **A Mesh to Remember: Persistent Appearance for Interactive Video Worlds (M2R)** | M2R（Mesh to Remember）在物体网格表面持久化存储渲染特征并在重返视角时通过光栅化检索，支持动态与多智能体共享外观，零样本迁移至编码智能体生成的 3D 世界（720p 40 FPS）。 | [PDF](https://arxiv.org/abs/2611.32445) |
+| `2026` | **Eidetic Code World Model (Paintress)** | Paintress 将可执行几何 proxy 与共享度量坐标系下的 3D Gaussian 外观记忆耦合，分离写入与读出路径以消除回看时的纹理漂移，并提出 Expedition-33 外观保持基准。 | [PDF](https://arxiv.org/abs/2611.28878) |
 | `2026` | **Zing-1.0: A Playable World System Built on Controllable Rendering** | Zing-1.0 由可执行引擎按世界规则解析玩家动作并生成代理视频，交由与仿真更新同步的分块因果流式渲染器生成可玩画面。 | [PDF](https://arxiv.org/abs/2611.27336) |
 | `2026` | **ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds** | ContextRenderer 面向游戏引擎多样化动态代理提出动态上下文学习与循环历史压缩，在长程交互中保持条件跟随与视觉连续性。 | [PDF](https://arxiv.org/abs/2611.25838) |
 | `2026` | **WorldRuler: Interactive World Modeling under Configurable Rules** | WorldRuler 用可执行三维规则图组织用户自定义规则、依赖与跨存取档物体状态，并与视频生成及感知反馈构成闭环。 | [PDF](https://arxiv.org/abs/2611.24869) |
 | `2026` | **Code World Model 2.0: Towards Infinite Controllable Video Generation (Invoker-Render)** | Invoker-Render（Code World Model 2.0）通过 ProForcing 在多粒度结构代理、外观参考与文本条件下统一双向创作与四步因果流式渲染，由上游引擎锁定状态与运动。 | [PDF](https://arxiv.org/abs/2611.22925) |
 | `2026` | **GameWM: Toward Next-Generation Video Games with Interaction-Centric World Models** | 游戏引擎决定事件何时发生、结果如何以及相机状态，视频模型绘制交互细节。同一套游戏机制可以呈现出多种视觉效果。 | [PDF](https://arxiv.org/abs/2611.19247) |
 | `2026` | **Streaming Code World Model (Streaming CWM)** | 在 Code World Model 与 CARLA 导出的深度和语义代理上实现四步因果分块流式视频渲染。 | [Project](https://github.com/TingtingLiao/streaming-code-world-model) |
+| `2026` | **BWM-Forge: Agentic World Programming for Embodied Intelligence** | BWM-Forge 通过多智能体编写可编辑 Blender 场景程序指定物体、机械臂运动与机位，生成结构运动 proxy 视频并由视频生成模型补全逼真细节，支持经验复用与多构型迁移。 | [PDF](https://arxiv.org/abs/2611.16221) |
 | `2026` | **CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models** | 从共享的可编程 3D 代理和 RGB 参考图联合渲染双人视角，以同步的 GTA V 观测检验同一角色跨视角的外观一致性。 | [PDF](https://arxiv.org/abs/2611.15602) |
+| `2026` | **PhysOPSD: Code as Privilege for Physically Plausible Video Generation** | PhysOPSD 将 PhysOPSD-Engine 生成的可执行物理仿真代码作为特权物理上下文，结合共享噪声下的受控参数变体对视频生成模型做在线自蒸馏，仅 3K 样本显著改善物理合理性。 | [PDF](https://arxiv.org/abs/2611.12411) |
+| `2026` | **Video-Coder: Reinforcing Agentic Coding for Video Generation** | Video-Coder 通过 SFT 与执行/视频双奖励退火 RL 训练代码驱动视频生成智能体，自主编写并执行动态 3D 场景程序产出 Draft Video 以条件化下游视频生成器。 | [PDF](https://arxiv.org/abs/2611.09894) |
 | `2026` | **Fight World Model: Customizable Combat through Visual Interaction Proxies** | 将可执行的战斗状态和规则解析与视频渲染分开，用绑定身份和时间的交互代理保持攻击、受击与生命状态一致。 | [PDF](https://arxiv.org/abs/2610.40607) |
 | `2026` | **Wizard: Manipulate Any World in Real Time via Agentic Control** | 用骨架和几何代理结合显式游戏状态，支持实时、可泛化的视频世界控制；摘要未证明代码是世界表示。 | [PDF](https://arxiv.org/abs/2610.40339) |
 | `2026` | **EdenLive: Real-Time Generative Rendering from Any Visual Reference** | 生成式渲染器把上游参考视频、目标首帧和提示转换为增强视频；状态和规则由上游程序维护。官方还提供从提示生成可玩游戏的 skill 与工作台。 | [Project](https://github.com/VAST-AI-Research/EdenLive) |
@@ -152,15 +163,24 @@
 [↑ 返回总览](#contents)
 
 <a id="papers-vibeworlding"></a>
-### 03 · VibeWorlding-type · agentic 3D 世界构建 (45)
+### 03 · VibeWorlding-type · agentic 3D 世界构建 (54)
 
 *代码写出完整 3D 世界（几何、材质、布局，可含物理），由常规渲染器或仿真器执行；包含静态场景。*
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling** | SemProxy 提出可序列化为文本并渲染为视图的语义 3D 包围盒 proxy 及 ProxyStudio 界面，免训练支持人类与编码智能体协同进行可控物体与场景 3D 建模。 | [PDF](https://arxiv.org/abs/2611.34414) |
+| `2026` | **Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos** | Lab2Sim 通过四智能体协作从操作视频生成可编辑 Blender 实验器材并集成物理属性、内部腔体与铰接机构，在 RoboTwin 中复现可交互实验室仿真环境。 | [PDF](https://arxiv.org/abs/2611.33705) |
+| `2026` | **Playfulness as Feedback for Agentic Game Development (Play2Evolve)** | Play2Evolve 提出初始化—修复—演化三阶段递归游戏开发框架，利用自动试玩反馈改进玩法与功能，并将视频生成模型产出的动静态素材融入可执行游戏代码。 | [PDF](https://arxiv.org/abs/2611.33457) |
+| `2026` | **EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation** | EmbodiedStudio 让编码智能体在闭环仿真反馈与独立审查下联合编写并调试场景、任务、机器人行为与状态化评分程序，产出可复现的具身学习仿真环境。 | [PDF](https://arxiv.org/abs/2611.32534) |
+| `2026` | **CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction** | CodeHOI 通过物体、手物交互与评测多智能体将多材质 4D 手物交互编写为调用物理求解器的可执行程序并校验物理规律，同时发布含 100 项任务的 CodeHOI-Bench。 | [PDF](https://arxiv.org/abs/2611.31976) |
+| `2026` | **GameAnything: From Any Inspirations to Playable Game Worlds** | GameAnything 将多模态灵感转化为现有游戏的可玩世界扩展，集成编码智能体、独立试玩评论器、持久开发状态与经验记忆，并配套 GameAnything-Bench。 | [PDF](https://arxiv.org/abs/2611.29238) |
+| `2026` | **3DCodeFactory: Scaling Training Data for 3D Code Agents** | 3DCodeFactory 从纯文本自动构建视觉锚点、建模规范、功能评分标准与 5,045 条多轮交互 3D 场景编程轨迹（3DCodeFactory-Data），大幅提升开源模型在 BlenderWorld 与 3DCodeBench 上的表现。 | [PDF](https://arxiv.org/abs/2611.28783) |
+| `2026` | **Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning (LightHarness)** | LightHarness 在免训练的 image-to-code 程序化 3D 场景重建中引入几何/本征光照线索与光照推理记忆（Lighting Reasoning Memory），解耦几何、材质与光源误差以支持重打光与编辑。 | [PDF](https://arxiv.org/abs/2611.24565) |
 | `2026` | **TelePhysica: Agentic Reconstruction of Physically Interactive Scenes** | 从单张照片重建可视网格与可执行物理模型，检验重力平衡后可反转外力并重新仿真。仿真轨迹还可用于引导视频生成。 | [PDF](https://arxiv.org/abs/2611.18078) |
 | `2026` | **SceneAgent: A Multi-Agent Framework for Portable Game Scene Generation (SceneAgent (portable game scenes))** | 用持久化的 SceneContext 保存构建中的游戏场景。构建 agent 可跨引擎复用布局技能，由适配器转换坐标、绑定资产并导出场景。 | [PDF](https://arxiv.org/abs/2611.17821) |
 | `2026` | **BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs** | BlenderFORGE 基于隔离的确定性 Blender 沙箱导出结构化状态并计算多轮强化学习奖励，训练开源多模态模型编写 bpy 代码精确编辑三维场景。 | [PDF](https://arxiv.org/abs/2611.10768) |
+| `2026` | **DyCraft: An Agentic System for Long-Horizon 4D Scene Generation** | DyCraft 将长程 4D 动画场景代码生成分解为静态 3D 场景构建、可逐帧独立验证的 3D 关键帧分镜以及局部运动编写，大幅减少穿模与物理支撑错误。 | [PDF](https://arxiv.org/abs/2610.40754) |
 | `2026` | **Gym-Anything for Robotics: Scaling physical simulations with digital agents** | 把仿真创建视为编码智能体任务，构建并审计 RoboWorld 物理仿真环境；作为 3D/模拟器构建支撑工作收录。 | [PDF](https://arxiv.org/abs/2610.40565) |
 | `2026` | **Cinematize from Unreal: Agentic Choreography for Controllable World Simulation (CineU)** | 把 Unreal 工程作为可检查的持久世界，利用智能体生成代码执行并验证操作，通过几何约束、时间线和局部修复完成世界编排。 | [PDF](https://arxiv.org/abs/2610.38468) |
 | `2026` | **Learning to Code the World: Harness Evolution for Compositional 3D Reconstruction (SceneEvolve)** | 用可执行代码表示组合式 3D 场景，并在固定模型和执行后端的条件下演化重建 harness。 | [PDF](https://arxiv.org/abs/2610.37046) |
@@ -212,18 +232,19 @@
 *不属于三类主线的记录，分为 GUI 世界模型与评测基准两组。*
 
 <a id="papers-other-gui"></a>
-#### GUI 世界模型 (25)
+#### GUI 世界模型 (26)
 
 *GUI、网页与 computer-use 世界模型，包括以可渲染代码预测下一屏的工作；不纳入三类主线。*
 
 <details>
-<summary>25 条记录</summary>
+<summary>26 条记录</summary>
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
 | `2026` | **Interactive Neural Computers** | 将桌面环境建模为带惊奇门控槽位记忆与残差潜渲染的端到端交互式世界模型，从键鼠动作预测下一屏并保持屏外文件内容。 | [PDF](https://arxiv.org/abs/2611.32811) |
 | `2026` | **MKD2World: A Typed Spatial MarkDown World Model For Web Agents** | MKD2World 将桌面网页序列化为编码元素类型、坐标框与控件状态的 Typed Spatial Markdown，用于动作条件下一状态预测以辅助网页智能体决策。 | [PDF](https://arxiv.org/abs/2611.06544) |
 | `2026` | **WebHarbor: Docking Real Websites for Evolving GUI Agent Environments** | 编码 agent 根据新任务扩展容器化的网站副本，由人工核对界面与业务流程。共提供 153 个可执行网站环境。 | [PDF](https://arxiv.org/abs/2611.03634) |
+| `2026` | **Beyond Plausible Prediction: Safety Sufficiency in Web World Models (SafeWebWorld)** | SafeWebWorld 在五大网页安全域检验 Web 世界模型的“安全充分性”，揭示即使 86.1% 的预测语义合理，仍常缺失支撑执行/询问/拦截授权决策的关键信息。 | [PDF](https://arxiv.org/abs/2610.40798) |
 | `2026` | **Agent World Model in the Wild: Computer-Use Agent Environment Synthesis (WildAWM)** | 合成贯通 GUI、MCP 和 CLI 的可执行计算机环境，以可重放状态构建程序和基于执行的任务、验证器质量门控支持智能体训练。 | [PDF](https://arxiv.org/abs/2610.26828) |
 | `2026` | **Beyond Next-Screen Prediction: The Decision Value of GUI World Models** | 控制预测呈现方式和监督条件，对比 GUI 前瞻预测与直接动作排序器，检验预测画面对决策的增量价值。 | [PDF](https://arxiv.org/abs/2610.24372) |
 | `2026` | **Latent World Action Model for GUI Agents** | 将 GUI 世界模型的预测目标从全屏像素重建转向动作感知对比学习的潜空间转移预测，并与动作选择头共享多模态表征。 | [PDF](https://arxiv.org/abs/2610.14228) |
@@ -250,18 +271,19 @@
 </details>
 
 <a id="papers-other-benchmark"></a>
-#### 评测基准 (37)
+#### 评测基准 (46)
 
 *评测基准与诊断研究，按评测对象分组。*
 
 <details>
-<summary>37 条记录</summary>
+<summary>46 条记录</summary>
 
 **评测 纯状态动力学（WorldCoder-type）**
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
 | `2026` | **Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning** | 在 44 个情境中评估生成的部分可观测随机博弈模型，分别检验模型能否合法执行、结构与参考模型是否吻合，以及语义是否忠实。 | [PDF](https://arxiv.org/abs/2611.14419) |
+| `2026` | **How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time (MechEval)** | 提出基于 ARC-AGI-3 程序定义游戏的 MechEval 评测（覆盖 20 款游戏的 69 种机制），量化世界模型在测试时掌握未见规则所需的暴露次数，并构建测试时更新基线 WARC。 | [PDF](https://arxiv.org/abs/2611.12324) |
 | `2026` | **GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations** | 以实际执行得到的结果为参照，结合确定性检查与语义评判，测试文本模型对动作后环境响应的预测。 | [PDF](https://arxiv.org/abs/2610.22708) |
 | `2026` | **GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions** | GameLogicBench 在多种可复现情景下，以逐仿真 tick 的状态检查验证 Godot 游戏规则。 | [PDF](https://arxiv.org/abs/2609.21562) |
 | `2026` | **ScratchWorld: Evaluating If World Models Compute Executable Consequences** | ScratchWorld 利用可回放验证的 Scratch 转移与变化字段指标，评价可执行后果。 | [PDF](https://arxiv.org/abs/2606.31689) |
@@ -283,7 +305,10 @@
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Real2SimLab: A Unified Platform for Real-to-Simulation Transfer** | Real2SimLab 为 Real-to-Sim 迁移提供统一评测与防污染数据生成平台，运行智能体根据视频编写的仿真程序并调用各基准原生评分器，覆盖 47 个编码智能体与 6 个基准。 | [PDF](https://arxiv.org/abs/2611.34849) |
+| `2026` | **Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction** | Asset4D-Bench 通过 114 项条件评测编码智能体从图像/视频参考重建可编辑 Blender 3D/4D 场景及物体运动与交互关系的能力，并独立重开工程对照原生参考状态打分。 | [PDF](https://arxiv.org/abs/2611.33728) |
 | `2026` | **VeriWorld: A Verifiable Visual SWE-Bench for Spatial Reasoning in 3D Environments** | VeriWorld 在具备可执行动作与确定性验证器的交互式三维环境中对比视觉、结构化与联合输入，揭示感知到结构的推理鸿沟与协议敏感性。 | [PDF](https://arxiv.org/abs/2611.30226) |
+| `2026` | **From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment (S2Bench)** | S2Bench 将建筑场景级 Scan-to-BIM 形式化为 128 个真实点云扫描的 agentic 3D 编程重建基准，检验编码智能体在实时 CAD/BIM 内核中满足语义与工程约束的能力。 | [PDF](https://arxiv.org/abs/2611.28197) |
 | `2026` | **3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games** | 3D GameDev Arena 包含 14 类共 108 个超长程从零构建三维网页游戏任务，联合代码功能验收、智能体试玩与人类盲测偏好评估编码智能体。 | [PDF](https://arxiv.org/abs/2611.24073) |
 | `2026` | **OCTAVE: A Capability-Resolved Benchmark for End-to-End HTML5 Game Generation** | 针对 180 个 HTML5 游戏任务设置 1,800 条要求，通过静态源代码评判显式功能以及游戏系统间的深层关联。 | [PDF](https://arxiv.org/abs/2611.17681) |
 | `2026` | **VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender** | 用 242 个任务评估可执行 Blender 场景。Scene Check 重跑代码核对隐藏的 4D 场景事实，Screen Check 再检查这些事实能否在预览视频中看出来。 | [PDF](https://arxiv.org/abs/2611.15789) |
@@ -303,8 +328,13 @@
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models** | SceneMemBench 基于 33 个 Unreal 场景的 600 条受控轨迹与 60 条完整展开，分别诊断交互视频世界模型的已见视角回忆与新视角场景恢复能力，将记忆误差与轨迹漂移解耦。 | [PDF](https://arxiv.org/abs/2611.31803) |
+| `2026` | **PhyCoVE: Benchmarking Physical Counterfactual Video Editing across Diverse Material Dynamics** | PhyCoVE 构建 533 个覆盖刚体、弹性与流体力学的物理反事实视频编辑评测样本（仿真部分由编码智能体调用对应物理求解器生成），发现前沿模型仅能复现约七分之一的物理变化。 | [PDF](https://arxiv.org/abs/2611.29184) |
+| `2026` | **Non-penetrating World Models (NoPeBench)** | 提出 NoPeBench 评测交互式视频世界模型是否遵守障碍物碰撞约束而不穿模，并提出基于冻结 DiT 隐状态检测并修正不安全动作的轻量框架 NoPeWorld。 | [PDF](https://arxiv.org/abs/2611.27963) |
 | `2026` | **StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model** | StrideWorld 以运动前固定的真实初始几何和单步动作步幅为参照，揭示交互视频世界模型在相机漫游与组合路径下的场景形变与失速。 | [PDF](https://arxiv.org/abs/2611.24408) |
+| `2026` | **SciWorldBench: Do Video World Models Really Understand Scientific Experiments?** | SciWorldBench 通过仅改动单一实验条件却产生互斥结果的成对科学实验评测视频世界模型，要求成对视频全部符合科学规律才算通过，暴露模型依赖表面视觉先验的问题。 | [PDF](https://arxiv.org/abs/2611.20899) |
 | `2026` | **The Flip Test: Video World Models Fail to Learn the World State (FlipTest)** | 用近乎相同的初始帧、配对对照及密集参数扫描，测试视频预测能否在物理结果刚好翻转的边界上随之改变。 | [PDF](https://arxiv.org/abs/2611.19822) |
+| `2026` | **WorldFoundry: Towards Unified Infrastructure for World Intelligence** | WorldFoundry 构建覆盖视频、3D/4D、具身动作与交互世界系统的统一开源评测基础设施，登记 270 个模型、74 个基准与 62 项指标，并将执行就绪度与评测结论分离留痕。 | [PDF](https://arxiv.org/abs/2611.10771) |
 | `2026` | **WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration** | 用目标条件多模态 agent 在线调整相机动作，探测视频世界模型的长时空间一致性。 | [PDF](https://arxiv.org/abs/2610.39721) |
 | `2026` | **WMEval: Evaluating Interactive World Models Grounded on Physical Simulations** | 以 Unity 物理仿真为真值，对交互式世界模型进行感知、状态和物理因果层面的对齐评测。 | [PDF](https://arxiv.org/abs/2610.33894) |
 | `2026` | **Events, Not Pixels: Where World Models Get the Return Wrong** | 在匹配预算下用真实转移替换部分想象转移诊断回报误差；对所测模型，奖励或终止事件比视觉误差大的帧更影响回报。 | [PDF](https://arxiv.org/abs/2610.29435) |
@@ -328,11 +358,12 @@
 相关综述以视频模型或通用世界模型为中心；本综述以**可执行代码作为世界的载体**为纳入标准，按代码承担了世界的多少部分（纯状态 / 白模 + 生成式渲染 / 完整 3D）组织文献，视频模型只作为可选的渲染器出现。
 
 <details>
-<summary><strong>展开查看与 13 篇相关综述的逐条对比</strong></summary>
+<summary><strong>展开查看与 14 篇相关综述的逐条对比</strong></summary>
 
 | 年份 | 相关综述 | 与本综述的区别 | 链接 |
 |---|---|---|:-:|
 | `2026` | **Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond** | 该综述以视频渲染器为中心，按上游规格阶梯（T0–T3b）组织条件视频生成，代码引擎只是其中一种上游代理源。本综述以可执行代码世界本身为中心，覆盖纯状态动力学（01）、白模加生成式渲染（02）与完整三维世界构建（03），并用 L0–L4 拆解上游状态决定权。 | [Project](https://genrender-hub.github.io/) |
+| `2026` | **When the World Is the Test Suite: Agentic Intelligence for the Physical World** | 该综述从“物理世界即测试集”的广义视角梳理面向机器人、实验室与控制器的编程智能体（涵盖策略、奖励、任务与仿真测试）；本综述则聚焦于以可执行代码承载持久世界状态、转移规则或 3D 结构的世界模型及其 L0–L4 决定权与渲染契约。 | [PDF](https://arxiv.org/abs/2611.22291) |
 | `2026` | **Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement** | 该综述以视频生成模型为中心，梳理围绕它构建的 agent harness（视频制作、交互式世界建模、递归自我改进），代码只是 harness 的组件之一。本综述以代码为世界的载体：代码承担状态与规则、白模世界或完整 3D 世界，视频模型只是可选的渲染器之一。 | [PDF](https://arxiv.org/abs/2610.40191) |
 | `2026` | **Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence** | 该文从自进化具身编码智能体视角结合 Code as Policy 与 Code as World；本综述专门系统展开 Code as World 在状态动力学、代理生成渲染与三维世界构建上的完整谱系。 | [PDF](https://arxiv.org/abs/2609.35432) |
 | `2026` | **AI for Games in the Foundation Model Era** | 该综述覆盖游戏领域的方方面面，包括学习型游戏世界模型与 AI 辅助开发。本综述中游戏只是若干领域之一，重点是以可执行代码写成的游戏规则与世界。 | [PDF](https://arxiv.org/abs/2609.16679) |

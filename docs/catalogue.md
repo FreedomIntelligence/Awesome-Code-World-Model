@@ -4,7 +4,7 @@
 
 [← Browse the paper collection](../README.md#paper-collection) · [Structured data](../data/papers.json) · [BibTeX](../papers.bib)
 
-**201 source records** · literature cutoff **2026-11-26** · metadata snapshot **2026-11-26**.
+**234 source records** · literature cutoff **2026-11-29** · metadata snapshot **2026-11-29**.
 
 Review: **FT** = targeted full-text sections · **A** = metadata and abstract · **M** = bibliographic metadata.
 
@@ -12,15 +12,19 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 [Three-family taxonomy →](coarse-taxonomy.md) · [Paper master list →](paper-master-list.md)
 
-## WorldCoder-type · Programmatic Dynamics (50)
+## WorldCoder-type · Programmatic Dynamics (54)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
+| 2026-11-25 | [Do We Still Need Reinforcement Learning When We Can Read the World Model?](https://arxiv.org/abs/2611.34656) | Studies coding agents that inspect readable environment source code to directly synthesize and iteratively refine executable decision policies, matching or outperforming task-specific RL with far fewer interactions. | core | A |
 | 2026-11-24 | [CodeWAM: A Code World Action Model for End-to-End Autonomous Driving](https://arxiv.org/abs/2611.32483) | Represents ego-vehicle motion under candidate plans with executable dynamics code paired with a learned visual scene model to evaluate future consequences in end-to-end driving. | core | A |
+| 2026-11-18 | [ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation](https://arxiv.org/abs/2611.24517) | Compiles natural-language requests into executable, data-grounded social simulations by composing 26 atomic state-transition operations over census, geospatial, and real network data, paired with ABSBench (193 tasks). | core | A |
+| 2026-11-08 | [Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](https://arxiv.org/abs/2611.11344) | Represents visual scenes as explicit executable world states inside a physics engine so a reasoner can execute viewpoint transformations and use computed measurements and diagnostic renders to ground VLM spatial reasoning. | core | A |
 | 2026-11-02 | [Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description to Evaluation](https://arxiv.org/abs/2611.02807) | Encodes narrative events as operations with explicit preconditions and effects. Three experience managers act on the same facts and goals, making their story trajectories comparable as plans. | enabling | A |
 | 2026-10-29 | [Algebraic World Model: From Exploration to Proofs](https://arxiv.org/abs/2610.40503) | Explores unknown games with executable Python hypotheses, typed rules, and Lean formalization for reachability and impossibility proofs. | core | A |
 | 2026-10-26 | [PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds](https://arxiv.org/abs/2610.34921) | Has a shared VLM propose executable physical worlds while a deterministic engine verifies counterfactual branches and produces answer-bound training tasks. | enabling | A |
 | 2026-10-24 | [Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players **(AutoTavern)**](https://arxiv.org/abs/2610.33845) | A self-improving research-agent system builds and verifies a faithful Hearthstone Battlegrounds simulator, then trains agents against calibrated opponents. | adjacent | A |
+| 2026-10-23 | [Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning](https://arxiv.org/abs/2610.32433) | Closes a self-improvement loop of executable environments, execution-verified self-play, and rule evolution where running programs render videos with ground-truth event intervals to train temporal video reasoning without external video labels. | core | A |
 | 2026-10-18 | [LLM Agents as Suppliers of Physical System Models: Calibration and Acceptance in Modelica](https://arxiv.org/abs/2610.25019) | Studies LLM coding agents that assemble and calibrate executable Modelica physical-system models from descriptions and data, with acceptance based on behavioral fit, invariants and interpretability. | core | A |
 | 2026-10-14 | [Neurosymbolic Learning of Interpretable World Models **(CGWM)**](https://arxiv.org/abs/2610.19955) | Learns visual concept grounding while a parameter-free predictor applies supplied temporal-logic transition rules; planning differentiates through symbolic imagined trajectories. | adjacent | FT |
 | 2026-10-13 | [A Declared World Model: Language Models Write the Rules of the Scene They are Shown](https://www.preprints.org/manuscript/202610.1139) | A language model writes world rules from a labelled scene graph. A deterministic engine checks proposed actions and computes next states. Experiments test whether generated rules transfer beyond the observed layout. | core | FT |
@@ -68,13 +72,17 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2017 | [Game Engine Learning from Video](https://www.ijcai.org/proceedings/2017/518) | Learns executable game-engine rules from video and evaluates future-state prediction and agent training. | historical | A |
 
 <details>
-<summary>Evidence notes (31)</summary>
+<summary>Evidence notes (35)</summary>
 
+- **Do We Still Need Reinforcement Learning When We Can Read the World Model?:** Evaluates policy synthesis when environment source code is readable versus black-box access across decision-making benchmarks; code-reading agent builds executable policies rather than learning a latent simulator.
 - **CodeWAM:** Executable code models ego-state transitions for planning evaluation rather than driving a generative proxy video renderer.
+- **ABSClaw:** Demonstrates execution up to 25 million agents across 13 population-scale simulations via lifecycle-scoped runtime skills.
+- **Spatial Harness:** Evaluated on MindCube, SAT, MMSI-Bench, and SpatialRGPT-Bench; rendered views serve as diagnostic inspection of executable engine states rather than generative appearance synthesis.
 - **Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description to Evaluation:** The shared symbolic rules are supplied by the platform. The experiment compares narrative managers in one scenario.
 - **Algebraic World Model:** This is a direct programmatic-dynamics addition: executable hypotheses are tested against observations and used to predict unseen transitions. The Lean proof layer strengthens verification but does not change the primary family. Date follows arXiv v1 metadata; no venue assignment is inferred.
 - **PhysEvolve:** Included as an enabling executable-world pipeline: program proposals and deterministic physics provide the external source of truth, while the main downstream target is physical reasoning training. Date follows arXiv v1 metadata; no venue assignment is inferred.
 - **AutoTavern:** Relevant because agents build an executable game environment, but the main contribution is the research-agent loop rather than a code world model method. Date follows arXiv v1 metadata; no venue assignment is inferred.
+- **Tempo-Zero:** Program execution provides deterministic ground-truth event intervals and rule-curriculum evolution; rendered clips act as execution-verified training supervision.
 - **LLM Agents as Suppliers of Physical System Models: Calibration and Acceptance in Modelica:** Models are built from library components under partially specified handovers; fitting does not identify a unique true structure. The paper explicitly distinguishes data fit from physical validity and interpretable model acceptance. Date records arXiv v1; earlier external releases were not exhaustively audited.
 - **CGWM:** Complete deterministic transition knowledge is assumed; only the encoder is trained. S/E refer to executable declarative logic, not induced program code. Fully observable deterministic environments are the reported setting. Date records arXiv v1; earlier external releases were not exhaustively audited.
 - **A Declared World Model:** Rules are declared as a program and executed for action acceptance and state updates; generated observation code is not established. Perception is held perfect. Abstract reports layout-bound rules from a single scene; separating facts/rules or varying layouts can improve lifting. These controlled results do not establish arbitrary visual-world reconstruction. Exact v1 posting date on the publisher page; not a claim about any earlier informal manuscript.
@@ -104,17 +112,26 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 </details>
 
-## Code-as-World-type · Whitebox Worlds + Generative Rendering (31)
+## Code-as-World-type · Whitebox Worlds + Generative Rendering (40)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
+| 2026-11-25 | [Neural Rendering Compiler: Generative Video Models as Programmable Renderers **(NeurCo)**](https://arxiv.org/abs/2611.34680) | Probes frozen generative video models to build model-specific capability manuals, then compiles a model-agnostic intermediate representation of objects, constraints, events, and cameras into reliable execution strategies, paired with VComBench (380 tasks). | core | A |
+| 2026-11-25 | [DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) | Couples coding agents with generative rendering to synthesize photorealistic robot demonstrations: agents build real-to-proxy video pairs to train a renderer and write executable simulator interaction programs whose proxy videos are translated into realistic observations. | core | A |
+| 2026-11-24 | [Simulator-as-Proxy World Model for Robot Manipulation **(SimPWM)**](https://arxiv.org/abs/2611.32786) | Uses a rule-based simulator over a 3D robot model and object points as an explicit proxy for a generative video renderer, and freezes simulated objects under recorded arm motion to test whether video models genuinely follow proxy state. | core | A |
+| 2026-11-24 | [MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction](https://arxiv.org/abs/2611.32462) | Instantiates multi-reference image composition as an executable Blender 3D proxy scene that a coding agent inspects and refines against the instruction before passing the proxy render as a visual plan to a trained image generator. | core | A |
+| 2026-11-24 | [A Mesh to Remember: Persistent Appearance for Interactive Video Worlds **(M2R)**](https://arxiv.org/abs/2611.32445) | A few-step causal video renderer that stores generated appearance features directly on object mesh surfaces and retrieves them via rasterization on revisit, transferring zero-shot to coding-agent worlds at 720p 40 FPS. | core | A |
+| 2026-11-21 | [Eidetic Code World Model **(Paintress)**](https://arxiv.org/abs/2611.28878) | Couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory (separating confidence-gated writing from refined reading) to retain generated visual appearance across camera revisits, paired with the Expedition-33 benchmark. | core | A |
 | 2026-11-20 | [Zing-1.0: A Playable World System Built on Controllable Rendering](https://arxiv.org/abs/2611.27336) | An executable engine resolves player actions under world rules and emits proxy video to a block-causal streaming renderer synchronized with simulation updates. | core | A |
 | 2026-11-19 | [ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds](https://arxiv.org/abs/2611.25838) | Autoregressive video diffusion renderer with dynamic-context learning, recurrent history compression and cross-representation flow alignment for sustained rendering from game-engine proxies. | enabling | A |
 | 2026-11-18 | [WorldRuler: Interactive World Modeling under Configurable Rules](https://arxiv.org/abs/2611.24869) | Organizes user-defined rules, dependencies and object states in an executable 3D rule graph coupled in a closed loop with video generation and perceptual feedback across save-and-load. | core | A |
 | 2026-11-17 | [Code World Model 2.0: Towards Infinite Controllable Video Generation **(Invoker-Render)**](https://arxiv.org/abs/2611.22925) | Pairs bidirectional creation and four-step causal streaming via ProForcing over multi-granularity structural proxies, an appearance reference and language, while the upstream engine supplies state and motion. | enabling | FT |
 | 2026-11-14 | [GameWM: Toward Next-Generation Video Games with Interaction-Centric World Models](https://arxiv.org/abs/2611.19247) | A game engine computes event timing, outcomes and camera state. A video model renders the interaction, allowing the same mechanic to take different visual forms. | core | A |
 | by 2026-11-12 | [Streaming Code World Model **(Streaming CWM)**](https://github.com/TingtingLiao/streaming-code-world-model) | Implements causal four-step chunked streaming video generation over depth and semantic proxies exported from Code World Model and CARLA driving state. | enabling | FT |
+| 2026-11-12 | [BWM-Forge: Agentic World Programming for Embodied Intelligence](https://arxiv.org/abs/2611.16221) | Multi-agent world-programming framework where coding agents construct editable Blender scene programs specifying objects, robot motion, and cameras to emit structural proxy videos refined by a generative video model, with experience reuse across tasks. | core | A |
 | 2026-11-11 | [CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models](https://arxiv.org/abs/2611.15602) | Renders two players’ views jointly from a shared programmable 3D proxy and RGB references. Synchronized GTA V observations test whether characters retain their appearance across viewpoints. | enabling | A |
+| 2026-11-09 | [PhysOPSD: Code as Privilege for Physically Plausible Video Generation](https://arxiv.org/abs/2611.12411) | Uses executable physical simulation programs generated by PhysOPSD-Engine as privileged physical context for on-policy self-distillation of video generative models, exposing causal dynamic shifts via controlled parametric variations under shared rollout noise. | core | A |
+| 2026-11-06 | [Video-Coder: Reinforcing Agentic Coding for Video Generation](https://arxiv.org/abs/2611.09894) | Trains a code-driven video generation agent via SFT and harness-native RL (annealing from execution rewards to video rewards) to autonomously write and execute dynamic 3D scene programs producing Draft Videos that condition downstream video generators. | core | A |
 | 2026-10-29 | [Fight World Model: Customizable Combat through Visual Interaction Proxies](https://arxiv.org/abs/2610.40607) | Separates executable combat state and rule resolution from video rendering with identity- and timing-aligned interaction proxies; tests rule changes and customization. | core | A |
 | 2026-10-29 | [Wizard: Manipulate Any World in Real Time via Agentic Control](https://arxiv.org/abs/2610.40339) | Combines structured skeleton/geometry proxies with an agentic framework that maintains game state for real-time, generalizable video-world control. | adjacent | A |
 | by 2026-10-26 | [EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://github.com/VAST-AI-Research/EdenLive) | A generative renderer maps upstream reference video, a target first frame and a prompt to enhanced video. The upstream program maintains state and rules. Released tooling also includes a prompt-to-playable-game skill and workbench. | enabling | FT |
@@ -141,15 +158,24 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2025-12-29 | [Web World Models](https://arxiv.org/abs/2512.23676) | Web World Models uses typed web state and code-defined rules as the substrate for persistent, generative worlds. | core | FT |
 
 <details>
-<summary>Evidence notes (28)</summary>
+<summary>Evidence notes (37)</summary>
 
+- **NeurCo:** Renderer-interface compilation layer evaluated on Wan, Minimax H3, and Seedance 2.5 across 380 compositional tasks.
+- **DemoFoundry:** Policies trained on DemoFoundry trajectories outperform raw simulation and approach real-demonstration performance; automated execution checks filter trajectories before rendering.
+- **SimPWM:** Diagnostic counterfactual freeze tests on unseen DROID setups expose divergence across video backbones (MiniMax-H3 vs. LTX-2.3) and non-rigid failure cases (cloth/rope).
+- **MAGPIE:** Static multi-reference image synthesis counterpart to proxy-conditioned video worlds; trained on MAGPIE-Instruct-3K and evaluated on DreamOmni2 and SconeEval.
+- **M2R:** Renderer-side memory system trained only on synthetic data; explicitly targets explicit 3D proxy worlds generated by coding agents and text-to-3D systems.
+- **Paintress:** Evaluated on Expedition-33 across 11 static scenes and 15/30/60 s absences against CWM, AgentGarten, and Lyra 2.0.
 - **Zing-1.0:** Cited in Survey §5 for block-causal rendering synchronized to simulation updates and action-mediated feedback.
 - **ContextRenderer:** Renderer-side counterpart for engine-provided proxies; introduces the WorldPrism multi-proxy gameplay dataset.
 - **WorldRuler:** Connects rule execution, video generation and perceptual feedback with dynamic object binding and RuleVerse annotations.
 - **Invoker-Render:** Upgraded from project record invoker-render to arXiv:2611.22925; official repository at https://github.com/inclusionAI/CodeWorldModel.
 - **GameWM:** The engine retains authority over event outcomes.
 - **Streaming CWM:** Project repository and Hugging Face checkpoints verified available by 2026-11-12; extends Code World Model proxies to causal chunk streaming.
+- **BWM-Forge:** Evaluated on 15 tasks across 5 robot types against LingBot-World Base Cam; baseline scores higher on dynamic degree while BWM-Forge improves consistency and controllability.
 - **CoCode-World:** The paired proxies derive from map geometry and recorded engine state. The evaluated capability is cross-view rendering.
+- **PhysOPSD:** Uses executable code worlds as privileged post-training supervision rather than runtime conditioning at inference.
+- **Video-Coder:** Releases Video-Coder-SFT-6k, Video-Coder-RL-2k, and Video-Coder Harness; improves Minimax-H3 on PhyGenBench and VBench-2.0.
 - **Fight World Model:** The abstract describes an executable engine as the source of combat state and a deterministic proxy compiler for the renderer. This is a code-as-world design, not evidence that the combat rules were induced from unknown observations. Date follows arXiv v1 metadata; no venue assignment is inferred.
 - **Wizard:** Useful adjacent video-world comparison. The abstract does not establish executable code as the world representation, so it is not assigned to Code-as-World-type. Date follows arXiv v1 metadata; no venue assignment is inferred.
 - **EdenLive:** S/E belong to the generated or existing upstream game, not to the neural renderer. O does not apply: predicted observations are video, not code.  Current official README confirms released code and weights. October 18 release date was not established from accessible primary history; API returned rate-limit 403. Do not label October 18 as first publication.
@@ -174,13 +200,22 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 </details>
 
-## VibeWorlding-type · Agentic 3D World Construction (45)
+## VibeWorlding-type · Agentic 3D World Construction (54)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
+| 2026-11-25 | [SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling](https://arxiv.org/abs/2611.34414) | Introduces labeled 3D bounding-box semantic proxies serialized as text and rendered views (via ProxyStudio) so users can interactively steer coding agents during object- and scene-level 3D modeling without extra training. | core | A |
+| 2026-11-25 | [Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos](https://arxiv.org/abs/2611.33705) | Four-agent framework that reconstructs editable, simulation-ready laboratory equipment with articulated joints and internal cavities from operation videos via Blender authoring, verification, and execution-guided simulation integration. | core | A |
+| 2026-11-24 | [Playfulness as Feedback for Agentic Game Development **(Play2Evolve)**](https://arxiv.org/abs/2611.33457) | Recursive agentic game-development framework (Initialization, Refinement, Evolution) that uses automated playtesting feedback to fix functionality and propose new gameplay goals while pairing code with video-generated visual assets. | core | A |
+| 2026-11-24 | [EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation](https://arxiv.org/abs/2611.32534) | Task-driven simulation generation platform where coding agents jointly author and iteratively debug executable scene, task, robot-behavior, and stateful rubric programs under closed-loop simulation feedback and independent review. | core | A |
+| 2026-11-24 | [CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction](https://arxiv.org/abs/2611.31976) | Multi-agent framework (Object, HOI, and Evaluator agents) that writes physically plausible 4D hand-object interaction programs across multiple material solvers and verifies physical laws, paired with CodeHOI-Bench (100 tasks). | core | A |
+| 2026-11-22 | [GameAnything: From Any Inspirations to Playable Game Worlds](https://arxiv.org/abs/2611.29238) | Open-source agentic platform that turns multimodal inspirations into playable extensions of existing games via coding agents, an independent playtesting critic, persistent development state, and reusable memory, paired with GameAnything-Bench. | core | A |
+| 2026-11-21 | [3DCodeFactory: Scaling Training Data for 3D Code Agents](https://arxiv.org/abs/2611.28783) | Automated data-synthesis pipeline that converts raw text into visual anchors, modeling specs, functional rubrics, and 5,045 filtered multi-turn 3D scene coding trajectories (3DCodeFactory-Data) for training 3D code agents. | core | A |
+| 2026-11-18 | [Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning **(LightHarness)**](https://arxiv.org/abs/2611.24565) | Training-free VLM agentic framework for image-to-code 3D scene reconstruction that uses intrinsic geometric/illumination cues and a Lighting Reasoning Memory to decouple geometry, material, and lighting errors across iterative code revisions. | core | A |
 | 2026-11-13 | [TelePhysica: Agentic Reconstruction of Physically Interactive Scenes](https://arxiv.org/abs/2611.18078) | Reconstructs visual meshes and executable physical models from a photograph, checks equilibrium, then simulates interventions such as reversing an applied force. Simulated trajectories can also guide video synthesis. | core | A |
 | 2026-11-13 | [SceneAgent: A Multi-Agent Framework for Portable Game Scene Generation **(SceneAgent (portable game scenes))**](https://arxiv.org/abs/2611.17821) | Stores the evolving game scene in a persistent SceneContext. Builder agents reuse layout skills across engines while adapters translate coordinates, bind assets and export scenes. | core | A |
 | 2026-11-07 | [BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://arxiv.org/abs/2611.10768) | Trains open-weight MLLM agents to edit explicit 3D scenes via Blender Python code inside an isolated deterministic sandbox with structured state export and multi-turn RL rewards. | core | A |
+| 2026-10-29 | [DyCraft: An Agentic System for Long-Horizon 4D Scene Generation](https://arxiv.org/abs/2610.40754) | Decomposes agentic long-horizon animated 3D scene coding into static scene synthesis followed by a 3D storyboard of independently verified keyframe poses and local motion authoring, reducing interpenetration and physical support violations. | core | A |
 | 2026-10-29 | [Gym-Anything for Robotics: Scaling physical simulations with digital agents](https://arxiv.org/abs/2610.40565) | Treats simulation creation as a coding-agent task and releases RoboWorld environments plus an adversarial creation-audit loop for physical simulation construction. | enabling | A |
 | 2026-10-28 | [Cinematize from Unreal: Agentic Choreography for Controllable World Simulation **(CineU)**](https://arxiv.org/abs/2610.38468) | Uses an Unreal project as a persistent inspectable world; agent-generated code performs geometry- and capability-constrained operations with verification and localized repair. | core | A |
 | 2026-10-27 | [Learning to Code the World: Harness Evolution for Compositional 3D Reconstruction **(SceneEvolve)**](https://arxiv.org/abs/2610.37046) | Represents compositional 3D scenes as executable code and evolves the reconstruction harness while fixing model parameters, action semantics, and execution backend. | core | A |
@@ -225,11 +260,20 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2013-02 | [Procedural content generation for games](https://doi.org/10.1145/2422956.2422957) | Historical reference on procedural content generation for games; bibliographic metadata reviewed. | enabling | M |
 
 <details>
-<summary>Evidence notes (34)</summary>
+<summary>Evidence notes (43)</summary>
 
+- **SemProxy:** Evaluated across object- and scene-level modeling tasks and a human-agent collaborative user study.
+- **Lab2Sim:** Demonstrated on human and robot lab scenes including valve-controlled drainage in RoboTwin.
+- **Play2Evolve:** Evaluated on GameCraft-Bench (60.05 vs. 52.46 for Play2Code) and human playfulness ratings.
+- **EmbodiedStudio:** Binds forward construction and execution experience to frozen environment revisions for repeatable evaluation.
+- **CodeHOI:** Transfers generated 4D interaction programs to an independent physics engine across four material categories.
+- **GameAnything:** Evaluates nine coding-agent configurations on both functional correctness and exploratory gameplay quality.
+- **3DCodeFactory:** Fine-tuned Qwen3.5-9B and Qwen3.8-27B improve across BlenderWorld, P3D-Bench, and 3DCodeBench.
+- **LightHarness:** Targets editable programmatic 3D scene reconstruction under complex shadows and partially visible light sources.
 - **TelePhysica:** Primary placement follows the reconstructed, independently executable physical scene. The video renderer consumes its simulated trajectories.
 - **SceneAgent (portable game scenes):** GameSceneBench covers 69 indoor and outdoor prompts. This is Xingyi Li et al.’s portable game-scene framework.
 - **BlenderFORGE:** Covers object placement, shape-key editing, lighting and materials with state-verifiable execution rewards.
+- **DyCraft:** Evaluated on 24 long-horizon multi-shot animation tasks covering humanoid robots, characters, and physical mechanisms.
 - **Gym-Anything:** This is an enabling simulator-construction resource. It is included because coding agents create and audit the executable simulations; robot policy learning is downstream evidence. Date follows arXiv v1 metadata; no venue assignment is inferred.
 - **CineU:** CineU is included because executable engine state and agent-generated operations are central to the abstract. Cinematic choreography is the application, not the inclusion criterion. Date follows arXiv v1 metadata; no venue assignment is inferred.
 - **SceneEvolve:** The work targets reusable reconstruction procedures and executable scene code. Harness evolution is recorded as a lifecycle mechanism; it does not create a separate repository family. Date follows arXiv v1 metadata; no venue assignment is inferred.
@@ -264,7 +308,7 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 </details>
 
-## Other · GUI world models (25)
+## Other · GUI world models (26)
 
 GUI, web, and computer-use world models kept outside the three families.
 
@@ -273,6 +317,7 @@ GUI, web, and computer-use world models kept outside the three families.
 | 2026-11-24 | [Interactive Neural Computers](https://arxiv.org/abs/2611.32811) | Trains an end-to-end desktop world model with surprise-gated slot memory and residual latent rendering to predict post-action screens and recall off-screen files. | adjacent | A |
 | 2026-11-04 | [MKD2World: A Typed Spatial MarkDown World Model For Web Agents](https://arxiv.org/abs/2611.06544) | Serializes desktop web interfaces into Typed Spatial Markdown encoding element types, bounding boxes and control states for action-conditioned next-state prediction in web agents. | adjacent | A |
 | 2026-11-02 | [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) | Coding agents extend Dockerized replicas of real websites as new tasks arrive. Human contributors check visual fidelity and workflow behavior across 153 environments. | resource | A |
+| 2026-10-29 | [Beyond Plausible Prediction: Safety Sufficiency in Web World Models **(SafeWebWorld)**](https://arxiv.org/abs/2610.40798) | Evaluates web world models on safety sufficiency across five web-safety domains (SafeWebWorld), showing that semantically plausible next-state predictions (86.1%) frequently fail to preserve policy-decisive information for EXECUTE/ASK/BLOCK decisions. | benchmark | A |
 | 2026-10-19 | [Agent World Model in the Wild: Computer-Use Agent Environment Synthesis **(WildAWM)**](https://arxiv.org/abs/2610.26828) | Synthesizes executable computer-use worlds spanning GUI, MCP and CLI interfaces, with replayable state-building programs and execution-based task/verifier quality gates for agent training. | core | FT |
 | 2026-10-17 | [Beyond Next-Screen Prediction: The Decision Value of GUI World Models](https://arxiv.org/abs/2610.24372) | Controls prediction presentation and supervision when comparing GUI lookahead with a directly learned action ranker, testing the incremental decision value of predicted screens. | comparator | A |
 | 2026-10-09 | [Latent World Action Model for GUI Agents](https://arxiv.org/abs/2610.14228) | Replaces full-screen pixel reconstruction with action-aware contrastive latent transition prediction and joint action selection for GUI agents. | adjacent | A |
@@ -296,20 +341,29 @@ GUI, web, and computer-use world models kept outside the three families.
 | 2025-12-16 | [MobileWorldBench: Towards Semantic World Modeling For Mobile Agents](https://arxiv.org/abs/2512.14014) | MobileWorldBench evaluates semantic mobile state transitions and their usefulness for GUI agents. | benchmark | A |
 | 2025-04-15 | [ViMo: A Generative Visual GUI World Model for App Agents](https://arxiv.org/abs/2504.13936) | ViMo models mobile GUI futures through graphic and textual decomposition. | comparator | A |
 
-## Other · Benchmarks (37)
+## Other · Benchmarks (46)
 
 Benchmarks and diagnostic studies. The README and master list group them by what they evaluate.
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
+| 2026-11-25 | [Real2SimLab: A Unified Platform for Real-to-Simulation Transfer](https://arxiv.org/abs/2611.34849) | Unified evaluation and data-generation platform for real-to-simulation transfer that executes agent-written simulation programs from real videos and grades them with each benchmark’s native scorer, spanning 47 coding agents across 6 benchmarks. | benchmark | A |
+| 2026-11-25 | [Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction](https://arxiv.org/abs/2611.33728) | Benchmarks whether coding agents recover objects, motion, and physical interactions from image or video references as editable Blender scenes across 114 conditions, independently reopening projects to score dynamics and inter-object relations. | benchmark | A |
+| 2026-11-24 | [SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models](https://arxiv.org/abs/2611.31803) | Benchmarks seen-view recall versus novel-view recovery in interactive video world models across 600 controlled trajectories and 60 full rollouts in 33 Unreal Engine scenes, separating memory errors from trajectory drift. | benchmark | A |
 | 2026-11-23 | [VeriWorld: A Verifiable Visual SWE-Bench for Spatial Reasoning in 3D Environments](https://arxiv.org/abs/2611.30226) | Evaluates spatial reasoning in interactive 3D environments with executable actions and deterministic verification across matched visual, structured and combined input channels. | benchmark | A |
+| 2026-11-22 | [PhyCoVE: Benchmarking Physical Counterfactual Video Editing across Diverse Material Dynamics](https://arxiv.org/abs/2611.29184) | Benchmarks physical counterfactual video editing across 533 cases covering rigid, elastic, and fluid dynamics (with simulated cases constructed by coding agents using material solvers and PBR), showing frontier models reproduce only ~1/7 of target physical changes. | benchmark | A |
+| 2026-11-20 | [From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment **(S2Bench)**](https://arxiv.org/abs/2611.28197) | Formulates scene-level Scan-to-BIM as an agentic 3D coding benchmark across 128 real-world point-cloud scans in five built-environment domains, testing whether coding agents reconstruct semantically labeled, constraint-valid engineering models in a live CAD/BIM kernel. | benchmark | A |
+| 2026-11-20 | [Non-penetrating World Models **(NoPeBench)**](https://arxiv.org/abs/2611.27963) | Introduces NoPeBench to evaluate whether interactive video world models respect physical obstacles instead of penetrating walls, and proposes NoPeWorld to detect and intercept unsafe actions from frozen DiT hidden states. | benchmark | A |
 | 2026-11-18 | [StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model](https://arxiv.org/abs/2611.24408) | Evaluates interactive video world models against pre-motion ground-truth start geometry and calibrated per-action camera strides, exposing severe scene deformation under free-scale baselines. | benchmark | A |
 | 2026-11-18 | [3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](https://arxiv.org/abs/2611.24073) | Benchmarks coding agents on 108 long-horizon from-scratch 3D browser game tasks across 14 genres using functional code acceptance, agent playtesting and blind human preference. | benchmark | A |
+| 2026-11-16 | [SciWorldBench: Do Video World Models Really Understand Scientific Experiments?](https://arxiv.org/abs/2611.20899) | Evaluates video world models using paired scientific experiments that vary a single condition to yield mutually exclusive outcomes, requiring both videos in a pair to match scientific truth to expose superficial visual priors. | benchmark | A |
 | 2026-11-15 | [The Flip Test: Video World Models Fail to Learn the World State **(FlipTest)**](https://arxiv.org/abs/2611.19822) | Uses near-identical initial frames, matched controls and dense parameter sweeps to test whether video predictions change at the physical boundary where an outcome flips. | benchmark | A |
 | 2026-11-13 | [OCTAVE: A Capability-Resolved Benchmark for End-to-End HTML5 Game Generation](https://arxiv.org/abs/2611.17681) | Evaluates generated HTML5 games against 1,800 requirements across 180 tasks. Static source inspection scores specified features and deeper relationships among game systems. | benchmark | A |
 | 2026-11-12 | [WorldDraft: If Code Builds the World, Can Video Models Just Render It?](https://arxiv.org/abs/2611.16217) | Across 432 paired cases from 48 executable 4D world families, varies proxy detail and appearance cues while holding dynamics fixed. Scores motion and camera preservation separately from target appearance. | benchmark | A |
 | 2026-11-11 | [VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender](https://arxiv.org/abs/2611.15789) | Tests executable Blender scenes on 242 briefs. Scene Check reruns code against hidden 4D facts, and Screen Check judges whether the verified facts are visible in the rendered preview. | benchmark | A |
 | 2026-11-10 | [Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning](https://arxiv.org/abs/2611.14419) | Evaluates formal models generated as partially observable stochastic games on 44 scenarios. Mechanical checks, structural agreement and semantic judgments test different aspects of fidelity. | benchmark | A |
+| 2026-11-09 | [How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time **(MechEval)**](https://arxiv.org/abs/2611.12324) | Introduces MechEval, labeling 69 recurring mechanics across 20 program-defined ARC-AGI-3 games to measure how many exposures a world model needs to predict novel mechanics at test time, alongside a test-time-trained baseline (WARC). | benchmark | A |
+| 2026-11-07 | [WorldFoundry: Towards Unified Infrastructure for World Intelligence](https://arxiv.org/abs/2611.10771) | Open-source evaluation infrastructure and registry spanning 270 world-model entries, 74 benchmarks, and 62 metrics across video, 3D/4D, embodied action, and interactive systems, with explicit manifests separating execution readiness from evaluative claims. | resource | A |
 | 2026-11-06 | [Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](https://arxiv.org/abs/2611.09017) | Evaluates coding agents on 145 object, scene and interactive-world tasks. Open-world tests distinguish working local mechanisms from activities requiring clearance and persistent state. | benchmark | A |
 | 2026-10-29 | [WorldProbe: When Video World Models Fall Apart under Long-Horizon Spatial Exploration](https://arxiv.org/abs/2610.39721) | Uses a goal-conditioned agent to adapt camera actions online and probe long-horizon spatial consistency in video world models. | benchmark | A |
 | 2026-10-28 | [3DCodeEdit: Benchmarking Instruction-Guided 3D Program Editing](https://arxiv.org/abs/2610.38231) | Benchmarks instruction-guided edits to Blender programs and uses render-based checklists to expose geometric-foresight failures. | benchmark | A |
@@ -340,13 +394,14 @@ Benchmarks and diagnostic studies. The README and master list group them by what
 | 2025-02-28 | [WorldModelBench: Judging Video Generation Models As World Models](https://arxiv.org/abs/2502.20694) | WorldModelBench evaluates video world models using instruction adherence, physical plausibility, and human preferences. | benchmark | FT |
 | 2025-02-18 | [Text2World: Benchmarking Large Language Models for Symbolic World Model Generation](https://arxiv.org/abs/2502.13092) | Text2World evaluates text-to-PDDL world-model generation with diverse domains and execution-based criteria. | benchmark | A |
 
-## Related surveys (13)
+## Related surveys (14)
 
 Surveys compared against in the README.
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
 | by 2026-11-26 | [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond **(GenRender)**](https://genrender-hub.github.io/) | Surveys conditional video models as generative renderers along a T0–T3b specification ladder covering appearance/structure conditioning, pre-sampled versus causally streamed proxies, 68 systems and 29 benchmarks. | survey | FT |
+| 2026-11-17 | [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) | Surveys agentic intelligence for the physical world where coding agents write, test, and repair programs for robots, laboratories, and controllers—treating physical trials, simulators, traces, and formal checks as the test suite. | survey | A |
 | 2026-10-29 | [Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement](https://arxiv.org/abs/2610.40191) | Surveys agent harnesses for video production, interactive world modeling, and recursive self-improvement; it is a related survey rather than a core code-world method. | survey | A |
 | 2026-09-28 | [Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) | Frames Physical Coding around Code as World for explicit object, relation and constraint state and Code as Policy for tool-mediated execution, verification and self-evolution. | survey | A |
 | 2026-09-15 | [AI for Games in the Foundation Model Era](https://arxiv.org/abs/2609.16679) | Surveys AI across the game lifecycle in six roles, from playing and modeling games to building, adapting at runtime and testing them. | survey | A |

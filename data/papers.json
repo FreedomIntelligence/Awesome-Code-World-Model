@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-26",
-  "literature_cutoff": "2026-11-26",
+  "updated_on": "2026-11-29",
+  "literature_cutoff": "2026-11-29",
   "description": "Curated source records for a code world model survey. Source counts are bibliographic records, not unique-method counts. Review depth refers to citation and mechanism checking, not experiment reproduction.",
   "sections": [
     {
@@ -7075,6 +7075,1201 @@
       ],
       "summary": "An executable engine resolves player actions under world rules and emits proxy video to a block-causal streaming renderer synchronized with simulation updates.",
       "evidence_notes": "Cited in Survey §5 for block-causal rendering synchronized to simulation updates and action-mediated feedback."
+    },
+    {
+      "id": "2611.34656",
+      "citation_key": "cwm_2611_34656",
+      "title": "Do We Still Need Reinforcement Learning When We Can Read the World Model?",
+      "authors": [
+        "Mingchao Zhang",
+        "Miduo Cui",
+        "Kangze He",
+        "Yuanjun Li",
+        "Dapeng Li",
+        "Ce Zhang",
+        "Chuanchen Luo",
+        "Xue Yan",
+        "Mingzhe Xing",
+        "Zhumin Chen",
+        "Hangyu Mao",
+        "Bin Zhang",
+        "Zhiwei Xu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-25",
+      "source_url": "https://arxiv.org/abs/2611.34656",
+      "arxiv_id": "2611.34656",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "readable-world-model",
+        "policy-synthesis",
+        "coding-agent",
+        "model-based"
+      ],
+      "summary": "Studies coding agents that inspect readable environment source code to directly synthesize and iteratively refine executable decision policies, matching or outperforming task-specific RL with far fewer interactions.",
+      "evidence_notes": "Evaluates policy synthesis when environment source code is readable versus black-box access across decision-making benchmarks; code-reading agent builds executable policies rather than learning a latent simulator."
+    },
+    {
+      "id": "2611.11344",
+      "citation_key": "cwm_2611_11344",
+      "title": "Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines",
+      "authors": [
+        "Chentao Cao",
+        "Zhanke Zhou",
+        "Sangni Duan",
+        "Bo Han",
+        "Hang Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-08",
+      "source_url": "https://arxiv.org/abs/2611.11344",
+      "arxiv_id": "2611.11344",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "physics-engine",
+        "executable-state",
+        "spatial-reasoning",
+        "vlm"
+      ],
+      "summary": "Represents visual scenes as explicit executable world states inside a physics engine so a reasoner can execute viewpoint transformations and use computed measurements and diagnostic renders to ground VLM spatial reasoning.",
+      "alias": "Spatial Harness",
+      "evidence_notes": "Evaluated on MindCube, SAT, MMSI-Bench, and SpatialRGPT-Bench; rendered views serve as diagnostic inspection of executable engine states rather than generative appearance synthesis."
+    },
+    {
+      "id": "2611.24517",
+      "citation_key": "cwm_2611_24517",
+      "title": "ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation",
+      "authors": [
+        "Shaobin He",
+        "Yan Gao",
+        "Quan Zheng",
+        "Zhenyang Lin",
+        "Zhen Liu",
+        "Jiyan He",
+        "Shuxin Zheng"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-18",
+      "source_url": "https://arxiv.org/abs/2611.24517",
+      "arxiv_id": "2611.24517",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "social-simulation",
+        "atomic-operations",
+        "executable-world",
+        "benchmark"
+      ],
+      "summary": "Compiles natural-language requests into executable, data-grounded social simulations by composing 26 atomic state-transition operations over census, geospatial, and real network data, paired with ABSBench (193 tasks).",
+      "alias": "ABSClaw",
+      "evidence_notes": "Demonstrates execution up to 25 million agents across 13 population-scale simulations via lifecycle-scoped runtime skills."
+    },
+    {
+      "id": "2610.32433",
+      "citation_key": "cwm_2610_32433",
+      "title": "Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning",
+      "authors": [
+        "Jingmin Zhu",
+        "Yanyan Zou",
+        "Xiuyu Li",
+        "James Bailey",
+        "Dinh Phung",
+        "Tao Yu",
+        "Yunyun Hou",
+        "Jun Liu",
+        "Jun Zhou",
+        "Sirui Wang",
+        "Nan Duan",
+        "Jiachen Liu",
+        "Qiuhong Ke"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10-23",
+      "source_url": "https://arxiv.org/abs/2610.32433",
+      "arxiv_id": "2610.32433",
+      "review_depth": "abstract",
+      "reviewed_version": "v2",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "executable-world",
+        "self-play",
+        "rule-evolution",
+        "video-reasoning"
+      ],
+      "summary": "Closes a self-improvement loop of executable environments, execution-verified self-play, and rule evolution where running programs render videos with ground-truth event intervals to train temporal video reasoning without external video labels.",
+      "alias": "Tempo-Zero",
+      "evidence_notes": "Program execution provides deterministic ground-truth event intervals and rule-curriculum evolution; rendered clips act as execution-verified training supervision."
+    },
+    {
+      "id": "2611.28878",
+      "citation_key": "cwm_2611_28878",
+      "title": "Eidetic Code World Model",
+      "authors": [
+        "Wenqing Tian",
+        "Zijian Zhang",
+        "Qiang Liu",
+        "Liang Wang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-21",
+      "source_url": "https://arxiv.org/abs/2611.28878",
+      "arxiv_id": "2611.28878",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "appearance-memory",
+        "3d-gaussian",
+        "persistent-world"
+      ],
+      "summary": "Couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory (separating confidence-gated writing from refined reading) to retain generated visual appearance across camera revisits, paired with the Expedition-33 benchmark.",
+      "alias": "Paintress",
+      "evidence_notes": "Evaluated on Expedition-33 across 11 static scenes and 15/30/60 s absences against CWM, AgentGarten, and Lyra 2.0."
+    },
+    {
+      "id": "2611.32445",
+      "citation_key": "cwm_2611_32445",
+      "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+      "authors": [
+        "Joonghyuk Shin",
+        "Alex Trevithick",
+        "Katarína Tóthová",
+        "Liyuan Zhu",
+        "Shengyu Huang",
+        "Jaesik Park",
+        "Shalini De Mello",
+        "Laura Leal-Taixé",
+        "Riccardo de Lutio",
+        "Haithem Turki"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-24",
+      "source_url": "https://arxiv.org/abs/2611.32445",
+      "arxiv_id": "2611.32445",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "mesh-memory",
+        "realtime-rendering",
+        "multi-agent"
+      ],
+      "summary": "A few-step causal video renderer that stores generated appearance features directly on object mesh surfaces and retrieves them via rasterization on revisit, transferring zero-shot to coding-agent worlds at 720p 40 FPS.",
+      "alias": "M2R",
+      "evidence_notes": "Renderer-side memory system trained only on synthetic data; explicitly targets explicit 3D proxy worlds generated by coding agents and text-to-3D systems."
+    },
+    {
+      "id": "2611.32786",
+      "citation_key": "cwm_2611_32786",
+      "title": "Simulator-as-Proxy World Model for Robot Manipulation",
+      "authors": [
+        "Tingting Liao",
+        "Mingjia Huo",
+        "Hao Li",
+        "Zhengzhong Liu",
+        "Eric P. Xing",
+        "Guangyi Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-24",
+      "source_url": "https://arxiv.org/abs/2611.32786",
+      "arxiv_id": "2611.32786",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "robotics",
+        "counterfactual-test",
+        "physics-simulator"
+      ],
+      "summary": "Uses a rule-based simulator over a 3D robot model and object points as an explicit proxy for a generative video renderer, and freezes simulated objects under recorded arm motion to test whether video models genuinely follow proxy state.",
+      "alias": "SimPWM",
+      "evidence_notes": "Diagnostic counterfactual freeze tests on unseen DROID setups expose divergence across video backbones (MiniMax-H3 vs. LTX-2.3) and non-rigid failure cases (cloth/rope)."
+    },
+    {
+      "id": "2611.34671",
+      "citation_key": "cwm_2611_34671",
+      "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
+      "authors": [
+        "Ruixiang Wang",
+        "Xinyue Yao",
+        "Xuanning Zhou",
+        "Yueci Deng",
+        "Yongyi Su",
+        "Kui Jia"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-25",
+      "source_url": "https://arxiv.org/abs/2611.34671",
+      "arxiv_id": "2611.34671",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "coding-agent",
+        "robotics",
+        "physics-simulator"
+      ],
+      "summary": "Couples coding agents with generative rendering to synthesize photorealistic robot demonstrations: agents build real-to-proxy video pairs to train a renderer and write executable simulator interaction programs whose proxy videos are translated into realistic observations.",
+      "alias": "DemoFoundry",
+      "evidence_notes": "Policies trained on DemoFoundry trajectories outperform raw simulation and approach real-demonstration performance; automated execution checks filter trajectories before rendering."
+    },
+    {
+      "id": "2611.16221",
+      "citation_key": "cwm_2611_16221",
+      "title": "BWM-Forge: Agentic World Programming for Embodied Intelligence",
+      "authors": [
+        "BWM Team"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-12",
+      "source_url": "https://arxiv.org/abs/2611.16221",
+      "arxiv_id": "2611.16221",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "blender",
+        "coding-agent",
+        "robotics"
+      ],
+      "summary": "Multi-agent world-programming framework where coding agents construct editable Blender scene programs specifying objects, robot motion, and cameras to emit structural proxy videos refined by a generative video model, with experience reuse across tasks.",
+      "alias": "BWM-Forge",
+      "evidence_notes": "Evaluated on 15 tasks across 5 robot types against LingBot-World Base Cam; baseline scores higher on dynamic degree while BWM-Forge improves consistency and controllability."
+    },
+    {
+      "id": "2611.09894",
+      "citation_key": "cwm_2611_09894",
+      "title": "Video-Coder: Reinforcing Agentic Coding for Video Generation",
+      "authors": [
+        "Chaoyang Wang",
+        "Sicheng Gao",
+        "Junan Hu",
+        "Kunyang Li",
+        "Dongyang Chen",
+        "Yiyang Zhou",
+        "Huaxiu Yao",
+        "Yong Jae Lee",
+        "Radu Timofte",
+        "Yuzhang Shang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-06",
+      "source_url": "https://arxiv.org/abs/2611.09894",
+      "arxiv_id": "2611.09894",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "coding-agent",
+        "reinforcement-learning",
+        "draft-video"
+      ],
+      "summary": "Trains a code-driven video generation agent via SFT and harness-native RL (annealing from execution rewards to video rewards) to autonomously write and execute dynamic 3D scene programs producing Draft Videos that condition downstream video generators.",
+      "alias": "Video-Coder",
+      "evidence_notes": "Releases Video-Coder-SFT-6k, Video-Coder-RL-2k, and Video-Coder Harness; improves Minimax-H3 on PhyGenBench and VBench-2.0."
+    },
+    {
+      "id": "2611.34680",
+      "citation_key": "cwm_2611_34680",
+      "title": "Neural Rendering Compiler: Generative Video Models as Programmable Renderers",
+      "authors": [
+        "Yuxia Zhu",
+        "Xinglong Xu",
+        "Hao Liang",
+        "Linzhuang Sun",
+        "Caijun Jia",
+        "Qifeng Cai",
+        "Jincen Luo",
+        "Lei Li",
+        "Alden Cai",
+        "Asher Qin",
+        "Wentao Zhang",
+        "Cheng Tan"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-25",
+      "source_url": "https://arxiv.org/abs/2611.34680",
+      "arxiv_id": "2611.34680",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "programmable-renderer",
+        "compiler",
+        "video-generation",
+        "benchmark"
+      ],
+      "summary": "Probes frozen generative video models to build model-specific capability manuals, then compiles a model-agnostic intermediate representation of objects, constraints, events, and cameras into reliable execution strategies, paired with VComBench (380 tasks).",
+      "alias": "NeurCo",
+      "evidence_notes": "Renderer-interface compilation layer evaluated on Wan, Minimax H3, and Seedance 2.5 across 380 compositional tasks."
+    },
+    {
+      "id": "2611.32462",
+      "citation_key": "cwm_2611_32462",
+      "title": "MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction",
+      "authors": [
+        "Yifan Dai",
+        "Daili Hua",
+        "Bohan Zeng",
+        "Yuran Wang",
+        "Jialing Liu",
+        "Bozhou Li",
+        "Chengzhuo Tong",
+        "Yang Shi",
+        "Kai Zeng",
+        "Liu Yang",
+        "Xinyu Liu",
+        "Shujie Li",
+        "Yiyan Ji",
+        "Bingyin Mei",
+        "Yushuo Guan",
+        "Yuanxing Zhang",
+        "Fangcheng Fu",
+        "Wentao Zhang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-24",
+      "source_url": "https://arxiv.org/abs/2611.32462",
+      "arxiv_id": "2611.32462",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "blender",
+        "coding-agent",
+        "image-generation"
+      ],
+      "summary": "Instantiates multi-reference image composition as an executable Blender 3D proxy scene that a coding agent inspects and refines against the instruction before passing the proxy render as a visual plan to a trained image generator.",
+      "alias": "MAGPIE",
+      "evidence_notes": "Static multi-reference image synthesis counterpart to proxy-conditioned video worlds; trained on MAGPIE-Instruct-3K and evaluated on DreamOmni2 and SconeEval."
+    },
+    {
+      "id": "2611.12411",
+      "citation_key": "cwm_2611_12411",
+      "title": "PhysOPSD: Code as Privilege for Physically Plausible Video Generation",
+      "authors": [
+        "Harold Haodong Chen",
+        "Rui Peng",
+        "Lingteng Qiu",
+        "Kejie Qiu",
+        "Chao Xu",
+        "Zilong Dong"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-09",
+      "source_url": "https://arxiv.org/abs/2611.12411",
+      "arxiv_id": "2611.12411",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "executable-code",
+        "physics-simulation",
+        "self-distillation",
+        "video-generation"
+      ],
+      "summary": "Uses executable physical simulation programs generated by PhysOPSD-Engine as privileged physical context for on-policy self-distillation of video generative models, exposing causal dynamic shifts via controlled parametric variations under shared rollout noise.",
+      "alias": "PhysOPSD",
+      "evidence_notes": "Uses executable code worlds as privileged post-training supervision rather than runtime conditioning at inference."
+    },
+    {
+      "id": "2611.28783",
+      "citation_key": "cwm_2611_28783",
+      "title": "3DCodeFactory: Scaling Training Data for 3D Code Agents",
+      "authors": [
+        "Zhaoyu Wang",
+        "Xueru Wen",
+        "XingYu Li",
+        "Jie Lou"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-21",
+      "source_url": "https://arxiv.org/abs/2611.28783",
+      "arxiv_id": "2611.28783",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "3d-code",
+        "training-data",
+        "coding-agent",
+        "blender"
+      ],
+      "summary": "Automated data-synthesis pipeline that converts raw text into visual anchors, modeling specs, functional rubrics, and 5,045 filtered multi-turn 3D scene coding trajectories (3DCodeFactory-Data) for training 3D code agents.",
+      "alias": "3DCodeFactory",
+      "evidence_notes": "Fine-tuned Qwen3.5-9B and Qwen3.8-27B improve across BlenderWorld, P3D-Bench, and 3DCodeBench."
+    },
+    {
+      "id": "2611.34414",
+      "citation_key": "cwm_2611_34414",
+      "title": "SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling",
+      "authors": [
+        "Shuyuan Zhang",
+        "Changjian Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-25",
+      "source_url": "https://arxiv.org/abs/2611.34414",
+      "arxiv_id": "2611.34414",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "3d-modeling",
+        "semantic-proxy",
+        "coding-agent",
+        "interactive-editing"
+      ],
+      "summary": "Introduces labeled 3D bounding-box semantic proxies serialized as text and rendered views (via ProxyStudio) so users can interactively steer coding agents during object- and scene-level 3D modeling without extra training.",
+      "alias": "SemProxy",
+      "evidence_notes": "Evaluated across object- and scene-level modeling tasks and a human-agent collaborative user study."
+    },
+    {
+      "id": "2611.24565",
+      "citation_key": "cwm_2611_24565",
+      "title": "Beyond Appearance: Evidence-Guided Programmatic 3D Scene Reconstruction with Agentic Lighting Reasoning",
+      "authors": [
+        "Zeting Luo",
+        "Yifan Li",
+        "Shuai Yang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-18",
+      "source_url": "https://arxiv.org/abs/2611.24565",
+      "arxiv_id": "2611.24565",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "image-to-code",
+        "3d-reconstruction",
+        "lighting-reasoning",
+        "coding-agent"
+      ],
+      "summary": "Training-free VLM agentic framework for image-to-code 3D scene reconstruction that uses intrinsic geometric/illumination cues and a Lighting Reasoning Memory to decouple geometry, material, and lighting errors across iterative code revisions.",
+      "alias": "LightHarness",
+      "evidence_notes": "Targets editable programmatic 3D scene reconstruction under complex shadows and partially visible light sources."
+    },
+    {
+      "id": "2610.40754",
+      "citation_key": "cwm_2610_40754",
+      "title": "DyCraft: An Agentic System for Long-Horizon 4D Scene Generation",
+      "authors": [
+        "Jeff Tan",
+        "Hang Dai",
+        "Zeqian Long",
+        "Yanzhe Lyu",
+        "R. Kenny Jones",
+        "Shangzhe Wu",
+        "Chen Geng",
+        "Jiajun Wu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10-29",
+      "source_url": "https://arxiv.org/abs/2610.40754",
+      "arxiv_id": "2610.40754",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "4d-scene",
+        "animation",
+        "coding-agent",
+        "storyboarding"
+      ],
+      "summary": "Decomposes agentic long-horizon animated 3D scene coding into static scene synthesis followed by a 3D storyboard of independently verified keyframe poses and local motion authoring, reducing interpenetration and physical support violations.",
+      "alias": "DyCraft",
+      "evidence_notes": "Evaluated on 24 long-horizon multi-shot animation tasks covering humanoid robots, characters, and physical mechanisms."
+    },
+    {
+      "id": "2611.31976",
+      "citation_key": "cwm_2611_31976",
+      "title": "CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction",
+      "authors": [
+        "Seonghwan Park",
+        "Inho Chang",
+        "Min-Gyu Park"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-24",
+      "source_url": "https://arxiv.org/abs/2611.31976",
+      "arxiv_id": "2611.31976",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "4d-interaction",
+        "physics-solver",
+        "coding-agent",
+        "benchmark"
+      ],
+      "summary": "Multi-agent framework (Object, HOI, and Evaluator agents) that writes physically plausible 4D hand-object interaction programs across multiple material solvers and verifies physical laws, paired with CodeHOI-Bench (100 tasks).",
+      "alias": "CodeHOI",
+      "evidence_notes": "Transfers generated 4D interaction programs to an independent physics engine across four material categories."
+    },
+    {
+      "id": "2611.33705",
+      "citation_key": "cwm_2611_33705",
+      "title": "Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos",
+      "authors": [
+        "Yuxin Lin",
+        "Pei Ren",
+        "Yirong Yang",
+        "Xuxin Lv",
+        "Xingchuang Liao",
+        "Diyuan Hou",
+        "Jiale He",
+        "Zhengping Che",
+        "Yongfei Zhang",
+        "Wenjun Wu",
+        "Zhaoxin Fan"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-25",
+      "source_url": "https://arxiv.org/abs/2611.33705",
+      "arxiv_id": "2611.33705",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "real-to-sim",
+        "blender",
+        "articulated-assets",
+        "coding-agent"
+      ],
+      "summary": "Four-agent framework that reconstructs editable, simulation-ready laboratory equipment with articulated joints and internal cavities from operation videos via Blender authoring, verification, and execution-guided simulation integration.",
+      "alias": "Lab2Sim",
+      "evidence_notes": "Demonstrated on human and robot lab scenes including valve-controlled drainage in RoboTwin."
+    },
+    {
+      "id": "2611.32534",
+      "citation_key": "cwm_2611_32534",
+      "title": "EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation",
+      "authors": [
+        "Yang Zhao",
+        "Xubo Yang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-24",
+      "source_url": "https://arxiv.org/abs/2611.32534",
+      "arxiv_id": "2611.32534",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "simulation-generation",
+        "coding-agent",
+        "robotics",
+        "closed-loop"
+      ],
+      "summary": "Task-driven simulation generation platform where coding agents jointly author and iteratively debug executable scene, task, robot-behavior, and stateful rubric programs under closed-loop simulation feedback and independent review.",
+      "alias": "EmbodiedStudio",
+      "evidence_notes": "Binds forward construction and execution experience to frozen environment revisions for repeatable evaluation."
+    },
+    {
+      "id": "2611.29238",
+      "citation_key": "cwm_2611_29238",
+      "title": "GameAnything: From Any Inspirations to Playable Game Worlds",
+      "authors": [
+        "Wenyi Wu",
+        "Siqi Liu",
+        "Yuru Feng",
+        "Zixuan Song",
+        "Aayush Salvi",
+        "Sibo Zhu",
+        "Kun Zhou",
+        "Biwei Huang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-22",
+      "source_url": "https://arxiv.org/abs/2611.29238",
+      "arxiv_id": "2611.29238",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "game-generation",
+        "coding-agent",
+        "playtesting",
+        "benchmark"
+      ],
+      "summary": "Open-source agentic platform that turns multimodal inspirations into playable extensions of existing games via coding agents, an independent playtesting critic, persistent development state, and reusable memory, paired with GameAnything-Bench.",
+      "alias": "GameAnything",
+      "evidence_notes": "Evaluates nine coding-agent configurations on both functional correctness and exploratory gameplay quality."
+    },
+    {
+      "id": "2611.33457",
+      "citation_key": "cwm_2611_33457",
+      "title": "Playfulness as Feedback for Agentic Game Development",
+      "authors": [
+        "Weijia Mao",
+        "Kevin Qinghong Lin",
+        "Zhen Fang",
+        "Danze Chen",
+        "Dongxing Mao",
+        "Mike Zheng Shou"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-24",
+      "source_url": "https://arxiv.org/abs/2611.33457",
+      "arxiv_id": "2611.33457",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "game-generation",
+        "coding-agent",
+        "playtesting",
+        "generative-assets"
+      ],
+      "summary": "Recursive agentic game-development framework (Initialization, Refinement, Evolution) that uses automated playtesting feedback to fix functionality and propose new gameplay goals while pairing code with video-generated visual assets.",
+      "alias": "Play2Evolve",
+      "evidence_notes": "Evaluated on GameCraft-Bench (60.05 vs. 52.46 for Play2Code) and human playfulness ratings."
+    },
+    {
+      "id": "2610.40798",
+      "citation_key": "cwm_2610_40798",
+      "title": "Beyond Plausible Prediction: Safety Sufficiency in Web World Models",
+      "authors": [
+        "Zhifei Hu",
+        "Alexandra I. Cristea",
+        "Adel Bibi",
+        "Jialin Yu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10-29",
+      "source_url": "https://arxiv.org/abs/2610.40798",
+      "arxiv_id": "2610.40798",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "web-world-model",
+        "safety-sufficiency",
+        "gui-benchmark",
+        "evaluation"
+      ],
+      "summary": "Evaluates web world models on safety sufficiency across five web-safety domains (SafeWebWorld), showing that semantically plausible next-state predictions (86.1%) frequently fail to preserve policy-decisive information for EXECUTE/ASK/BLOCK decisions.",
+      "alias": "SafeWebWorld",
+      "evidence_notes": "Matched human evaluation of 3,000 predictions across ten frozen open models plus Latent Authorisation Recovery (LAR) analysis."
+    },
+    {
+      "id": "2611.33728",
+      "citation_key": "cwm_2611_33728",
+      "title": "Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction",
+      "authors": [
+        "Chengyi Sun",
+        "Deyuan Liu",
+        "Lei Zhao",
+        "Jungang Li",
+        "Qi Jia"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-25",
+      "source_url": "https://arxiv.org/abs/2611.33728",
+      "arxiv_id": "2611.33728",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "blender",
+        "4d-reconstruction",
+        "coding-agent"
+      ],
+      "summary": "Benchmarks whether coding agents recover objects, motion, and physical interactions from image or video references as editable Blender scenes across 114 conditions, independently reopening projects to score dynamics and inter-object relations.",
+      "alias": "Asset4D-Bench",
+      "evidence_notes": "Shows models often earn full trajectory dynamics credit while scoring zero on contact/support relations (e.g., cargo floating above a moving cart)."
+    },
+    {
+      "id": "2611.28197",
+      "citation_key": "cwm_2611_28197",
+      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
+      "authors": [
+        "Changyu Du",
+        "Stavros Nousias",
+        "Syed Salman Ahmed",
+        "Kai Dietmair",
+        "Mohammad Alrabab'h",
+        "André Borrmann"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-20",
+      "source_url": "https://arxiv.org/abs/2611.28197",
+      "arxiv_id": "2611.28197",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "scan-to-bim",
+        "cad-coding",
+        "3d-reconstruction"
+      ],
+      "summary": "Formulates scene-level Scan-to-BIM as an agentic 3D coding benchmark across 128 real-world point-cloud scans in five built-environment domains, testing whether coding agents reconstruct semantically labeled, constraint-valid engineering models in a live CAD/BIM kernel.",
+      "alias": "S2Bench",
+      "evidence_notes": "Across 1,028 reconstructions, top agents achieve 96% geometric scan coverage within 5 cm yet only 63% mIoU and at most 38% full engineering-check pass rate."
+    },
+    {
+      "id": "2611.34849",
+      "citation_key": "cwm_2611_34849",
+      "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+      "authors": [
+        "Yongchang Zhang",
+        "Jie Huang",
+        "Yunhe Ni",
+        "Ningyu Zhou",
+        "Guangyu Zhao",
+        "Ruixun Liu",
+        "Rui Huang",
+        "Yidi Wu",
+        "TianZe Zhang",
+        "Zixiang Jiang",
+        "Xiang Li",
+        "Kevin Shen",
+        "Yiwu Zhong"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-25",
+      "source_url": "https://arxiv.org/abs/2611.34849",
+      "arxiv_id": "2611.34849",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "real-to-sim",
+        "coding-agent",
+        "evaluation-platform"
+      ],
+      "summary": "Unified evaluation and data-generation platform for real-to-simulation transfer that executes agent-written simulation programs from real videos and grades them with each benchmark’s native scorer, spanning 47 coding agents across 6 benchmarks.",
+      "alias": "Real2SimLab",
+      "evidence_notes": "Includes a decontaminated reward-annotation pipeline and companion Awesome-Real2Sim survey map (~300 papers)."
+    },
+    {
+      "id": "2611.12324",
+      "citation_key": "cwm_2611_12324",
+      "title": "How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time",
+      "authors": [
+        "Ku Onoda",
+        "Haruto Kawano",
+        "Shota Takashiro",
+        "Kohei Hayashi"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-09",
+      "source_url": "https://arxiv.org/abs/2611.12324",
+      "arxiv_id": "2611.12324",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "arc-agi-3",
+        "game-mechanics",
+        "test-time-learning"
+      ],
+      "summary": "Introduces MechEval, labeling 69 recurring mechanics across 20 program-defined ARC-AGI-3 games to measure how many exposures a world model needs to predict novel mechanics at test time, alongside a test-time-trained baseline (WARC).",
+      "alias": "MechEval",
+      "evidence_notes": "Scores per-exposure accuracy specifically on cells changed by each mechanic; WARC is a 35M-parameter ViT updated after each transition."
+    },
+    {
+      "id": "2611.27963",
+      "citation_key": "cwm_2611_27963",
+      "title": "Non-penetrating World Models",
+      "authors": [
+        "Yuhang Dai",
+        "Yinwei Wu",
+        "Ziyue Lin",
+        "Han Ji",
+        "Xingyi Yang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-20",
+      "source_url": "https://arxiv.org/abs/2611.27963",
+      "arxiv_id": "2611.27963",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "collision-avoidance",
+        "video-world-model",
+        "physical-plausibility"
+      ],
+      "summary": "Introduces NoPeBench to evaluate whether interactive video world models respect physical obstacles instead of penetrating walls, and proposes NoPeWorld to detect and intercept unsafe actions from frozen DiT hidden states.",
+      "alias": "NoPeBench",
+      "evidence_notes": "Finds no open-source video world model reliably prevents obstacle penetration out of the box; NoPeWorld lowers average violation rate from 74% to 16% across six models."
+    },
+    {
+      "id": "2611.31803",
+      "citation_key": "cwm_2611_31803",
+      "title": "SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models",
+      "authors": [
+        "Yuheng Si",
+        "Linye Lyu",
+        "Jiawei Zhou",
+        "Lingyi Du",
+        "Nanfei Ye",
+        "Aobo Liu",
+        "Yu Liu",
+        "Yu Li",
+        "Cheng Zhuo"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-24",
+      "source_url": "https://arxiv.org/abs/2611.31803",
+      "arxiv_id": "2611.31803",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "scene-memory",
+        "video-world-model",
+        "spatial-consistency"
+      ],
+      "summary": "Benchmarks seen-view recall versus novel-view recovery in interactive video world models across 600 controlled trajectories and 60 full rollouts in 33 Unreal Engine scenes, separating memory errors from trajectory drift.",
+      "alias": "SceneMemBench",
+      "evidence_notes": "Evaluates eight open- and closed-source interactive video world models on subject consistency, appearance fidelity, and geometric consistency."
+    },
+    {
+      "id": "2611.20899",
+      "citation_key": "cwm_2611_20899",
+      "title": "SciWorldBench: Do Video World Models Really Understand Scientific Experiments?",
+      "authors": [
+        "Xue Yang",
+        "Haonan Cai",
+        "Xinyu Hang",
+        "Zhimeng Huang",
+        "Xuanyi Liu",
+        "Chuanmin Jia",
+        "Siwei Ma"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-16",
+      "source_url": "https://arxiv.org/abs/2611.20899",
+      "arxiv_id": "2611.20899",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "counterfactual",
+        "scientific-experiments",
+        "video-world-model"
+      ],
+      "summary": "Evaluates video world models using paired scientific experiments that vary a single condition to yield mutually exclusive outcomes, requiring both videos in a pair to match scientific truth to expose superficial visual priors.",
+      "alias": "SciWorldBench",
+      "evidence_notes": "Across ten text-and-image-to-video models, pairs frequently collapse to the same outcome despite opposite experimental conditions."
+    },
+    {
+      "id": "2611.29184",
+      "citation_key": "cwm_2611_29184",
+      "title": "PhyCoVE: Benchmarking Physical Counterfactual Video Editing across Diverse Material Dynamics",
+      "authors": [
+        "Conghan Yue",
+        "Yuanjie Chen",
+        "Yunyan Xiao",
+        "Zeyu Peng",
+        "Xingsong Ye",
+        "Ya Gao",
+        "Yanglin Huang",
+        "WeiYao Zhang",
+        "Yue Han",
+        "Zhineng Chen",
+        "Yu-Gang Jiang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-22",
+      "source_url": "https://arxiv.org/abs/2611.29184",
+      "arxiv_id": "2611.29184",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "counterfactual",
+        "multi-material",
+        "coding-agent"
+      ],
+      "summary": "Benchmarks physical counterfactual video editing across 533 cases covering rigid, elastic, and fluid dynamics (with simulated cases constructed by coding agents using material solvers and PBR), showing frontier models reproduce only ~1/7 of target physical changes.",
+      "alias": "PhyCoVE",
+      "evidence_notes": "Introduces counterfactual fidelity metric measuring how much source-to-target physical evolution is captured across rigid, elastic, and fluid interactions."
+    },
+    {
+      "id": "2611.10771",
+      "citation_key": "cwm_2611_10771",
+      "title": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
+      "authors": [
+        "Juanxi Tian",
+        "Jiadong Hou",
+        "Baiang Li",
+        "Xin Lin",
+        "Zhengbo Jiao",
+        "Weijia Zhang",
+        "Yeying Jin",
+        "Truong Nguyen",
+        "Haitian Zheng",
+        "Zhifei Zhang",
+        "Jianfei Yang",
+        "Ming-Hsuan Yang",
+        "Felix Heide",
+        "Wei Xiong",
+        "Enze Xie",
+        "Wanhua Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-07",
+      "source_url": "https://arxiv.org/abs/2611.10771",
+      "arxiv_id": "2611.10771",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "resource",
+      "code_roles": [],
+      "tags": [
+        "evaluation-infrastructure",
+        "world-models",
+        "benchmark-hub",
+        "reproducibility"
+      ],
+      "summary": "Open-source evaluation infrastructure and registry spanning 270 world-model entries, 74 benchmarks, and 62 metrics across video, 3D/4D, embodied action, and interactive systems, with explicit manifests separating execution readiness from evaluative claims.",
+      "alias": "WorldFoundry",
+      "evidence_notes": "Serves as cross-paradigm benchmark infrastructure rather than a single world-modeling algorithm."
+    },
+    {
+      "id": "2611.22291",
+      "citation_key": "cwm_2611_22291",
+      "title": "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
+      "authors": [
+        "Kaixin Li",
+        "Meng Luo",
+        "Yanlin Li",
+        "Yuchen Tian",
+        "Xiang Liu",
+        "Xiangru Jian",
+        "Yan Yang",
+        "Zhiheng Xi",
+        "Yang Zhang",
+        "Ziyang Luo",
+        "Mingfei Cheng",
+        "Hongzhan Lin"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-17",
+      "source_url": "https://arxiv.org/abs/2611.22291",
+      "arxiv_id": "2611.22291",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-29",
+      "metadata_checked_on": "2026-11-29",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "coding-agent",
+        "physical-world",
+        "verification"
+      ],
+      "summary": "Surveys agentic intelligence for the physical world where coding agents write, test, and repair programs for robots, laboratories, and controllers—treating physical trials, simulators, traces, and formal checks as the test suite.",
+      "evidence_notes": "Reviews robot policies alongside reward/task/world generation programs and verification costs."
     }
   ]
 }
