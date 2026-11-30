@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-29",
-  "literature_cutoff": "2026-11-29",
+  "updated_on": "2026-11-30",
+  "literature_cutoff": "2026-11-30",
   "description": "Curated source records for a code world model survey. Source counts are bibliographic records, not unique-method counts. Review depth refers to citation and mechanism checking, not experiment reproduction.",
   "sections": [
     {
@@ -9233,6 +9233,49 @@
       ],
       "summary": "L1 paradigm anchor: tests prompted LLMs directly predicting JSON state transitions across 32 text games, revealing arithmetic and multi-step constraint drift without code execution.",
       "evidence_notes": "External paradigm anchor / comparator cited in the Survey manuscript outside the three code-world families."
+    },
+    {
+      "id": "2611.36484",
+      "citation_key": "cwm_2611_36484",
+      "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+      "authors": [
+        "Yonghao Yu",
+        "Ruihan Yu",
+        "Sho Kuno",
+        "Muyao Niu",
+        "Yu-Ju Tsai",
+        "Zheng-Hui Huang",
+        "Fengbo Lan",
+        "Guixu Lin",
+        "Runyi Li",
+        "Chuanhao Li",
+        "Ming-Hsuan Yang",
+        "Kaipeng Zhang",
+        "Zhixiang Wang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11-26",
+      "source_url": "https://arxiv.org/abs/2611.36484",
+      "arxiv_id": "2611.36484",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-11-30",
+      "metadata_checked_on": "2026-11-30",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "low-poly-mesh",
+        "3d-foundation",
+        "coding-agent",
+        "asset-assembly",
+        "programmable-world"
+      ],
+      "summary": "Agent-native 3D foundation stack (MeshAxiom-Base trained on 600K Unreal Engine assets <20K faces) that generates explicit low-polygon meshes with controllable face budgets so coding agents can inspect, repair, rig, refine materials, and reuse assets in assembly and animated scene programs.",
+      "alias": "MeshAxiom",
+      "evidence_notes": "Alaya Lab companion stack for programmable worlds; evaluated on 500 objects (2K/4K/8K faces), export/rigging/assembly agent efficiency, skill-level RSI pilot, and 123 assets, 19 assemblies, and 12 animated scenes."
     }
   ]
 }

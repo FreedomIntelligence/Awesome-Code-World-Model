@@ -21,7 +21,7 @@
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-264-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-265-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -55,7 +55,7 @@
 |---|---|---|---:|
 | **[01 · WorldCoder-type](#papers-worldcoder)** | 纯状态与动力学 | 代码能否预测动作后果并支持规划？ | **54** |
 | **[02 · Code-as-World-type](#papers-code_as_world)** | 白模世界 + 生成式渲染 | 代码维护的白模状态与规则能否驱动生成式渲染？ | **46** |
-| **[03 · VibeWorlding-type](#papers-vibeworlding)** | 完整 3D 世界 | agent 能否用代码构建并编辑完整 3D 世界？ | **54** |
+| **[03 · VibeWorlding-type](#papers-vibeworlding)** | 完整 3D 世界 | agent 能否用代码构建并编辑完整 3D 世界？ | **55** |
 | **[其他](#papers-other)** | GUI 世界、评测、范式对照与综述 | [GUI 世界模型](#papers-other-gui) (26) · [评测基准](#papers-other-benchmark) (47) · [范式对照](#papers-other-comparator) (23) · [相关综述](#related-surveys) (14) | **110** |
 
 <!-- NAVIGATION:END -->
@@ -82,7 +82,7 @@
 
 <!-- CATALOG:BEGIN -->
 
-**264 条文献来源** · 截止 **2026-11-29** · 按发布日期倒序排列。完整信息见[详细核查表](docs/catalogue.md)与[全量论文总表](docs/paper-master-list.md)。
+**265 条文献来源** · 截止 **2026-11-30** · 按发布日期倒序排列。完整信息见[详细核查表](docs/catalogue.md)与[全量论文总表](docs/paper-master-list.md)。
 
 <a id="papers-worldcoder"></a>
 ### 01 · WorldCoder-type · 程序化动力学 (54)
@@ -205,12 +205,13 @@
 [↑ 返回总览](#contents)
 
 <a id="papers-vibeworlding"></a>
-### 03 · VibeWorlding-type · agentic 3D 世界构建 (54)
+### 03 · VibeWorlding-type · agentic 3D 世界构建 (55)
 
 *代码写出完整 3D 世界（几何、材质、布局，可含物理），由常规渲染器或仿真器执行；包含静态场景。*
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds** | MeshAxiom 是面向可编程世界的智能体原生 3D 基础栈：其基于 60 万个低面数 Unreal 资产训练的 MeshAxiom-Base 按指定面数预算直接生成显式低模网格，使编码智能体能够检查修复网格、绑定骨骼、精修材质，并将资产复用于装配体与动画场景程序。 | [PDF](https://arxiv.org/abs/2611.36484) |
 | `2026` | **SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling** | SemProxy 提出可序列化为文本并渲染为视图的语义 3D 包围盒 proxy 及 ProxyStudio 界面，免训练支持人类与编码智能体协同进行可控物体与场景 3D 建模。 | [PDF](https://arxiv.org/abs/2611.34414) |
 | `2026` | **Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos** | Lab2Sim 通过四智能体协作从操作视频生成可编辑 Blender 实验器材并集成物理属性、内部腔体与铰接机构，在 RoboTwin 中复现可交互实验室仿真环境。 | [PDF](https://arxiv.org/abs/2611.33705) |
 | `2026` | **Playfulness as Feedback for Agentic Game Development (Play2Evolve)** | Play2Evolve 提出初始化—修复—演化三阶段递归游戏开发框架，利用自动试玩反馈改进玩法与功能，并将视频生成模型产出的动静态素材融入可执行游戏代码。 | [PDF](https://arxiv.org/abs/2611.33457) |

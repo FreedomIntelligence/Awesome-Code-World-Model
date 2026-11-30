@@ -6,7 +6,7 @@
 
 The table merges every current GitHub catalogue record with the visible paper names in the pasted Feishu text. Feishu placeholders and hidden tables are not treated as visible evidence; `github_catalogue` therefore means “currently supported by the repository,” not “absent from Feishu.”
 
-**Family counts / 类别计数：** **WorldCoder-type · Programmatic Dynamics / World Program Induction** 54 · **Code-as-World-type · Whitebox Worlds + Generative Rendering** 46 · **VibeWorlding-type · Agentic 3D World Construction** 54 · **Outside the three families / 三类之外** 110（其他 · GUI 世界模型 26，其他 · 评测基准 47，其他 · 范式对照 23，相关综述 14）
+**Family counts / 类别计数：** **WorldCoder-type · Programmatic Dynamics / World Program Induction** 54 · **Code-as-World-type · Whitebox Worlds + Generative Rendering** 46 · **VibeWorlding-type · Agentic 3D World Construction** 55 · **Outside the three families / 三类之外** 110（其他 · GUI 世界模型 26，其他 · 评测基准 47，其他 · 范式对照 23，相关综述 14）
 
 **数据文件：** [CSV](../data/paper-master-list.csv) · [分类 JSON](../data/classification.json) · [分类 CSV](../data/classification.csv) · [三类框架说明](coarse-taxonomy.md)
 
@@ -156,123 +156,124 @@ The table merges every current GitHub catalogue record with the visible paper na
 | 142 | [Play2Evolve](https://arxiv.org/abs/2611.33457) | 2026 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | core | transition; observation | abstract | arxiv_search_2026-11-29 |
 | 143 | [Lab2Sim](https://arxiv.org/abs/2611.33705) | 2026 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | core | transition; observation | abstract | arxiv_search_2026-11-29 |
 | 144 | [SemProxy](https://arxiv.org/abs/2611.34414) | 2026 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | core | observation | abstract | arxiv_search_2026-11-29 |
-| 145 | [Imperative vs. Declarative Programming Paradigms for Open-Universe Scene Generation](https://arxiv.org/abs/2504.05482) | 2025 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 146 | [Procedural Scene Programs for Open-Universe Scene Generation: LLM-Free Error Correction via Program Search](https://arxiv.org/abs/2510.16147) | 2025 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 147 | [SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code](https://arxiv.org/abs/2403.01248) | 2024 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | targeted_fulltext | github_catalogue |
-| 148 | [Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases](https://arxiv.org/abs/2403.09675) | 2024 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 149 | [SceneMotifCoder: Example-driven Visual Program Learning for Generating 3D Object Arrangements](https://arxiv.org/abs/2408.02211) | 2024 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 150 | [Holodeck: Language Guided Generation of 3D Embodied AI Environments](https://arxiv.org/abs/2312.09067) | 2023 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 151 | [Infinigen](https://openaccess.thecvf.com/content/CVPR2023/html/Raistrick_Infinite_Photorealistic_Worlds_Using_Procedural_Generation_CVPR_2023_paper.html) | 2023 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 152 | [ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis](https://arxiv.org/abs/2009.08026) | 2020 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 153 | [CSGNet: Neural Shape Parser for Constructive Solid Geometry](https://openaccess.thecvf.com/content_cvpr_2018/html/Sharma_CSGNet_Neural_Shape_CVPR_2018_paper.html) | 2018 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
-| 154 | [Procedural content generation for games](https://doi.org/10.1145/2422956.2422957) | 2013 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | — | metadata | github_catalogue |
-| 155 | [MobileDreamer](https://arxiv.org/abs/2601.04035) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | observation | abstract | arxiv_search_2026-10-31 |
-| 156 | [InfiniteWeb](https://arxiv.org/abs/2601.04126) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | observation | abstract | arxiv_search_2026-10-31 |
-| 157 | [gWorld](https://arxiv.org/abs/2602.01576) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | observation | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
-| 158 | [Code2World: A GUI World Model via Renderable Code Generation](https://arxiv.org/abs/2602.09856) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | observation | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
-| 159 | [Agent World Model](https://arxiv.org/abs/2602.10090) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | transition | abstract | arxiv_search_2026-10-31 |
-| 160 | [WebWorld: A Large-Scale World Model for Web Agent Training](https://arxiv.org/abs/2602.14721) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
-| 161 | [WAC](https://arxiv.org/abs/2602.15384) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
-| 162 | [Computer-Using World Model](https://arxiv.org/abs/2602.17365) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
-| 163 | [How Mobile World Model Guides GUI Agents?](https://arxiv.org/abs/2605.10347) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | targeted_fulltext | github_catalogue |
-| 164 | [OpenComputer: Verifiable Software Worlds for Computer-Use Agents](https://arxiv.org/abs/2605.19769) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | — | abstract | github_catalogue |
-| 165 | [SeerGuard](https://arxiv.org/abs/2607.15550) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | observation | abstract | arxiv_search_2026-10-31 |
-| 166 | [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](https://arxiv.org/abs/2608.05891) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | observation | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
-| 167 | [WebWorld: The Browser as a World Model for Self-Improving Web Code](https://arxiv.org/abs/2608.30530) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | transition; observation | targeted_fulltext | github_catalogue |
-| 168 | [GUI-CC: Benchmarking Contextual Consistency of GUI World Models as Agent Environments](https://arxiv.org/abs/2609.00048) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | targeted_fulltext | github_catalogue |
-| 169 | [StateAliasBench](https://arxiv.org/abs/2609.32679) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | targeted_fulltext | github_catalogue |
-| 170 | [AutoGUIWorld: Image Generators as Visual World Models for GUI Agent](https://arxiv.org/abs/2610.01215) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
-| 171 | [Right Screen, Wrong Transition: World Models as Verifiers for GUI Agents](https://arxiv.org/abs/2610.11942) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
-| 172 | [Latent World Action Model](https://arxiv.org/abs/2610.14228) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
-| 173 | [Beyond Next-Screen](https://arxiv.org/abs/2610.24372) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
-| 174 | [WildAWM](https://arxiv.org/abs/2610.26828) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | transition; observation | targeted_fulltext | github_catalogue |
-| 175 | [SafeWebWorld](https://arxiv.org/abs/2610.40798) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | abstract | arxiv_search_2026-11-29 |
-| 176 | [WebHarbor](https://arxiv.org/abs/2611.03634) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | transition; observation | abstract | arxiv_search_2026-11-18 |
-| 177 | [MKD2World](https://arxiv.org/abs/2611.06544) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
-| 178 | [Interactive Neural Computers](https://arxiv.org/abs/2611.32811) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
-| 179 | [ViMo: A Generative Visual GUI World Model for App Agents](https://arxiv.org/abs/2504.13936) | 2025 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
-| 180 | [MobileWorldBench: Towards Semantic World Modeling For Mobile Agents](https://arxiv.org/abs/2512.14014) | 2025 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | abstract | github_catalogue |
-| 181 | [VoxelCodeBench](https://arxiv.org/abs/2604.02580) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-11-26 |
-| 182 | [WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis](https://arxiv.org/abs/2606.01869) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
-| 183 | [WRBench](https://arxiv.org/abs/2606.20545) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
-| 184 | [ScratchWorld: Evaluating If World Models Compute Executable Consequences](https://arxiv.org/abs/2606.31689) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue |
-| 185 | [Visual Shell Game](https://arxiv.org/abs/2608.30692) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
-| 186 | [GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions](https://arxiv.org/abs/2609.21562) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue |
-| 187 | [Proxy2World](https://arxiv.org/abs/2609.35023) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | — | abstract | arxiv_search_2026-11-26 |
-| 188 | [Code4Scene](https://arxiv.org/abs/2609.36777) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-11-26 |
-| 189 | [PROWBench: Do Video Models Render What the Program Specifies?](https://arxiv.org/abs/2610.02205) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | — | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
-| 190 | [Spec2Game](https://arxiv.org/abs/2610.04253) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-10-31 |
-| 191 | [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
-| 192 | [RenderBench](https://arxiv.org/abs/2610.08684) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | observation | abstract | arxiv_search_2026-11-26 |
-| 193 | [WorldBench](https://arxiv.org/abs/2610.10622) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-10-31 |
-| 194 | [ExeWorldBench](https://arxiv.org/abs/2610.15166) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | targeted_fulltext | github_catalogue |
-| 195 | [WorldOracle](https://arxiv.org/abs/2610.18826) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | github_catalogue |
-| 196 | [GlobeBench](https://arxiv.org/abs/2610.22708) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue |
-| 197 | [Execution Before Memory](https://arxiv.org/abs/2610.23542) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
-| 198 | [BlenderWorld](https://arxiv.org/abs/2610.23986) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | github_catalogue |
-| 199 | [Code2Video-Compass](https://arxiv.org/abs/2610.28416) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | observation | targeted_fulltext | github_catalogue |
-| 200 | [Events, Not Pixels](https://arxiv.org/abs/2610.29435) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | github_catalogue |
-| 201 | [WMEval](https://arxiv.org/abs/2610.33894) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | transition; observation | abstract | arxiv_search_2026-10-31 |
-| 202 | [VibeVideoBench](https://arxiv.org/abs/2610.35864) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | transition; observation | abstract | arxiv_search_2026-11-26 |
-| 203 | [UnityBench-Mini3D](https://arxiv.org/abs/2610.35980) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-10-31 |
-| 204 | [3DCodeEdit](https://arxiv.org/abs/2610.38231) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-10-31 |
-| 205 | [WorldProbe](https://arxiv.org/abs/2610.39721) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | observation | abstract | arxiv_search_2026-10-31 |
-| 206 | [Frontier3DBench](https://arxiv.org/abs/2611.09017) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-18 |
-| 207 | [WorldFoundry](https://arxiv.org/abs/2611.10771) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | resource → video_wm | — | abstract | arxiv_search_2026-11-29 |
-| 208 | [MechEval](https://arxiv.org/abs/2611.12324) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | arxiv_search_2026-11-29 |
-| 209 | [Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning](https://arxiv.org/abs/2611.14419) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | transition | abstract | arxiv_search_2026-11-18 |
-| 210 | [VibePrevisBench](https://arxiv.org/abs/2611.15789) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-11-18 |
-| 211 | [WorldDraft](https://arxiv.org/abs/2611.16217) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | observation | abstract | arxiv_search_2026-11-18 |
-| 212 | [OCTAVE](https://arxiv.org/abs/2611.17681) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-18 |
-| 213 | [FlipTest](https://arxiv.org/abs/2611.19822) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-18 |
-| 214 | [SciWorldBench](https://arxiv.org/abs/2611.20899) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
-| 215 | [3D GameDev Arena](https://arxiv.org/abs/2611.24073) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-26 |
-| 216 | [StrideWorld](https://arxiv.org/abs/2611.24408) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
-| 217 | [NoPeBench](https://arxiv.org/abs/2611.27963) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
-| 218 | [S2Bench](https://arxiv.org/abs/2611.28197) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | abstract | arxiv_search_2026-11-29 |
-| 219 | [PhyCoVE](https://arxiv.org/abs/2611.29184) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
-| 220 | [VeriWorld](https://arxiv.org/abs/2611.30226) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-26 |
-| 221 | [SceneMemBench](https://arxiv.org/abs/2611.31803) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
-| 222 | [Asset4D-Bench](https://arxiv.org/abs/2611.33728) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | abstract | arxiv_search_2026-11-29 |
-| 223 | [Real2SimLab](https://arxiv.org/abs/2611.34849) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | abstract | arxiv_search_2026-11-29 |
-| 224 | [Text2World: Benchmarking Large Language Models for Symbolic World Model Generation](https://arxiv.org/abs/2502.13092) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue + feishu_visible_pasted_text |
-| 225 | [WorldModelBench: Judging Video Generation Models As World Models](https://arxiv.org/abs/2502.20694) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | targeted_fulltext | github_catalogue |
-| 226 | [LoopNav](https://arxiv.org/abs/2505.22976) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | targeted_fulltext | survey_manuscript |
-| 227 | [WorldTest](https://arxiv.org/abs/2510.19788) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | transition | abstract | arxiv_search_2026-10-31 |
-| 228 | [MotionStream](https://arxiv.org/abs/2511.01266) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 229 | [VerseCrafter](https://arxiv.org/abs/2601.05138) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 230 | [LaVR](https://arxiv.org/abs/2601.14674) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 231 | [PERSIST](https://arxiv.org/abs/2603.03482) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 232 | [MultiGen](https://arxiv.org/abs/2603.06679) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 233 | [LSM-World](https://arxiv.org/abs/2606.09828) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 234 | [StatePlay](https://arxiv.org/abs/2607.26754) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 235 | [MASS](https://arxiv.org/abs/2608.06257) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 236 | [Holo4D](https://arxiv.org/abs/2610.25276) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 237 | [PlayGen2](https://arxiv.org/abs/2611.07867) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 238 | [Genie 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 239 | [Motion Prompting](https://arxiv.org/abs/2412.02700) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 240 | [MotionCanvas](https://arxiv.org/abs/2502.04299) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 241 | [CineMaster](https://arxiv.org/abs/2502.08639) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 242 | [GEN3C](https://arxiv.org/abs/2503.03751) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 243 | [Meta FAIR CWM](https://arxiv.org/abs/2510.02387) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | abstract | survey_manuscript |
-| 244 | [Spatia](https://arxiv.org/abs/2512.15716) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 245 | [ByteSized32-State-Prediction](https://arxiv.org/abs/2406.06485) | 2024 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 246 | [GameNGen](https://arxiv.org/abs/2408.14837) | 2024 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 247 | [WebDreamer](https://arxiv.org/abs/2411.06559) | 2024 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 248 | [DreamerV3](https://arxiv.org/abs/2301.04104) | 2023 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 249 | [RAP](https://arxiv.org/abs/2305.14992) | 2023 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 250 | [World Models (Ha & Schmidhuber)](https://arxiv.org/abs/1803.10122) | 2018 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
-| 251 | [Agentic World Modeling](https://arxiv.org/abs/2604.22748) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
-| 252 | [World Models Survey](https://arxiv.org/abs/2606.00133) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
-| 253 | [Interactive Video World Modeling](https://arxiv.org/abs/2606.01164) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
-| 254 | [Text World Models](https://arxiv.org/abs/2606.09032) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
-| 255 | [Agentic Environment Engineering](https://arxiv.org/abs/2606.12191) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
-| 256 | [From Pixels to States](https://arxiv.org/abs/2607.14076) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
-| 257 | [From Generation to Simulation](https://arxiv.org/abs/2608.23070) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
-| 258 | [AI for Games](https://arxiv.org/abs/2609.16679) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
-| 259 | [Do World Models Make Better Robots?](https://arxiv.org/abs/2609.29669) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
-| 260 | [Self-Evolving Coding Agents](https://arxiv.org/abs/2609.35432) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
-| 261 | [Video Generation Meets Agent Harness](https://arxiv.org/abs/2610.40191) | 2026 | Related survey / 相关综述 | — | survey | transition; observation | abstract | arxiv_search_2026-10-31 |
-| 262 | [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-29 |
-| 263 | [GenRender](https://genrender-hub.github.io/) | 2026 | Related survey / 相关综述 | — | survey | — | targeted_fulltext | official_project |
-| 264 | [LLMs as Planning Formalizers](https://arxiv.org/abs/2503.18971) | 2025 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
+| 145 | [MeshAxiom](https://arxiv.org/abs/2611.36484) | 2026 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | core | observation | abstract | user_submission_2026-11-30 |
+| 146 | [Imperative vs. Declarative Programming Paradigms for Open-Universe Scene Generation](https://arxiv.org/abs/2504.05482) | 2025 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 147 | [Procedural Scene Programs for Open-Universe Scene Generation: LLM-Free Error Correction via Program Search](https://arxiv.org/abs/2510.16147) | 2025 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 148 | [SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code](https://arxiv.org/abs/2403.01248) | 2024 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | targeted_fulltext | github_catalogue |
+| 149 | [Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases](https://arxiv.org/abs/2403.09675) | 2024 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 150 | [SceneMotifCoder: Example-driven Visual Program Learning for Generating 3D Object Arrangements](https://arxiv.org/abs/2408.02211) | 2024 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 151 | [Holodeck: Language Guided Generation of 3D Embodied AI Environments](https://arxiv.org/abs/2312.09067) | 2023 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 152 | [Infinigen](https://openaccess.thecvf.com/content/CVPR2023/html/Raistrick_Infinite_Photorealistic_Worlds_Using_Procedural_Generation_CVPR_2023_paper.html) | 2023 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 153 | [ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis](https://arxiv.org/abs/2009.08026) | 2020 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 154 | [CSGNet: Neural Shape Parser for Constructive Solid Geometry](https://openaccess.thecvf.com/content_cvpr_2018/html/Sharma_CSGNet_Neural_Shape_CVPR_2018_paper.html) | 2018 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | observation | abstract | github_catalogue |
+| 155 | [Procedural content generation for games](https://doi.org/10.1145/2422956.2422957) | 2013 | VibeWorlding-type · Agentic 3D World Construction | vibeworlding | enabling | — | metadata | github_catalogue |
+| 156 | [MobileDreamer](https://arxiv.org/abs/2601.04035) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | observation | abstract | arxiv_search_2026-10-31 |
+| 157 | [InfiniteWeb](https://arxiv.org/abs/2601.04126) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | observation | abstract | arxiv_search_2026-10-31 |
+| 158 | [gWorld](https://arxiv.org/abs/2602.01576) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | observation | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
+| 159 | [Code2World: A GUI World Model via Renderable Code Generation](https://arxiv.org/abs/2602.09856) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | observation | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
+| 160 | [Agent World Model](https://arxiv.org/abs/2602.10090) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | transition | abstract | arxiv_search_2026-10-31 |
+| 161 | [WebWorld: A Large-Scale World Model for Web Agent Training](https://arxiv.org/abs/2602.14721) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
+| 162 | [WAC](https://arxiv.org/abs/2602.15384) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
+| 163 | [Computer-Using World Model](https://arxiv.org/abs/2602.17365) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
+| 164 | [How Mobile World Model Guides GUI Agents?](https://arxiv.org/abs/2605.10347) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | targeted_fulltext | github_catalogue |
+| 165 | [OpenComputer: Verifiable Software Worlds for Computer-Use Agents](https://arxiv.org/abs/2605.19769) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | — | abstract | github_catalogue |
+| 166 | [SeerGuard](https://arxiv.org/abs/2607.15550) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | observation | abstract | arxiv_search_2026-10-31 |
+| 167 | [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](https://arxiv.org/abs/2608.05891) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | observation | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
+| 168 | [WebWorld: The Browser as a World Model for Self-Improving Web Code](https://arxiv.org/abs/2608.30530) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | transition; observation | targeted_fulltext | github_catalogue |
+| 169 | [GUI-CC: Benchmarking Contextual Consistency of GUI World Models as Agent Environments](https://arxiv.org/abs/2609.00048) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | targeted_fulltext | github_catalogue |
+| 170 | [StateAliasBench](https://arxiv.org/abs/2609.32679) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | targeted_fulltext | github_catalogue |
+| 171 | [AutoGUIWorld: Image Generators as Visual World Models for GUI Agent](https://arxiv.org/abs/2610.01215) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
+| 172 | [Right Screen, Wrong Transition: World Models as Verifiers for GUI Agents](https://arxiv.org/abs/2610.11942) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
+| 173 | [Latent World Action Model](https://arxiv.org/abs/2610.14228) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
+| 174 | [Beyond Next-Screen](https://arxiv.org/abs/2610.24372) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
+| 175 | [WildAWM](https://arxiv.org/abs/2610.26828) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | core | transition; observation | targeted_fulltext | github_catalogue |
+| 176 | [SafeWebWorld](https://arxiv.org/abs/2610.40798) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | abstract | arxiv_search_2026-11-29 |
+| 177 | [WebHarbor](https://arxiv.org/abs/2611.03634) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | resource | transition; observation | abstract | arxiv_search_2026-11-18 |
+| 178 | [MKD2World](https://arxiv.org/abs/2611.06544) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
+| 179 | [Interactive Neural Computers](https://arxiv.org/abs/2611.32811) | 2026 | Other · GUI world models / 其他 · GUI 世界模型 | — | adjacent | — | abstract | arxiv_search_2026-11-26 |
+| 180 | [ViMo: A Generative Visual GUI World Model for App Agents](https://arxiv.org/abs/2504.13936) | 2025 | Other · GUI world models / 其他 · GUI 世界模型 | — | comparator | — | abstract | github_catalogue |
+| 181 | [MobileWorldBench: Towards Semantic World Modeling For Mobile Agents](https://arxiv.org/abs/2512.14014) | 2025 | Other · GUI world models / 其他 · GUI 世界模型 | — | benchmark | — | abstract | github_catalogue |
+| 182 | [VoxelCodeBench](https://arxiv.org/abs/2604.02580) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-11-26 |
+| 183 | [WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis](https://arxiv.org/abs/2606.01869) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
+| 184 | [WRBench](https://arxiv.org/abs/2606.20545) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
+| 185 | [ScratchWorld: Evaluating If World Models Compute Executable Consequences](https://arxiv.org/abs/2606.31689) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue |
+| 186 | [Visual Shell Game](https://arxiv.org/abs/2608.30692) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
+| 187 | [GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions](https://arxiv.org/abs/2609.21562) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue |
+| 188 | [Proxy2World](https://arxiv.org/abs/2609.35023) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | — | abstract | arxiv_search_2026-11-26 |
+| 189 | [Code4Scene](https://arxiv.org/abs/2609.36777) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-11-26 |
+| 190 | [PROWBench: Do Video Models Render What the Program Specifies?](https://arxiv.org/abs/2610.02205) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | — | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
+| 191 | [Spec2Game](https://arxiv.org/abs/2610.04253) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-10-31 |
+| 192 | [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | targeted_fulltext | github_catalogue + feishu_visible_pasted_text |
+| 193 | [RenderBench](https://arxiv.org/abs/2610.08684) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | observation | abstract | arxiv_search_2026-11-26 |
+| 194 | [WorldBench](https://arxiv.org/abs/2610.10622) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-10-31 |
+| 195 | [ExeWorldBench](https://arxiv.org/abs/2610.15166) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | targeted_fulltext | github_catalogue |
+| 196 | [WorldOracle](https://arxiv.org/abs/2610.18826) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | github_catalogue |
+| 197 | [GlobeBench](https://arxiv.org/abs/2610.22708) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue |
+| 198 | [Execution Before Memory](https://arxiv.org/abs/2610.23542) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
+| 199 | [BlenderWorld](https://arxiv.org/abs/2610.23986) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | github_catalogue |
+| 200 | [Code2Video-Compass](https://arxiv.org/abs/2610.28416) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | observation | targeted_fulltext | github_catalogue |
+| 201 | [Events, Not Pixels](https://arxiv.org/abs/2610.29435) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | github_catalogue |
+| 202 | [WMEval](https://arxiv.org/abs/2610.33894) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | transition; observation | abstract | arxiv_search_2026-10-31 |
+| 203 | [VibeVideoBench](https://arxiv.org/abs/2610.35864) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | transition; observation | abstract | arxiv_search_2026-11-26 |
+| 204 | [UnityBench-Mini3D](https://arxiv.org/abs/2610.35980) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-10-31 |
+| 205 | [3DCodeEdit](https://arxiv.org/abs/2610.38231) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-10-31 |
+| 206 | [WorldProbe](https://arxiv.org/abs/2610.39721) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | observation | abstract | arxiv_search_2026-10-31 |
+| 207 | [Frontier3DBench](https://arxiv.org/abs/2611.09017) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-18 |
+| 208 | [WorldFoundry](https://arxiv.org/abs/2611.10771) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | resource → video_wm | — | abstract | arxiv_search_2026-11-29 |
+| 209 | [MechEval](https://arxiv.org/abs/2611.12324) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | arxiv_search_2026-11-29 |
+| 210 | [Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning](https://arxiv.org/abs/2611.14419) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | transition | abstract | arxiv_search_2026-11-18 |
+| 211 | [VibePrevisBench](https://arxiv.org/abs/2611.15789) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | observation | abstract | arxiv_search_2026-11-18 |
+| 212 | [WorldDraft](https://arxiv.org/abs/2611.16217) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → code_as_world | observation | abstract | arxiv_search_2026-11-18 |
+| 213 | [OCTAVE](https://arxiv.org/abs/2611.17681) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-18 |
+| 214 | [FlipTest](https://arxiv.org/abs/2611.19822) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-18 |
+| 215 | [SciWorldBench](https://arxiv.org/abs/2611.20899) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
+| 216 | [3D GameDev Arena](https://arxiv.org/abs/2611.24073) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-26 |
+| 217 | [StrideWorld](https://arxiv.org/abs/2611.24408) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-26 |
+| 218 | [NoPeBench](https://arxiv.org/abs/2611.27963) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
+| 219 | [S2Bench](https://arxiv.org/abs/2611.28197) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | abstract | arxiv_search_2026-11-29 |
+| 220 | [PhyCoVE](https://arxiv.org/abs/2611.29184) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
+| 221 | [VeriWorld](https://arxiv.org/abs/2611.30226) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | transition; observation | abstract | arxiv_search_2026-11-26 |
+| 222 | [SceneMemBench](https://arxiv.org/abs/2611.31803) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | abstract | arxiv_search_2026-11-29 |
+| 223 | [Asset4D-Bench](https://arxiv.org/abs/2611.33728) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | abstract | arxiv_search_2026-11-29 |
+| 224 | [Real2SimLab](https://arxiv.org/abs/2611.34849) | 2026 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → vibeworlding | — | abstract | arxiv_search_2026-11-29 |
+| 225 | [Text2World: Benchmarking Large Language Models for Symbolic World Model Generation](https://arxiv.org/abs/2502.13092) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | — | abstract | github_catalogue + feishu_visible_pasted_text |
+| 226 | [WorldModelBench: Judging Video Generation Models As World Models](https://arxiv.org/abs/2502.20694) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | targeted_fulltext | github_catalogue |
+| 227 | [LoopNav](https://arxiv.org/abs/2505.22976) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → video_wm | — | targeted_fulltext | survey_manuscript |
+| 228 | [WorldTest](https://arxiv.org/abs/2510.19788) | 2025 | Other · Benchmarks / 其他 · 评测基准 | — | benchmark → worldcoder | transition | abstract | arxiv_search_2026-10-31 |
+| 229 | [MotionStream](https://arxiv.org/abs/2511.01266) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 230 | [VerseCrafter](https://arxiv.org/abs/2601.05138) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 231 | [LaVR](https://arxiv.org/abs/2601.14674) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 232 | [PERSIST](https://arxiv.org/abs/2603.03482) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 233 | [MultiGen](https://arxiv.org/abs/2603.06679) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 234 | [LSM-World](https://arxiv.org/abs/2606.09828) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 235 | [StatePlay](https://arxiv.org/abs/2607.26754) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 236 | [MASS](https://arxiv.org/abs/2608.06257) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 237 | [Holo4D](https://arxiv.org/abs/2610.25276) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 238 | [PlayGen2](https://arxiv.org/abs/2611.07867) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 239 | [Genie 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) | 2026 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 240 | [Motion Prompting](https://arxiv.org/abs/2412.02700) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 241 | [MotionCanvas](https://arxiv.org/abs/2502.04299) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 242 | [CineMaster](https://arxiv.org/abs/2502.08639) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 243 | [GEN3C](https://arxiv.org/abs/2503.03751) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 244 | [Meta FAIR CWM](https://arxiv.org/abs/2510.02387) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | abstract | survey_manuscript |
+| 245 | [Spatia](https://arxiv.org/abs/2512.15716) | 2025 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 246 | [ByteSized32-State-Prediction](https://arxiv.org/abs/2406.06485) | 2024 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 247 | [GameNGen](https://arxiv.org/abs/2408.14837) | 2024 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 248 | [WebDreamer](https://arxiv.org/abs/2411.06559) | 2024 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 249 | [DreamerV3](https://arxiv.org/abs/2301.04104) | 2023 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 250 | [RAP](https://arxiv.org/abs/2305.14992) | 2023 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 251 | [World Models (Ha & Schmidhuber)](https://arxiv.org/abs/1803.10122) | 2018 | Other · Paradigm comparators / 其他 · 范式对照 | — | comparator | — | targeted_fulltext | survey_manuscript |
+| 252 | [Agentic World Modeling](https://arxiv.org/abs/2604.22748) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
+| 253 | [World Models Survey](https://arxiv.org/abs/2606.00133) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
+| 254 | [Interactive Video World Modeling](https://arxiv.org/abs/2606.01164) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
+| 255 | [Text World Models](https://arxiv.org/abs/2606.09032) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
+| 256 | [Agentic Environment Engineering](https://arxiv.org/abs/2606.12191) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
+| 257 | [From Pixels to States](https://arxiv.org/abs/2607.14076) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
+| 258 | [From Generation to Simulation](https://arxiv.org/abs/2608.23070) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
+| 259 | [AI for Games](https://arxiv.org/abs/2609.16679) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |
+| 260 | [Do World Models Make Better Robots?](https://arxiv.org/abs/2609.29669) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
+| 261 | [Self-Evolving Coding Agents](https://arxiv.org/abs/2609.35432) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-26 |
+| 262 | [Video Generation Meets Agent Harness](https://arxiv.org/abs/2610.40191) | 2026 | Related survey / 相关综述 | — | survey | transition; observation | abstract | arxiv_search_2026-10-31 |
+| 263 | [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) | 2026 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-11-29 |
+| 264 | [GenRender](https://genrender-hub.github.io/) | 2026 | Related survey / 相关综述 | — | survey | — | targeted_fulltext | official_project |
+| 265 | [LLMs as Planning Formalizers](https://arxiv.org/abs/2503.18971) | 2025 | Related survey / 相关综述 | — | survey | — | abstract | arxiv_search_2026-10-31 |

@@ -263,3 +263,4 @@ lv2024gpt4motion,GPT4Motion: Scripting Physical Motions in Text-to-Video Generat
 2301.04104,Mastering Diverse Domains through World Models,DreamerV3,https://arxiv.org/abs/2301.04104,2023,,Unassigned / 未归类,comparator,,survey_manuscript,comparator,targeted_fulltext
 2510.02387,CWM: An Open-Weights LLM for Research on Code Generation with World Models,Meta FAIR CWM,https://arxiv.org/abs/2510.02387,2025,,Unassigned / 未归类,comparator,,survey_manuscript,comparator,abstract
 2406.06485,Can Language Models Serve as Text-Based World Simulators?,ByteSized32-State-Prediction,https://arxiv.org/abs/2406.06485,2024,,Unassigned / 未归类,comparator,,survey_manuscript,comparator,targeted_fulltext
+2611.36484,MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds,MeshAxiom,https://arxiv.org/abs/2611.36484,2026,vibeworlding,VibeWorlding-type · Agentic 3D World Construction,,,user_submission_2026-11-30,core,abstract

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "status": "discussion-draft",
   "scope": "One of three public family assignments per classified record, split by how much of the world code carries: WorldCoder-type (state and rules only), Code-as-World-type (whitebox/proxy world plus generative rendering), or VibeWorlding-type (full 3D world in code, static scenes included). Every other record carries an unassigned_group: \"gui\" (Other · GUI world models), \"benchmark\" (Other · Benchmarks, with benchmark_target naming what it evaluates), or \"survey\" (related surveys, shown at the top of the README).",
   "families": {
@@ -3377,6 +3377,18 @@
       ],
       "evidence_depth": "targeted_fulltext",
       "annotated_on": "2026-11-29"
+    },
+    {
+      "id": "2611.36484",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "user_submission_2026-11-30",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.36484"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-11-30"
     }
   ]
 }

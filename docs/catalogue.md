@@ -4,7 +4,7 @@
 
 [← Browse the paper collection](../README.md#paper-collection) · [Structured data](../data/papers.json) · [BibTeX](../papers.bib)
 
-**264 source records** · literature cutoff **2026-11-29** · metadata snapshot **2026-11-29**.
+**265 source records** · literature cutoff **2026-11-30** · metadata snapshot **2026-11-30**.
 
 Review: **FT** = targeted full-text sections · **A** = metadata and abstract · **M** = bibliographic metadata.
 
@@ -212,10 +212,11 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 </details>
 
-## VibeWorlding-type · Agentic 3D World Construction (54)
+## VibeWorlding-type · Agentic 3D World Construction (55)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
+| 2026-11-26 | [MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds](https://arxiv.org/abs/2611.36484) | Agent-native 3D foundation stack (MeshAxiom-Base trained on 600K Unreal Engine assets <20K faces) that generates explicit low-polygon meshes with controllable face budgets so coding agents can inspect, repair, rig, refine materials, and reuse assets in assembly and animated scene programs. | core | A |
 | 2026-11-25 | [SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling](https://arxiv.org/abs/2611.34414) | Introduces labeled 3D bounding-box semantic proxies serialized as text and rendered views (via ProxyStudio) so users can interactively steer coding agents during object- and scene-level 3D modeling without extra training. | core | A |
 | 2026-11-25 | [Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos](https://arxiv.org/abs/2611.33705) | Four-agent framework that reconstructs editable, simulation-ready laboratory equipment with articulated joints and internal cavities from operation videos via Blender authoring, verification, and execution-guided simulation integration. | core | A |
 | 2026-11-24 | [Playfulness as Feedback for Agentic Game Development **(Play2Evolve)**](https://arxiv.org/abs/2611.33457) | Recursive agentic game-development framework (Initialization, Refinement, Evolution) that uses automated playtesting feedback to fix functionality and propose new gameplay goals while pairing code with video-generated visual assets. | core | A |
@@ -272,8 +273,9 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2013-02 | [Procedural content generation for games](https://doi.org/10.1145/2422956.2422957) | Historical reference on procedural content generation for games; bibliographic metadata reviewed. | enabling | M |
 
 <details>
-<summary>Evidence notes (43)</summary>
+<summary>Evidence notes (44)</summary>
 
+- **MeshAxiom:** Alaya Lab companion stack for programmable worlds; evaluated on 500 objects (2K/4K/8K faces), export/rigging/assembly agent efficiency, skill-level RSI pilot, and 123 assets, 19 assemblies, and 12 animated scenes.
 - **SemProxy:** Evaluated across object- and scene-level modeling tasks and a human-agent collaborative user study.
 - **Lab2Sim:** Demonstrated on human and robot lab scenes including valve-controlled drainage in RoboTwin.
 - **Play2Evolve:** Evaluated on GameCraft-Bench (60.05 vs. 52.46 for Play2Code) and human playfulness ratings.

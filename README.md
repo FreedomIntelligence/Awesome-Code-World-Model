@@ -21,7 +21,7 @@
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-264-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Papers](https://img.shields.io/badge/Papers-265-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -55,7 +55,7 @@ As coding agents become increasingly capable of writing, executing, and refining
 |---|---|---|---:|
 | **[01 · WorldCoder-type](#papers-worldcoder)** | State & dynamics only | Does code predict action consequences and support planning? | **54** |
 | **[02 · Code-as-World-type](#papers-code_as_world)** | Whitebox world + generative rendering | Can executable state & rules drive a generatively rendered world? | **46** |
-| **[03 · VibeWorlding-type](#papers-vibeworlding)** | Full 3D world | Can an agent write and edit a full 3D world in code? | **54** |
+| **[03 · VibeWorlding-type](#papers-vibeworlding)** | Full 3D world | Can an agent write and edit a full 3D world in code? | **55** |
 | **[Other](#papers-other)** | GUI worlds, benchmarks, comparators & surveys | [GUI World Models](#papers-other-gui) (26) · [Benchmarks](#papers-other-benchmark) (47) · [Comparators](#papers-other-comparator) (23) · [Related Surveys](#related-surveys) (14) | **110** |
 
 <!-- NAVIGATION:END -->
@@ -82,7 +82,7 @@ Benchmarks are evaluated across four levels (**B1** Visual Realization · **B2**
 
 <!-- CATALOG:BEGIN -->
 
-**264 sources** · updated through **2026-11-29** · ordered by date (newest first). Full metadata in the [annotated catalogue](docs/catalogue.md) and [master list](docs/paper-master-list.md).
+**265 sources** · updated through **2026-11-30** · ordered by date (newest first). Full metadata in the [annotated catalogue](docs/catalogue.md) and [master list](docs/paper-master-list.md).
 
 <a id="papers-worldcoder"></a>
 ### 01 · WorldCoder-type · Programmatic Dynamics (54)
@@ -205,12 +205,13 @@ Benchmarks are evaluated across four levels (**B1** Visual Realization · **B2**
 [↑ Back to overview](#contents)
 
 <a id="papers-vibeworlding"></a>
-### 03 · VibeWorlding-type · Agentic 3D World Construction (54)
+### 03 · VibeWorlding-type · Agentic 3D World Construction (55)
 
 *Code specifies the full 3D world (geometry, materials, layout, and optionally physics) for conventional rendering or simulation; static scenes included.*
 
 | Year | Paper | Summary | Link |
 |---|---|---|:-:|
+| `2026` | **MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds** | Agent-native 3D foundation stack (MeshAxiom-Base trained on 600K Unreal Engine assets <20K faces) that generates explicit low-polygon meshes with controllable face budgets so coding agents can inspect, repair, rig, refine materials, and reuse assets in assembly and animated scene programs. | [PDF](https://arxiv.org/abs/2611.36484) |
 | `2026` | **SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling** | Introduces labeled 3D bounding-box semantic proxies serialized as text and rendered views (via ProxyStudio) so users can interactively steer coding agents during object- and scene-level 3D modeling without extra training. | [PDF](https://arxiv.org/abs/2611.34414) |
 | `2026` | **Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos** | Four-agent framework that reconstructs editable, simulation-ready laboratory equipment with articulated joints and internal cavities from operation videos via Blender authoring, verification, and execution-guided simulation integration. | [PDF](https://arxiv.org/abs/2611.33705) |
 | `2026` | **Playfulness as Feedback for Agentic Game Development (Play2Evolve)** | Recursive agentic game-development framework (Initialization, Refinement, Evolution) that uses automated playtesting feedback to fix functionality and propose new gameplay goals while pairing code with video-generated visual assets. | [PDF](https://arxiv.org/abs/2611.33457) |
