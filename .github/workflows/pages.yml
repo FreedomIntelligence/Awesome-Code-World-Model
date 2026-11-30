@@ -1,8 +1,9 @@
-name: Deploy Interactive Hub to GitHub Pages
+name: Verify Catalogue & Redirect Legacy Pages URL
 
 on:
   push:
     branches: ["main"]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -15,10 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  verify:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -29,27 +27,46 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Build and verify catalogue and website data
-        run: |
-          python3 scripts/build_catalog.py
-          python3 scripts/build_catalog.py --check
+      - name: Verify catalogue integrity
+        run: python3 scripts/build_catalog.py --check
 
-      - name: Prepare Pages artifact
+  redirect-legacy-pages:
+    if: github.event_name != 'pull_request'
+    needs: verify
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Write portal redirect page
         run: |
           mkdir -p _site
-          cp -r site/* _site/
-          cp papers.bib _site/papers.bib
+          cat <<'EOF' > _site/index.html
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="utf-8" />
+              <title>Redirecting to Program World Model Portal</title>
+              <meta http-equiv="refresh" content="0; url=https://michaelcao0.github.io/program-world-models.github.io/survey/" />
+              <link rel="canonical" href="https://michaelcao0.github.io/program-world-models.github.io/survey/" />
+              <script>
+                window.location.replace("https://michaelcao0.github.io/program-world-models.github.io/survey/" + window.location.search + window.location.hash);
+              </script>
+            </head>
+            <body style="font-family:system-ui,-apple-system,sans-serif;padding:40px;color:#111;">
+              <p>Moved to <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/">Program World Model — Survey &amp; Atlas</a>.</p>
+            </body>
+          </html>
+          EOF
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
 
-      - name: Deploy to GitHub Pages
+      - name: Deploy redirect
         id: deployment
         uses: actions/deploy-pages@v4

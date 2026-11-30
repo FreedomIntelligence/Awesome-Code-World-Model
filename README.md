@@ -1,7 +1,7 @@
 <a id="code-world-models"></a>
 <div align="center">
 
-<a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">
+<a href="https://michaelcao0.github.io/program-world-models.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-444444?style=for-the-badge&labelColor=111111" alt="01 Survey &amp; Atlas — Live Hub"></a>
+  <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-444444?style=for-the-badge&labelColor=111111" alt="01 Survey &amp; Atlas — Live Hub"></a>
   <a href="#research-series"><img src="https://img.shields.io/badge/02_Benchmarks-In_Progress-9e9e9e?style=for-the-badge&labelColor=111111" alt="02 Benchmarks — In Progress"></a>
   <a href="#research-series"><img src="https://img.shields.io/badge/03_Open_Models-In_Progress-9e9e9e?style=for-the-badge&labelColor=111111" alt="03 Open Models — In Progress"></a>
 </p>
@@ -39,7 +39,7 @@ As coding agents become increasingly capable of writing, executing, and refining
 
 | Work | Focus | Status |
 |---|---|---|
-| **01&nbsp;·&nbsp;Survey** | L0–L4 transition paradigm taxonomy, observation contracts, evaluation obligations, and curated literature. | [Interactive&nbsp;Hub&nbsp;↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/)<br>Survey&nbsp;PDF&nbsp;*(coming&nbsp;soon)* |
+| **01&nbsp;·&nbsp;Survey** | L0–L4 transition paradigm taxonomy, observation contracts, evaluation obligations, and curated literature. | [Interactive&nbsp;Hub&nbsp;↗](https://michaelcao0.github.io/program-world-models.github.io/survey/)<br>Survey&nbsp;PDF&nbsp;*(coming&nbsp;soon)* |
 | **02&nbsp;·&nbsp;Benchmarks** | Standardized evaluation for executable dynamics, state fidelity, and renderable world simulation. | `In Progress` |
 | **03&nbsp;·&nbsp;Open&nbsp;Models** | Open modeling methods, post-training recipes, and executable world model checkpoints. | `In Progress` |
 
@@ -73,7 +73,7 @@ Our survey (*Code World Models: From Executable Programs to Interactive World Si
 | **L3** | Code &amp; learned models sharing dynamics *(candidates)* | Oneira, UniState, WorldRuler |
 | **L4** | Learned dynamics (implicit frames or explicit state) | GameNGen, PlayGen2, MASS, StatePlay |
 
-Benchmarks are evaluated across four levels (**B1** Visual Realization · **B2** Executable &amp; Interactive Worlds · **B3** World Dynamics &amp; Causal Reasoning · **B4** World Model Learning &amp; Adaptation). See [Survey Hub](docs/survey.md) and the [Interactive Site ↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/).
+Benchmarks are evaluated across four levels (**B1** Visual Realization · **B2** Executable &amp; Interactive Worlds · **B3** World Dynamics &amp; Causal Reasoning · **B4** World Model Learning &amp; Adaptation). See [Survey Hub](docs/survey.md) and the [Interactive Site ↗](https://michaelcao0.github.io/program-world-models.github.io/survey/).
 
 </details>
 

@@ -1,7 +1,7 @@
 <a id="code-world-models"></a>
 <div align="center">
 
-<a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">
+<a href="https://michaelcao0.github.io/program-world-models.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-444444?style=for-the-badge&labelColor=111111" alt="01 综述与图谱 — 在线主页"></a>
+  <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-444444?style=for-the-badge&labelColor=111111" alt="01 综述与图谱 — 在线主页"></a>
   <a href="#research-series"><img src="https://img.shields.io/badge/02_%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86-%E6%8E%A8%E8%BF%9B%E4%B8%AD-9e9e9e?style=for-the-badge&labelColor=111111" alt="02 评测基准 — 推进中"></a>
   <a href="#research-series"><img src="https://img.shields.io/badge/03_%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-%E6%8E%A8%E8%BF%9B%E4%B8%AD-9e9e9e?style=for-the-badge&labelColor=111111" alt="03 开源模型 — 推进中"></a>
 </p>
@@ -39,7 +39,7 @@
 
 | 工作 | 核心内容 | 状态 |
 |---|---|---|
-| **01&nbsp;·&nbsp;综述与图谱** | L0–L4 转移范式谱系、观测契约、评测义务与动态文献库。 | [交互主页&nbsp;↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/)<br>综述&nbsp;PDF&nbsp;*（即将发布）* |
+| **01&nbsp;·&nbsp;综述与图谱** | L0–L4 转移范式谱系、观测契约、评测义务与动态文献库。 | [交互主页&nbsp;↗](https://michaelcao0.github.io/program-world-models.github.io/survey/)<br>综述&nbsp;PDF&nbsp;*（即将发布）* |
 | **02&nbsp;·&nbsp;评测基准** | 面向可执行动力学、状态保真度与可渲染世界仿真的标准化评测套件。 | `推进中` |
 | **03&nbsp;·&nbsp;开源模型** | 开源建模方法、后训练配方与代码世界模型权重。 | `推进中` |
 
@@ -73,7 +73,7 @@
 | **L3** | 代码与学习模型共享动力学 *（候选项）* | Oneira, UniState, WorldRuler |
 | **L4** | 学习型动力学（隐式帧历史或显式状态网络） | GameNGen, PlayGen2, MASS, StatePlay |
 
-评测体系按四级能力组织（**B1** 视觉呈现 · **B2** 可执行交互世界 · **B3** 世界动力学与因果推理 · **B4** 世界模型学习与自适应）。详见 [综述主页](docs/survey.md) 与 [交互站点 ↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/)。
+评测体系按四级能力组织（**B1** 视觉呈现 · **B2** 可执行交互世界 · **B3** 世界动力学与因果推理 · **B4** 世界模型学习与自适应）。详见 [综述主页](docs/survey.md) 与 [交互站点 ↗](https://michaelcao0.github.io/program-world-models.github.io/survey/)。
 
 </details>
 
