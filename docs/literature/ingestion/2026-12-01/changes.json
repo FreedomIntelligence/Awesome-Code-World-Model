@@ -1,0 +1,838 @@
+{
+  "checked_on": "2026-12-01",
+  "before_count": 264,
+  "after_count": 296,
+  "added_ids": [
+    "2610.08780",
+    "2402.15391",
+    "2608.11876",
+    "2607.07534",
+    "2506.08009",
+    "2611.25500",
+    "2507.21809",
+    "2611.30042",
+    "2610.02331",
+    "2611.30898",
+    "2611.24193",
+    "2611.37359",
+    "2610.29200",
+    "2608.14530",
+    "2504.12369",
+    "2606.17730",
+    "2606.31672",
+    "2605.25874",
+    "2504.12626",
+    "2610.28631",
+    "2611.02341",
+    "2611.36445",
+    "2611.35702",
+    "2611.30573",
+    "2611.37003",
+    "2604.14268",
+    "2610.07031",
+    "2611.36334",
+    "2505.05474",
+    "odyssey2",
+    "marble",
+    "sora2024"
+  ],
+  "updated_existing": [
+    {
+      "id": "2609.32679",
+      "changes": {
+        "authors": {
+          "before": [
+            "Dongsheng Liu",
+            "Chao Jin",
+            "Wenkui Yang",
+            "Hejin Wang",
+            "Junwei Yang",
+            "Zeren Zhang",
+            "Ziwei Chen",
+            "Huaibo Huang",
+            "Jie Cao",
+            "Ran He"
+          ],
+          "after": [
+            "Dongsheng Liu",
+            "Chao Jin",
+            "Wenkui Yang",
+            "Hejin Wang",
+            "Junwei Yang",
+            "Zeren Zhang",
+            "Ziwei Chen",
+            "Huaibo Huang",
+            "Junxian Duan",
+            "Jie Cao"
+          ]
+        },
+        "metadata_checked_on": {
+          "before": "2026-10-14",
+          "after": "2026-12-01"
+        },
+        "title": {
+          "before": "The GUI Is Not the State: Diagnosing State Aliasing in GUI World Models",
+          "after": "The GUI Is Not the State: Benchmarking Hidden-State Dependence in GUI World Models"
+        }
+      }
+    },
+    {
+      "id": "2610.23826",
+      "changes": {
+        "authors": {
+          "before": [
+            "Jiaru Bai",
+            "Yuchi Zhao",
+            "Han Hao",
+            "Miroslav Bogdanovic",
+            "Yang Cao",
+            "Varinia Bernales",
+            "Alán Aspuru-Guzik"
+          ],
+          "after": [
+            "Jiaru Bai",
+            "Yuchi Zhao",
+            "Yang Cao",
+            "Han Hao",
+            "Elia Savino",
+            "Miroslav Bogdanovic",
+            "Geyuan Xie",
+            "Xiaoman Guo",
+            "Derk H. W. ten Klooster",
+            "Simone Pilon",
+            "Timothy Noël",
+            "Varinia Bernales",
+            "Alán Aspuru-Guzik"
+          ]
+        },
+        "metadata_checked_on": {
+          "before": "2026-10-26",
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2610.27690",
+      "changes": {
+        "authors": {
+          "before": [
+            "Eachen Soong",
+            "Zijian Niu",
+            "Haoran Xu",
+            "Yihong Dong",
+            "Yunbo Wang",
+            "Xiaokang Yang"
+          ],
+          "after": [
+            "Eachen Soong",
+            "Zijian Niu",
+            "Haoran Xu",
+            "Haoan Yu",
+            "Yihong Dong",
+            "Yunbo Wang",
+            "Xiaokang Yang"
+          ]
+        },
+        "metadata_checked_on": {
+          "before": "2026-10-26",
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2610.15166",
+      "changes": {
+        "authors": {
+          "before": [
+            "Xinge Peng",
+            "Zhen Fang",
+            "Ruibing Wang",
+            "Yongxuan Lv",
+            "Haodong Li",
+            "Guohui Zhang",
+            "Xiaoxiao Ma",
+            "Yiting Lu",
+            "Lin Chen",
+            "Zehui Che",
+            "Feng Zhao"
+          ],
+          "after": [
+            "Xinge Peng",
+            "Zhen Fang",
+            "Ruibing Wang",
+            "Yongxuan Lv",
+            "Haodong Li",
+            "Guohui Zhang",
+            "Xiaoxiao Ma",
+            "Yiting Lu",
+            "Lin Chen",
+            "Zehui Chen",
+            "Jie Huang",
+            "Feng Zhao"
+          ]
+        },
+        "metadata_checked_on": {
+          "before": "2026-10-26",
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "mundo",
+      "changes": {
+        "arxiv_id": {
+          "before": null,
+          "after": "2611.37932"
+        },
+        "authors": {
+          "before": [
+            "Yihang Luo",
+            "Zunnan Xu",
+            "Shangchen Zhou",
+            "Yushi Lan",
+            "Kang Liao",
+            "Zerui Gong",
+            "Xiaoming Wu",
+            "Qingyi Tao",
+            "Zhonghua Wu",
+            "Bixuan Jin",
+            "Fei Wang",
+            "Zhi Hou",
+            "Xiaogang Wang",
+            "Xingang Pan",
+            "Chen Change Loy"
+          ],
+          "after": [
+            "Yihang Luo",
+            "Zunnan Xu",
+            "Shangchen Zhou",
+            "Yushi Lan",
+            "Kang Liao",
+            "Zerui Gong",
+            "Xiao-Ming Wu",
+            "Qingyi Tao",
+            "Zhonghua Wu",
+            "Bixuan Jin",
+            "Fei Wang",
+            "Zhi Hou",
+            "Xiaogang Wang",
+            "Xingang Pan",
+            "Chen Change Loy"
+          ]
+        },
+        "date_basis": {
+          "before": "author_blog_publication",
+          "after": "arxiv_v1"
+        },
+        "evidence_notes": {
+          "before": "The scene program specifies state and simulation rules; executable scripts/physics advance it. Video is the observation, so O is absent. Authors report slow rendering, small-object interaction errors and no long-horizon memory mechanism. Demos do not establish general physical fidelity or downstream robot-training gains. Author blog explicitly gives Published October 23, 2026. This establishes the dated announcement, not an audited first code or model release.",
+          "after": "Project announced 2026-10-23; the linked preprint was first submitted 2026-11-27. Stable catalogue ID and citation key retained. The scene program specifies state and simulation rules; executable scripts/physics advance it. Video is the observation, so O is absent. Authors report slow rendering, small-object interaction errors and no long-horizon memory mechanism. Demos do not establish general physical fidelity or downstream robot-training gains. Author blog explicitly gives Published October 23, 2026. This establishes the dated announcement, not an audited first code or model release. New arXiv metadata and abstract checked on 2026-12-01; earlier targeted method review used the official project material."
+        },
+        "evidence_urls": {
+          "before": [
+            "https://mundo-world-model.github.io/",
+            "https://huggingface.co/blog/Luo-Yihang/mundo-world-model"
+          ],
+          "after": [
+            "https://mundo-world-model.github.io/",
+            "https://huggingface.co/blog/Luo-Yihang/mundo-world-model",
+            "https://arxiv.org/abs/2611.37932"
+          ]
+        },
+        "first_public_date": {
+          "before": "2026-10-23",
+          "after": "2026-11-27"
+        },
+        "metadata_checked_on": {
+          "before": "2026-10-26",
+          "after": "2026-12-01"
+        },
+        "prior_announcement_date": {
+          "before": null,
+          "after": "2026-10-23"
+        },
+        "reviewed_on": {
+          "before": "2026-10-26",
+          "after": "2026-12-01"
+        },
+        "source_aliases": {
+          "before": null,
+          "after": [
+            "https://mundo-world-model.github.io/"
+          ]
+        },
+        "source_type": {
+          "before": "project",
+          "after": "preprint"
+        },
+        "source_url": {
+          "before": "https://mundo-world-model.github.io/",
+          "after": "https://arxiv.org/abs/2611.37932"
+        },
+        "title": {
+          "before": "Mundo: Customized World Model",
+          "after": "Mundo: Towards Customizable World Models"
+        }
+      }
+    },
+    {
+      "id": "2610.40339",
+      "changes": {
+        "authors": {
+          "before": [
+            "Yuzhe Wu",
+            "Zijun Lin",
+            "Yeying Jin"
+          ],
+          "after": [
+            "Yuzhe Wu",
+            "Zijun Lin",
+            "Cheston Tan",
+            "Bihan Wen",
+            "Yeying Jin"
+          ]
+        },
+        "metadata_checked_on": {
+          "before": "2026-10-31",
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2611.15789",
+      "changes": {
+        "authors": {
+          "before": [
+            "Yuzhe Chen",
+            "Muxi Diao",
+            "Lele Yang",
+            "Wenbin Xu",
+            "Xuyang Liu",
+            "Qile Su",
+            "Changyi Liu",
+            "Jiankang Chen",
+            "Kaiyu Jiang",
+            "Haoyu Zhang",
+            "Hongyi Fu",
+            "Jianxiong Wang",
+            "Tianke Zhang",
+            "Haonan Fan",
+            "Yingxin Li",
+            "Bingyi Li",
+            "Xu Wang",
+            "Xuanyu Zheng",
+            "Bin Wen",
+            "Tingting Gao",
+            "Wentao Zhang",
+            "Jiale Cao"
+          ],
+          "after": [
+            "Yuzhe Chen",
+            "Muxi Diao",
+            "Lele Yang",
+            "Wenbin Xu",
+            "Xuyang Liu",
+            "Qile Su",
+            "Changyi Liu",
+            "Jiankang Chen",
+            "Kaiyu Jiang",
+            "Haoyu Zhang",
+            "Hongyi Fu",
+            "Jianxiong Wang",
+            "Tianke Zhang",
+            "Haonan Fan",
+            "Yingxin Li",
+            "Bingyi Li",
+            "Xu Wang",
+            "Xuanyu Zheng",
+            "Bin Wen",
+            "Tingting Gao",
+            "Jiale Cao"
+          ]
+        },
+        "metadata_checked_on": {
+          "before": "2026-11-18",
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2611.22925",
+      "changes": {
+        "reviewed_on": {
+          "before": "2026-11-26",
+          "after": "2026-12-01"
+        },
+        "summary": {
+          "before": "Pairs bidirectional creation and four-step causal streaming via ProForcing over multi-granularity structural proxies, an appearance reference and language, while the upstream engine supplies state and motion.",
+          "after": "CWM 2.0 develops Invoker-Render and ProForcing for bidirectional and four-step streaming code-conditioned rendering; its main contribution should be separated from upstream program authoring."
+        }
+      }
+    },
+    {
+      "id": "2609.34221",
+      "changes": {
+        "reviewed_on": {
+          "before": "2026-11-26",
+          "after": "2026-12-01"
+        },
+        "summary": {
+          "before": "Decouples expandable world-state maintenance from video synthesis via agent-guided scene organization, deterministic geometry compilation and read-only depth queries across revisits.",
+          "after": "WorldWeave maintains a persistent geometric prior for video generation. Its current scope is static geometry; dynamic interactions remain future work."
+        }
+      }
+    },
+    {
+      "id": "2611.32811",
+      "changes": {
+        "reviewed_on": {
+          "before": "2026-11-26",
+          "after": "2026-12-01"
+        },
+        "summary": {
+          "before": "Trains an end-to-end desktop world model with surprise-gated slot memory and residual latent rendering to predict post-action screens and recall off-screen files.",
+          "after": "Interactive Neural Computers studies persistent modular memory in a neural desktop/GUI simulator, including memory transplantation; it is a scope comparator for spatial worlds."
+        }
+      }
+    },
+    {
+      "id": "genrender",
+      "changes": {
+        "authors": {
+          "before": [
+            "Xinye Li",
+            "Liuzhou Zhang",
+            "Te Sun",
+            "Shipeng Luo",
+            "Lingshuai Lin",
+            "Yijie Jin",
+            "Zirui Lang",
+            "Guian Fang",
+            "Haoqin Hong",
+            "Xuyang Liu",
+            "Yuxuan Tian",
+            "Shihong Huang",
+            "Yuzhe Chen",
+            "Jiarui Chen",
+            "Jiaxin Fang",
+            "Kexu Cheng",
+            "Hanqing Wang",
+            "Xiangnan Wu",
+            "Jingwen Wu",
+            "Haojing Chen",
+            "Haodong Chen",
+            "Disen Lan",
+            "Yuanlei Wang",
+            "Ye Huang",
+            "Zhenhao Zhang",
+            "Dengpeng Wu",
+            "Tinghe Zhang",
+            "Wulin Xie",
+            "Shu Wu",
+            "Yan Huang",
+            "Wai Lam"
+          ],
+          "after": [
+            "Xinye Li",
+            "Liuzhou Zhang",
+            "Te Sun",
+            "Shipeng Luo",
+            "Lingshuai Lin",
+            "Yijie Jin",
+            "Zirui Lang",
+            "Guian Fang",
+            "Haoqin Hong",
+            "Xuyang Liu",
+            "Yuxuan Tian",
+            "Chaoran Feng",
+            "Yue Su",
+            "Shihong Huang",
+            "Yuzhe Chen",
+            "Jiarui Chen",
+            "Jiaxin Fang",
+            "Kexu Cheng",
+            "Hanqing Wang",
+            "Xiangnan Wu",
+            "Jingwen Wu",
+            "Haojing Chen",
+            "Haodong Chen",
+            "Disen Lan",
+            "Yuanlei Wang",
+            "Ye Huang",
+            "Zhenhao Zhang",
+            "Dengpeng Wu",
+            "Tinghe Zhang",
+            "Wulin Xie",
+            "Shu Wu",
+            "Yan Huang",
+            "Yanbiao Ma",
+            "Shaofeng Zhang",
+            "Yuchao Gu",
+            "Kevin Qinghong Lin",
+            "Fangqiang Ding",
+            "Linfeng Zhang",
+            "Wai Lam"
+          ]
+        },
+        "metadata_checked_on": {
+          "before": "2026-11-26",
+          "after": "2026-12-01"
+        },
+        "reviewed_on": {
+          "before": "2026-11-26",
+          "after": "2026-12-01"
+        },
+        "summary": {
+          "before": "Surveys conditional video models as generative renderers along a T0–T3b specification ladder covering appearance/structure conditioning, pre-sampled versus causally streamed proxies, 68 systems and 29 benchmarks.",
+          "after": "A related survey of video models as generative renderers, organized by upstream specification and rendering interfaces; treat its evolving project counts as dated snapshots."
+        }
+      }
+    },
+    {
+      "id": "streaming-cwm",
+      "changes": {
+        "reviewed_on": {
+          "before": "2026-11-26",
+          "after": "2026-12-01"
+        },
+        "summary": {
+          "before": "Implements causal four-step chunked streaming video generation over depth and semantic proxies exported from Code World Model and CARLA driving state.",
+          "after": "A causal streaming CWM implementation: a 0.71-second video chunk takes 5.1 seconds on one H200 in the reported setup. Streaming here does not imply real-time interaction."
+        }
+      }
+    },
+    {
+      "id": "2611.12324",
+      "changes": {
+        "metadata_checked_on": {
+          "before": "2026-11-29",
+          "after": "2026-12-01"
+        },
+        "title": {
+          "before": "How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time",
+          "after": "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time"
+        }
+      }
+    },
+    {
+      "id": "2610.25414",
+      "changes": {
+        "first_public_date": {
+          "before": "2026-10-22",
+          "after": "2026-10-18"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2608.06257",
+      "changes": {
+        "reviewed_on": {
+          "before": "2026-11-29",
+          "after": "2026-12-01"
+        },
+        "summary": {
+          "before": "L4 multiplayer neural world model maintaining an authoritative shared typed state updated by a learned neural logic engine and decoded independently per player camera.",
+          "after": "MASS separates a learned authoritative typed-state updater from view rendering. Its matched comparison uses multiplayer Snake, with additional cross-game and scaling studies."
+        }
+      }
+    },
+    {
+      "id": "2603.03482",
+      "changes": {
+        "first_public_date": {
+          "before": "2026-03-04",
+          "after": "2026-03-03"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2606.09828",
+      "changes": {
+        "alias": {
+          "before": "LSM-World",
+          "after": "Mirage"
+        },
+        "first_public_date": {
+          "before": "2026-06-09",
+          "after": "2026-06-08"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2603.06679",
+      "changes": {
+        "first_public_date": {
+          "before": "2026-03-06",
+          "after": "2026-03-03"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2607.26754",
+      "changes": {
+        "first_public_date": {
+          "before": "2026-07-26",
+          "after": "2026-07-29"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "deepmind2026genie4",
+      "changes": {
+        "authors": {
+          "before": [
+            "Google DeepMind"
+          ],
+          "after": [
+            "Diego Rivas",
+            "Pavan Kumar"
+          ]
+        },
+        "date_basis": {
+          "before": null,
+          "after": "cited_official_announcement"
+        },
+        "evidence_notes": {
+          "before": "Cited in the Survey manuscript (§2–§7) as an L0–L4 paradigm anchor or observation-interface comparator.",
+          "after": "Official product announcement; internal state implementation is not fully disclosed. The date is the cited announcement date."
+        },
+        "first_public_date": {
+          "before": "2026-10-01",
+          "after": "2026-11-18"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        },
+        "reviewed_on": {
+          "before": "2026-11-29",
+          "after": "2026-12-01"
+        },
+        "source_type": {
+          "before": null,
+          "after": "project"
+        },
+        "summary": {
+          "before": "Combines Gemini-based live reasoning and mid-session text steering with real-time 24 FPS video and audio world simulation; kept unlabeled in L0–L4 because internal state representation is undisclosed.",
+          "after": "Official product announcement for interactive world generation with live text steering and native audio; internal state and dynamics architecture are not disclosed."
+        },
+        "title": {
+          "before": "Genie 4: Interactive Multimodal World Simulation in Project Genie",
+          "after": "Genie 4 is now available"
+        }
+      }
+    },
+    {
+      "id": "2607.27380",
+      "changes": {
+        "first_public_date": {
+          "before": "2026-07-27",
+          "after": "2026-07-29"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2611.26595",
+      "changes": {
+        "first_public_date": {
+          "before": "2026-11-20",
+          "after": "2026-11-19"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        },
+        "reviewed_on": {
+          "before": "2026-11-29",
+          "after": "2026-12-01"
+        },
+        "summary": {
+          "before": "Empirical study cited in §5.2 comparing coarse versus medium programmatic proxy granularity and prompt grounding in code-to-video synthesis.",
+          "after": "Coda-DaVinci studies proxy granularity, physics and prompting, then uses a task-adaptive multi-agent harness to select generation routes and refine executable scene proxies."
+        }
+      }
+    },
+    {
+      "id": "2601.14674",
+      "changes": {
+        "authors": {
+          "before": [
+            "Mingyang Xie",
+            "Naeemullah Khan",
+            "Tianyi Wang",
+            "Nitesh Dhingra",
+            "Seonghyeon Nam",
+            "Hongyi Yang",
+            "Zhuo Hui",
+            "Christopher A. Metzler",
+            "Andrea Vedaldi",
+            "Hamed Pirsiavash"
+          ],
+          "after": [
+            "Mingyang Xie",
+            "Numair Khan",
+            "Tianfu Wang",
+            "Naina Dhingra",
+            "Seonghyeon Nam",
+            "Haitao Yang",
+            "Zhuo Hui",
+            "Christopher Metzler",
+            "Andrea Vedaldi",
+            "Hamed Pirsiavash",
+            "Lei Luo"
+          ]
+        },
+        "first_public_date": {
+          "before": "2026-01-15",
+          "after": "2026-01-21"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2511.01266",
+      "changes": {
+        "first_public_date": {
+          "before": "2026",
+          "after": "2025-11-03"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        },
+        "year": {
+          "before": 2026,
+          "after": 2025
+        }
+      }
+    },
+    {
+      "id": "2412.02700",
+      "changes": {
+        "first_public_date": {
+          "before": "2025",
+          "after": "2024-12-03"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        },
+        "year": {
+          "before": 2025,
+          "after": 2024
+        }
+      }
+    },
+    {
+      "id": "2610.25276",
+      "changes": {
+        "first_public_date": {
+          "before": "2026-10-22",
+          "after": "2026-10-18"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    },
+    {
+      "id": "2510.02387",
+      "changes": {
+        "authors": {
+          "before": [
+            "Meta FAIR CodeGen Team"
+          ],
+          "after": [
+            "FAIR CodeGen team",
+            "Jade Copet",
+            "Quentin Carbonneaux",
+            "Gal Cohen",
+            "Jonas Gehring",
+            "Jacob Kahn",
+            "Jannik Kossen",
+            "Felix Kreuk",
+            "Emily McMilin",
+            "Michel Meyer",
+            "Yuxiang Wei",
+            "David Zhang",
+            "Kunhao Zheng",
+            "Jordi Armengol-Estapé",
+            "Pedram Bashiri",
+            "Maximilian Beck",
+            "Pierre Chambon",
+            "Abhishek Charnalia",
+            "Chris Cummins",
+            "Juliette Decugis",
+            "Zacharias V. Fisches",
+            "François Fleuret",
+            "Fabian Gloeckle",
+            "Alex Gu",
+            "Michael Hassid",
+            "Daniel Haziza",
+            "Badr Youbi Idrissi",
+            "Christian Keller",
+            "Rahul Kindi",
+            "Hugh Leather",
+            "Gallil Maimon",
+            "Aram Markosyan",
+            "Francisco Massa",
+            "Pierre-Emmanuel Mazaré",
+            "Vegard Mella",
+            "Naila Murray",
+            "Keyur Muzumdar",
+            "Peter O'Hearn",
+            "Matteo Pagliardini",
+            "Dmitrii Pedchenko",
+            "Tal Remez",
+            "Volker Seeker",
+            "Marco Selvi",
+            "Oren Sultan",
+            "Sida Wang",
+            "Luca Wehrstedt",
+            "Ori Yoran",
+            "Lingming Zhang",
+            "Taco Cohen",
+            "Yossi Adi",
+            "Gabriel Synnaeve"
+          ]
+        },
+        "first_public_date": {
+          "before": "2025-10-02",
+          "after": "2025-09-30"
+        },
+        "metadata_checked_on": {
+          "before": null,
+          "after": "2026-12-01"
+        }
+      }
+    }
+  ]
+}

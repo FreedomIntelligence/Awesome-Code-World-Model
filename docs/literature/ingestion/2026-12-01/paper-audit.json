@@ -1,0 +1,518 @@
+{
+  "checked_on": "2026-12-01",
+  "scope": "Incremental ingestion only; previous 264-source audit remains an immutable historical snapshot.",
+  "records": [
+    {
+      "id": "2610.08780",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.08780v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2402.15391",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2402.15391v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2608.11876",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.11876v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2607.07534",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.07534v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2506.08009",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2506.08009v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.25500",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.25500v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2507.21809",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2507.21809v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.30042",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.30042v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2610.02331",
+      "identity_check": "primary_source_matched",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.02331v1",
+          "location": "Abstract; memory/benchmark or editing/evaluation sections",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "Targeted review: intervention levels and IGMBench evaluation. Task completion, criterion satisfaction and targeted regression checks are different measures; regression coverage is not exhaustive."
+      ]
+    },
+    {
+      "id": "2611.30898",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.30898v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.24193",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.24193v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.37359",
+      "identity_check": "primary_source_matched",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.37359v1",
+          "location": "Abstract; memory/benchmark or editing/evaluation sections",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "Targeted review: geometry-aligned memory and CodeMemBench protocol. Static/dynamic totals and memory-eligible subsets use different denominators; do not collapse them into one accuracy."
+      ]
+    },
+    {
+      "id": "2610.29200",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.29200v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2608.14530",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.14530v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2504.12369",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2504.12369v3",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2606.17730",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.17730v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2606.31672",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.31672v5",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2605.25874",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.25874v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2504.12626",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2504.12626v3",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2610.28631",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.28631v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.02341",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.02341v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.36445",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.36445v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.35702",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.35702v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.30573",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.30573v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Different title and arXiv identifier from PERSIST (2603.03482); no duplicate merge."
+      ]
+    },
+    {
+      "id": "2611.37003",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.37003v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2604.14268",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2604.14268v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Full abstract and primary metadata checked; 3DGS generation, reconstruction and rendering support do not establish general learned continuous physics."
+      ]
+    },
+    {
+      "id": "2610.07031",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.07031v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed. The summary records the mechanism, not independently reproduced performance or a verified complete Code WM architecture."
+      ]
+    },
+    {
+      "id": "2611.36334",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.36334v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Abstract-level evidence only. The 480p one-step and 720p four-step results are separate operating points, not interchangeable speed/quality claims."
+      ]
+    },
+    {
+      "id": "2505.05474",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2505.05474v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "First preprint is 2025; the arXiv page reports a 2026 IJCV revision/acceptance. Catalogue year follows the first preprint, not the journal year."
+      ]
+    },
+    {
+      "id": "odyssey2",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://odyssey.systems/introducing-odyssey-2",
+          "location": "Official title, byline/date, capabilities and limitations",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "Date and byline follow the cited official publication, not an inferred first model release. Product demonstrations and qualitative reports do not establish general physical correctness."
+      ]
+    },
+    {
+      "id": "marble",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://worldlabs.ai/blog/marble-world-model",
+          "location": "Official title, byline/date, capabilities and limitations",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "Date and byline follow the cited official publication, not an inferred first model release. Product demonstrations and qualitative reports do not establish general physical correctness."
+      ]
+    },
+    {
+      "id": "sora2024",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+          "location": "Official title, byline/date, capabilities and limitations",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "Date and byline follow the cited official publication, not an inferred first model release. Product demonstrations and qualitative reports do not establish general physical correctness."
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 The canonical bibliography is `data/papers.json`. README paper lists, navigation and statistics badges, the annotated catalogue, and `papers.bib` are generated from this file. Edit the prose outside the README generation markers directly; update generated material through the JSON records and builder.
 
+`README.md` and `README.zh-CN.md` are the only maintained README editions. Both use the Sec 2–7 reading organization in `data/reading-view.json`, generated through `scripts/build_catalog.py`. Manuscript-key exports and read-only TeX alignment are described in [maintenance](docs/literature/maintenance.md).
+
 ## Adding or updating a paper
 
 1. Open the primary source and verify the exact title, author list, identifier, and first-public date.
@@ -9,7 +11,7 @@ The canonical bibliography is `data/papers.json`. README paper lists, navigation
 3. Search the existing catalogue for its arXiv ID, DOI, title, and aliases. Update an existing record when it is the same source; link related sources with symmetric `related_ids` when their relationship is unresolved.
 4. Choose an editorial `section`, a `scope` label, semantic `code_roles`, and lifecycle `tags` using [the taxonomy](docs/taxonomy.md).
 5. Write a concise mechanism or relevance summary. Record evaluation conditions that materially affect comparisons in `evidence_notes`.
-6. Add or update the matching coarse-family record in `data/classification.json`. Use one of `worldcoder`, `code_as_world`, or `vibeworlding` for a classified core paper. Leave smaller or adjacent records unassigned; do not add a second fine-grained public family layer.
+6. Place the source in the relevant `repo_assignments` in `data/reading-view.json`, or retain it as further reading. Label comparisons explicitly. Maintain its auxiliary coarse-family record in `data/classification.json` for the master list; this field does not determine README placement.
 7. Update `updated_on` and the literature cutoff when appropriate, then regenerate and validate:
 
 ```bash
@@ -18,7 +20,7 @@ python3 scripts/build_catalog.py --check
 git diff --check
 ```
 
-The same command validates complete three-family coverage and generates `data/classification.csv`, `docs/paper-master-list.md`, and `data/paper-master-list.csv`. The README is the primary presentation of the taxonomy.
+The same command validates reading-part assignments, auxiliary classification coverage and review evidence, and generates both READMEs, reading guides, CSVs and master lists. The README is the primary presentation of the survey organization.
 
 The builder requires Python 3.9 or later and has no third-party dependencies. Its checks are offline: they validate record structure and generated content. Source verification remains part of the literature review.
 
@@ -36,7 +38,7 @@ Survey publication links live in `data/survey-links.json`. Leave unavailable URL
 
 | Field | Convention |
 |---|---|
-| `id` | Versionless arXiv identifier, or a stable descriptive ID for a publisher-only source |
+| `id` | Versionless arXiv identifier, or a stable descriptive ID. Preserve an existing project ID when it later acquires an arXiv paper (e.g. `mundo`). |
 | `citation_key` | Stable BibTeX key; preserve it when the record is updated |
 | `title`, `authors` | Exact primary-source title; complete author list in source order |
 | `alias` | Optional method or benchmark name, separate from the title |

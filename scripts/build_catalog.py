@@ -16,11 +16,6 @@ ROOT = Path(__file__).resolve().parents[1]
 SCOPES = {'core', 'historical', 'enabling', 'benchmark', 'resource', 'comparator', 'adjacent', 'survey'}
 DEPTHS = {'targeted_fulltext': 'FT', 'abstract': 'A', 'metadata': 'M'}
 ROLES = {'transition', 'observation'}
-PRESENTATION = {
-    'worldcoder': ('WorldCoder-type · Programmatic Dynamics', 'State-level executable dynamics: transition mechanisms, world-program induction, planning, and model repair, without generated appearance.', False),
-    'code_as_world': ('Code-as-World-type · Whitebox Worlds + Generative Rendering', 'Code keeps persistent state and rules over a whitebox/proxy world; a generative renderer supplies appearance.', False),
-    'vibeworlding': ('VibeWorlding-type · Agentic 3D World Construction', 'Code specifies the full 3D world (geometry, materials, layout, and optionally physics) for conventional rendering or simulation; static scenes included.', False),
-}
 OTHER_GROUPS = {
     'gui': {
         'title': 'GUI World Models',
@@ -112,7 +107,9 @@ def load_data():
         if 'arxiv_id' in p:
             require(re.fullmatch(r'\d{4}\.\d{4,5}', p['arxiv_id']), f'{pid}: invalid arXiv ID')
             require(p['source_url'] == 'https://arxiv.org/abs/' + p['arxiv_id'], f'{pid}: arXiv URL mismatch')
-            require(pid == p['arxiv_id'], f'{pid}: arXiv catalogue ID mismatch')
+            # A project may acquire a preprint later; retain its stable catalogue ID.
+            require(pid == p['arxiv_id'] or not re.fullmatch(r'\d{4}\.\d{4,5}', pid),
+                    f'{pid}: conflicting arXiv catalogue ID')
         if 'doi' in p:
             require(re.fullmatch(r'10\.\d{4,9}/\S+', p['doi']), f'{pid}: invalid DOI')
         for related in p.get('related_ids', []):
@@ -183,40 +180,6 @@ def paper_table(papers, localized=None):
     lines.extend(paper_row(p, localized) for p in papers)
     return lines
 
-def catalogue(data, localized=None):
-    if localized:
-        lines = [f"**{len(data['papers'])} 条文献来源** · 截止 **{data['literature_cutoff']}** · 按发布日期倒序排列。完整信息见[详细核查表](docs/catalogue.md)与[全量论文总表](docs/paper-master-list.md)。"]
-    else:
-        lines = [f"**{len(data['papers'])} sources** · updated through **{data['literature_cutoff']}** · ordered by date (newest first). Full metadata in the [annotated catalogue](docs/catalogue.md) and [master list](docs/paper-master-list.md)."]
-    for index, section in enumerate(data['sections'], 1):
-        title, description, folded = PRESENTATION[section['id']]
-        if localized:
-            title = localized['sections'][section['id']]['title']
-            description = localized['sections'][section['id']]['description']
-        subset = section_papers(data, section['id'])
-        lines += ['', f'<a id="papers-{section["id"]}"></a>', f'### {index:02d} · {title} ({len(subset)})', '',
-                  f'*{description}*', '', *paper_table(subset, localized), '',
-                  '[↑ 返回总览](#contents)' if localized else '[↑ Back to overview](#contents)']
-    lines += ['', '<a id="papers-other"></a>', '### 其他' if localized else '### Other', '',
-              '*不属于三类主线的记录，分为 GUI 世界模型、评测基准与综述范式对照三组。*' if localized else
-              '*Records outside the three primary families: GUI world models, benchmarks, and survey paradigm comparators.*']
-    for gid, spec in OTHER_GROUPS.items():
-        subset = group_papers(data, gid)
-        title = spec['title_zh'] if localized else spec['title']
-        description = spec['description_zh'] if localized else spec['description']
-        lines += ['', f'<a id="papers-other-{gid}"></a>', f'#### {title} ({len(subset)})', '', f'*{description}*', '',
-                  '<details>', f'<summary>{len(subset)} {"条记录" if localized else "records"}</summary>', '']
-        if gid == 'benchmark':
-            for tid, (en, zh) in BENCHMARK_TARGETS.items():
-                part = [p for p in subset if data['benchmark_targets'][p['id']] == tid]
-                if part:
-                    lines += [f"**{'评测' if localized else 'Evaluating'} {zh if localized else en}**", '', *paper_table(part, localized), '']
-        else:
-            lines += [*paper_table(subset, localized), '']
-        lines += ['</details>']
-    lines += ['', '[↑ 返回总览](#contents)' if localized else '[↑ Back to overview](#contents)']
-    return '\n'.join(lines)
-
 def related_surveys(data, localized=None):
     surveys = group_papers(data, 'survey')
     if localized:
@@ -247,56 +210,6 @@ def related_surveys(data, localized=None):
         lines.append(f"| `{p['year']}` | **{label}** | {diff} | [{link_label}]({p['source_url']}) |")
     lines += ['', '</details>']
     return '\n'.join(lines).rstrip()
-
-def navigation(data, localized=None):
-    taxonomy_meta = {
-        'worldcoder': (
-            'State & dynamics only',
-            'Does code predict action consequences and support planning?',
-            '纯状态与动力学',
-            '代码能否预测动作后果并支持规划？',
-        ),
-        'code_as_world': (
-            'Whitebox world + generative rendering',
-            'Can executable state & rules drive a generatively rendered world?',
-            '白模世界 + 生成式渲染',
-            '代码维护的白模状态与规则能否驱动生成式渲染？',
-        ),
-        'vibeworlding': (
-            'Full 3D world',
-            'Can an agent write and edit a full 3D world in code?',
-            '完整 3D 世界',
-            'agent 能否用代码构建并编辑完整 3D 世界？',
-        ),
-    }
-    if localized:
-        lines = ['| 分类主线 | 代码承担内容 | 核心问题 | 文献数 |', '|---|---|---|---:|']
-    else:
-        lines = ['| Family | Code Carries | Core Question | Papers |', '|---|---|---|---:|']
-    for index, section in enumerate(data['sections'], 1):
-        sid = section['id']
-        count = len(section_papers(data, sid))
-        title = localized['sections'][sid]['title'] if localized else PRESENTATION[sid][0]
-        short_title = title.split(' · ')[0]
-        carries_en, q_en, carries_zh, q_zh = taxonomy_meta[sid]
-        carries, question = (carries_zh, q_zh) if localized else (carries_en, q_en)
-        lines.append(f"| **[{index:02d} · {short_title}](#papers-{sid})** | {carries} | {question} | **{count}** |")
-    gui_n = len(group_papers(data, 'gui'))
-    bench_n = len(group_papers(data, 'benchmark'))
-    comp_n = len(group_papers(data, 'comparator'))
-    survey_n = len(group_papers(data, 'survey'))
-    other_total = gui_n + bench_n + comp_n + survey_n
-    if localized:
-        lines.append(
-            f"| **[其他](#papers-other)** | GUI 世界、评测、范式对照与综述 | "
-            f"[GUI 世界模型](#papers-other-gui) ({gui_n}) · [评测基准](#papers-other-benchmark) ({bench_n}) · [范式对照](#papers-other-comparator) ({comp_n}) · [相关综述](#related-surveys) ({survey_n}) | **{other_total}** |"
-        )
-    else:
-        lines.append(
-            f"| **[Other](#papers-other)** | GUI worlds, benchmarks, comparators & surveys | "
-            f"[GUI World Models](#papers-other-gui) ({gui_n}) · [Benchmarks](#papers-other-benchmark) ({bench_n}) · [Comparators](#papers-other-comparator) ({comp_n}) · [Related Surveys](#related-surveys) ({survey_n}) | **{other_total}** |"
-        )
-    return '\n'.join(lines)
 
 def annotated_catalogue(data):
     lines = ['# Annotated catalogue', '', '<!-- Generated from data/papers.json. -->', '',
@@ -355,7 +268,7 @@ def badge(label, value, color='#6c8ba8', left_color='#4a5568'):
 '''
 
 def badges(data, survey_links):
-    specs = {'sources': ('Sources', str(len(data['papers']))), 'topics': ('Topics', str(len(data['sections']))),
+    specs = {'sources': ('Sources', str(len(data['papers']))), 'topics': ('Reading parts', str(len(json.loads((ROOT / 'data/reading-view.json').read_text())['paper_sections']))),
              'cutoff': ('Literature', data['literature_cutoff']), 'contributions': ('Contributions', 'welcome'),
              'arxiv': ('arXiv', ''), 'paper': ('Paper', ''), 'project': ('Project', '')}
     colors = {'arxiv': '#b47b7b', 'paper': '#7b8a97', 'project': '#7b9a8d'}
@@ -387,7 +300,7 @@ def badge_row(data, survey_links):
     return ' '.join(f'[![{alt}]({source})]({target})' for source, alt, target in items)
 
 def bib_escape(value):
-    replacements = {'\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '_': r'\_', '#': r'\#', '$': r'\$', '{': r'\{', '}': r'\}'}
+    replacements = {'\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '_': r'\_', '#': r'\#', '$': r'\$', '{': r'\{', '}': r'\}', '^': r'\textasciicircum{}', '~': r'\textasciitilde{}'}
     return ''.join(replacements.get(c, c) for c in value)
 
 def bibliography(data):
@@ -395,7 +308,8 @@ def bibliography(data):
              '% UTF-8. Years follow source dates or documented availability bounds for undated projects.',
              '% Primary-source citations; unverified conference assignments are omitted.', '']
     for p in sorted(data['papers'], key=lambda p: p['citation_key']):
-        authors = ['{' + bib_escape(a) + '}' if a.lower().endswith(' team') else bib_escape(a) for a in p['authors']]
+        authors = ['{' + bib_escape(a) + '}' if a.lower().endswith(' team') or a.lower().startswith('team ') or a in p.get('corporate_authors', [])
+                   else bib_escape(a) for a in p['authors']]
         fields = [('title', '{' + bib_escape(p['title']) + '}'),
                   ('author', ' and '.join(authors)), ('year', str(p['year']))]
         if 'arxiv_id' in p:
@@ -479,14 +393,11 @@ def main():
     localized = load_localization(data)
     survey_links = load_survey_links()
     expected = {ROOT / 'papers.bib': bibliography(data), ROOT / 'docs/catalogue.md': annotated_catalogue(data),
-                **badges(data, survey_links), **classification_outputs(ROOT, data), **master_list_outputs(ROOT, data)}
-    for filename, language in [('README.md', None), ('README.zh-CN.md', localized)]:
-        readme_path = ROOT / filename
-        readme = readme_path.read_text(encoding='utf-8')
-        for name, content in [('BADGES', badge_row(data, survey_links)), ('NAVIGATION', navigation(data, language)),
-                              ('CATALOG', catalogue(data, language)), ('RELATED', related_surveys(data, language))]:
-            readme = replace_region(readme, name, content)
-        expected[readme_path] = readme
+                **classification_outputs(ROOT, data), **master_list_outputs(ROOT, data)}
+    # A single publication path owns both language editions and reading guides.
+    from build_readme import outputs as readme_outputs
+    expected.update(badges(data, survey_links))
+    expected.update(readme_outputs(ROOT))
     for path, text in expected.items():
         if args.check:
             require(path.exists() and path.read_text(encoding='utf-8') == text, f'{path.name} is stale; run python3 scripts/build_catalog.py')
@@ -494,7 +405,7 @@ def main():
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding='utf-8')
     check_links()
-    print(f"{'Validated' if args.check else 'Generated'} bilingual READMEs, {len(data['papers'])} sources/classification rows, {len(data['sections'])} sections, catalogue, coarse CSV, badges, links/anchors, and BibTeX.")
+    print(f"{'Validated' if args.check else 'Generated'} bilingual READMEs and shared library: {len(data['papers'])} sources/classification rows, reading guides, catalogue, CSVs, badges, links/anchors and BibTeX.")
 
 if __name__ == '__main__':
     try:

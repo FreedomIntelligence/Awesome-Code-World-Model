@@ -1,0 +1,1977 @@
+{
+  "scope": "main.tex and recursively loaded local inputs; identity alignment is separate from claim verification.",
+  "main": "main.tex",
+  "input_sha256": {
+    "main.tex": "ddbb47c9dedf8a749bee0614ccd195c6c1a920ba2f8bc80fff37544701a52270",
+    "sections/01-introduction.tex": "6d1000414b3e4bc8bd436cdeb96a38b5273d9fc649d2b6a19f5349cec3b6da52",
+    "sections/02-foundations.tex": "6b23f51e9474b212235a5edd1b713c5bd5890e28b30ba0e411df5f33a87290c0",
+    "sections/03-paradigms.tex": "4b7021f5104995a89594cff9025967f997093bf1bc647eb9b57d31768c2c3b84",
+    "sections/04-representation-execution.tex": "6e5943c0019b5b9a48e2f26d3258619aa4691eae002cc0324881d3c1c092b845",
+    "sections/05-observation.tex": "75f1170b6fa92d7d03c72a1f7ca87cc4986734503df7d43ce37909aba779ca74",
+    "sections/06-update-learning.tex": "4442b8956247535ac9c90cd401ccd5d24e304cea74b35545fa232ba3cc0fe346",
+    "sections/07-evaluation.tex": "d8df81d912edd7e07f51ad0ef3531fb55360ca1c3d166f6219b7c02111fec726",
+    "sections/08-applications.tex": "a24e99dce6208a84a326a1b1883c2288e0a1a8d2f1bbe2d35dc149011fd379ed",
+    "sections/09-challenges.tex": "a7dc634738f3df4bf7b8a59883251752ebc20a2990dd91f886fc901ff736f2ab",
+    "sections/10-conclusion.tex": "28454619d271f5f398b88ee4b936f6424782573f0dd34e876d2ce1195baec7b3",
+    "references.bib": "38da2386cf6d3e625ff0a18e1fe866a3dd34d2c62075b4cb0e0d1da7c6a00251"
+  },
+  "canonical_sha256": "12117ff6acc8b2bedb41f3b60d485f4ea397d7c80286aa49b50623884d633485",
+  "external_tex_inputs": [
+    "glyphtounicode"
+  ],
+  "counts": {
+    "canonical_sources": 297,
+    "manuscript_bib_entries": 115,
+    "cited_keys": 95,
+    "cited_sources": 95,
+    "uncited_bib_keys": 20,
+    "unmatched_cited_keys": 0,
+    "unmatched_bib_keys": 0,
+    "export_entries": 297,
+    "metadata_difference_records": 21,
+    "cited_metadata_difference_records": 21,
+    "repo_sources_not_cited": 202
+  },
+  "sections": {
+    "main.tex": {
+      "title": "main.tex",
+      "citation_keys": []
+    },
+    "sections/01-introduction.tex": {
+      "title": "Introduction",
+      "citation_keys": [
+        "brooks2024sora",
+        "bruce2024genie",
+        "cwm_2608_25927",
+        "cwm_2609_10540",
+        "cwm_2609_21562",
+        "cwm_2610_01614",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_36371",
+        "cwm_2611_19822",
+        "deepmind2026genie4",
+        "gao2026lingbotworld",
+        "ha2018worldmodels",
+        "hafner2023dreamerv3",
+        "hou2026worlddraft",
+        "huang2026edenlive",
+        "huang2026prio",
+        "jeong2026unistate",
+        "ku2026worldediting",
+        "li2026pixelstostates",
+        "li2026wmmllm",
+        "lian2025loopnav",
+        "lin2026memorenderer",
+        "liu2026ivwmsurvey",
+        "lu2026neuralsrender",
+        "lu2026wrbench",
+        "valevski2024gamengen",
+        "wang2026contextrenderer",
+        "wang2026cwm2",
+        "worldlabs2025marble",
+        "xie20253dscenesurvey",
+        "xiong2026actworld",
+        "zhai2026worldruler",
+        "zhang2026aeon",
+        "zhang2026playgen2"
+      ]
+    },
+    "sections/02-foundations.tex": {
+      "title": "Foundations and Paradigm Evolution",
+      "citation_keys": [
+        "bruce2024genie",
+        "cai2026mass",
+        "cwm_2402_12275",
+        "cwm_2608_14490",
+        "cwm_2608_25927",
+        "cwm_2609_10540",
+        "cwm_2609_21562",
+        "cwm_2609_25652",
+        "cwm_2609_26458",
+        "cwm_2609_34221",
+        "cwm_2610_01614",
+        "cwm_2610_21283",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_28630",
+        "cwm_2610_36371",
+        "deepmind2026genie4",
+        "gao2026lingbotworld",
+        "garcin2026persist",
+        "ha2018worldmodels",
+        "hafner2023dreamerv3",
+        "he2026gamewm",
+        "hou2026worlddraft",
+        "huang2026edenlive",
+        "huang2026prio",
+        "hunyuan2025world",
+        "jeong2026unistate",
+        "kang2026swam",
+        "ku2026worldediting",
+        "li2026pixelstostates",
+        "li2026videococo",
+        "li2026wmmllm",
+        "lin2026memorenderer",
+        "lu2026neuralsrender",
+        "meng2026marionette",
+        "meta2025cwmllm",
+        "murphy2026inc",
+        "odyssey2026odyssey2",
+        "valevski2024gamengen",
+        "wang2026contextrenderer",
+        "wang2026cwm2",
+        "wang2026lsmworld",
+        "worldlabs2025marble",
+        "xiong2026actworld",
+        "zhai2026worldruler",
+        "zhang2026aeon",
+        "zhang2026playgen2",
+        "zhao2025spatia",
+        "zheng2026code2world"
+      ]
+    },
+    "sections/03-paradigms.tex": {
+      "title": "World State Substrates",
+      "citation_keys": [
+        "cai2026mass",
+        "cwm_2512_23676",
+        "cwm_2608_25927",
+        "cwm_2608_30692",
+        "cwm_2609_10540",
+        "cwm_2609_26458",
+        "cwm_2609_34221",
+        "cwm_2610_01614",
+        "cwm_2610_12374",
+        "cwm_2610_21283",
+        "cwm_2610_23542",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_36371",
+        "cwm_2611_19822",
+        "gao2026lingbotworld",
+        "garcin2026persist",
+        "hafner2023dreamerv3",
+        "huang2026edenlive",
+        "huang2026prio",
+        "hunyuan2025world",
+        "jeong2026unistate",
+        "kang2026swam",
+        "li2026cocodeworld",
+        "li2026wmmllm",
+        "lian2025loopnav",
+        "lin2026memorenderer",
+        "lu2026wrbench",
+        "meng2026marionette",
+        "murphy2026inc",
+        "valevski2024gamengen",
+        "wang2026cwm2",
+        "wang2026lsmworld",
+        "worldlabs2025marble",
+        "xiao2025worldmem",
+        "xiong2026actworld",
+        "zhai2026worldruler",
+        "zhang2026aeon",
+        "zhang2026playgen2",
+        "zhao2025spatia"
+      ]
+    },
+    "sections/04-representation-execution.tex": {
+      "title": "World Dynamics and Control",
+      "citation_keys": [
+        "bardhan2026depthworld",
+        "cai2026mass",
+        "chen2025physgen3d",
+        "cwm_2512_23676",
+        "cwm_2607_26754",
+        "cwm_2608_25927",
+        "cwm_2609_10540",
+        "cwm_2609_21562",
+        "cwm_2609_25652",
+        "cwm_2610_01614",
+        "cwm_2610_12374",
+        "cwm_2610_21283",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_36371",
+        "deepmind2026genie4",
+        "garcin2026persist",
+        "gu2024webdreamer",
+        "hao2023rap",
+        "he2026gamewm",
+        "huang2026edenlive",
+        "huang2026prio",
+        "jeong2026unistate",
+        "kang2026swam",
+        "li2026wmmllm",
+        "meng2026marionette",
+        "odyssey2026odyssey2",
+        "po2026multigen",
+        "wang2024bytesized",
+        "wang2026cwm2",
+        "zhai2026worldruler",
+        "zhang2026aeon",
+        "zhang2026playgen2"
+      ]
+    },
+    "sections/05-observation.tex": {
+      "title": "Generative Neural Rendering",
+      "citation_keys": [
+        "cai2026mass",
+        "chen2025physgen3d",
+        "cwm_2608_25927",
+        "cwm_2608_27168",
+        "cwm_2609_10540",
+        "cwm_2609_25652",
+        "cwm_2610_01614",
+        "cwm_2610_02205",
+        "cwm_2610_27999",
+        "cwm_2610_28630",
+        "cwm_2610_36371",
+        "garcin2026persist",
+        "geng2025motionprompting",
+        "he2026gamewm",
+        "hou2026worlddraft",
+        "huang2025selfforcing",
+        "huang2026edenlive",
+        "ji2026codadavinci",
+        "lan2026holo4d",
+        "li2026cocodeworld",
+        "lin2026memorenderer",
+        "liu2024physgen",
+        "lu2026neuralsrender",
+        "lu2026streamrenderh3",
+        "lv2024gpt4motion",
+        "meng2026marionette",
+        "ren2025gen3c",
+        "shin2026motionstream",
+        "wang2025cinemaster",
+        "wang2026contextrenderer",
+        "wang2026cwm2",
+        "xiao2025worldmem",
+        "xie2026lavr",
+        "xing2025motioncanvas",
+        "zhang2025framepack",
+        "zhang2026aeon",
+        "zhang2026playgen2",
+        "zhang2026zing",
+        "zhao2025spatia",
+        "zheng2026versecrafter"
+      ]
+    },
+    "sections/06-update-learning.tex": {
+      "title": "Closing the Loop",
+      "citation_keys": [
+        "cwm_2609_25652",
+        "cwm_2609_26458",
+        "cwm_2610_01614",
+        "cwm_2610_12374",
+        "cwm_2610_20571",
+        "cwm_2610_21283",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_36371",
+        "deepmind2026genie4",
+        "huang2026edenlive",
+        "jeong2026unistate",
+        "ku2026worldediting",
+        "li2026wmmllm",
+        "lin2026memorenderer",
+        "murphy2026inc",
+        "odyssey2026odyssey2",
+        "wang2026cwm2",
+        "zhai2026worldruler",
+        "zhang2026playgen2",
+        "zhang2026zing"
+      ]
+    },
+    "sections/07-evaluation.tex": {
+      "title": "Evaluation and Benchmarks",
+      "citation_keys": [
+        "bakshi2026worldbench",
+        "cwm_2502_13092",
+        "cwm_2608_30692",
+        "cwm_2609_21562",
+        "cwm_2609_32679",
+        "cwm_2610_02205",
+        "cwm_2610_04253",
+        "cwm_2610_23542",
+        "cwm_2610_26811",
+        "cwm_2611_19822",
+        "do2026d3dgen",
+        "hou2026worlddraft",
+        "huang2026prio",
+        "ji2026codadavinci",
+        "ku2026worldediting",
+        "li2026pawlicy",
+        "li2026wmmllm",
+        "lian2025loopnav",
+        "lin2026memorenderer",
+        "lu2026wrbench",
+        "peng2026exeworldbench",
+        "xu2026worldroambench",
+        "ying2026wbench"
+      ]
+    },
+    "sections/08-applications.tex": {
+      "title": "Downstream Applications",
+      "citation_keys": [
+        "bardhan2026depthworld",
+        "cai2026mass",
+        "chen2025physgen3d",
+        "cwm_2609_10540",
+        "cwm_2610_01614",
+        "cwm_2610_12374",
+        "cwm_2610_21283",
+        "cwm_2610_27999",
+        "deepmind2026genie4",
+        "do2026d3dgen",
+        "huang2026edenlive",
+        "huang2026prio",
+        "hunyuan2025world",
+        "ku2026worldediting",
+        "li2026pawlicy",
+        "li2026wmmllm",
+        "lu2026neuralsrender",
+        "lu2026streamrenderh3",
+        "wang2026cwm2",
+        "worldlabs2025marble",
+        "zhai2026worldruler",
+        "zhang2026playgen2"
+      ]
+    },
+    "sections/09-challenges.tex": {
+      "title": "Open Challenges and Future Directions",
+      "citation_keys": [
+        "bakshi2026worldbench",
+        "cwm_2609_21562",
+        "cwm_2610_26811",
+        "hou2026worlddraft",
+        "huang2026prio",
+        "ku2026worldediting",
+        "li2026pawlicy"
+      ]
+    },
+    "sections/10-conclusion.tex": {
+      "title": "Conclusion",
+      "citation_keys": []
+    }
+  },
+  "citation_matches": {
+    "cwm_2608_25927": {
+      "id": "2608.25927",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_10540": {
+      "id": "2609.10540",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "he2026gamewm": {
+      "id": "2611.19247",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "wang2026cwm2": {
+      "id": "2611.22925",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_28630": {
+      "id": "2610.28630",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "li2026videococo": {
+      "id": "2607.27380",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_36371": {
+      "id": "2610.36371",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_12374": {
+      "id": "2610.12374",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_26458": {
+      "id": "2609.26458",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_21283": {
+      "id": "2610.21283",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_25652": {
+      "id": "2609.25652",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "li2026cocodeworld": {
+      "id": "2611.15602",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "zhang2026zing": {
+      "id": "2611.27336",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "zhang2026playgen2": {
+      "id": "2611.07867",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cai2026mass": {
+      "id": "2608.06257",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "jeong2026unistate": {
+      "id": "2610.25414",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_01614": {
+      "id": "2610.01614",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "zhai2026worldruler": {
+      "id": "2611.24869",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "garcin2026persist": {
+      "id": "2603.03482",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "zhao2025spatia": {
+      "id": "2512.15716",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "wang2026lsmworld": {
+      "id": "2606.09828",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "po2026multigen": {
+      "id": "2603.06679",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2607_26754": {
+      "id": "2607.26754",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "ren2025gen3c": {
+      "id": "2503.03751",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "liu2024physgen": {
+      "id": "2409.18964",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "chen2025physgen3d": {
+      "id": "2503.20746",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "geng2025motionprompting": {
+      "id": "2412.02700",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "xing2025motioncanvas": {
+      "id": "2502.04299",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "shin2026motionstream": {
+      "id": "2511.01266",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "wang2025cinemaster": {
+      "id": "2502.08639",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "zheng2026versecrafter": {
+      "id": "2601.05138",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "lan2026holo4d": {
+      "id": "2610.25276",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "xie2026lavr": {
+      "id": "2601.14674",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "hou2026worlddraft": {
+      "id": "2611.16217",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_02205": {
+      "id": "2610.02205",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "ji2026codadavinci": {
+      "id": "2611.26595",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "lv2024gpt4motion": {
+      "id": "lv2024gpt4motion",
+      "signals": [
+        "normalized_title"
+      ]
+    },
+    "cwm_2402_12275": {
+      "id": "2402.12275",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2405_15383": {
+      "id": "2405.15383",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2608_14490": {
+      "id": "2608.14490",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_26811": {
+      "id": "2610.26811",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2505_10819": {
+      "id": "2505.10819",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2510_12088": {
+      "id": "2510.12088",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2503_20124": {
+      "id": "2503.20124",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2602_00929": {
+      "id": "2602.00929",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2605_30880": {
+      "id": "2605.30880",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_11794": {
+      "id": "2610.11794",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_35047": {
+      "id": "2609.35047",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2605_16725": {
+      "id": "2605.16725",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_27999": {
+      "id": "2610.27999",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2608_27168": {
+      "id": "2608.27168",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_20571": {
+      "id": "2610.20571",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_00834": {
+      "id": "2610.00834",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2607_28287": {
+      "id": "2607.28287",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_40503": {
+      "id": "2610.40503",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2607_14169": {
+      "id": "2607.14169",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2510_19788": {
+      "id": "2510.19788",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2502_13092": {
+      "id": "2502.13092",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_21562": {
+      "id": "2609.21562",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_04253": {
+      "id": "2610.04253",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_32679": {
+      "id": "2609.32679",
+      "signals": [
+        "arxiv_id",
+        "source_url"
+      ]
+    },
+    "cwm_2611_19822": {
+      "id": "2611.19822",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2512_23676": {
+      "id": "2512.23676",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_13172": {
+      "id": "2610.13172",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_39140": {
+      "id": "2609.39140",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2607_01531": {
+      "id": "2607.01531",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "valevski2024gamengen": {
+      "id": "2408.14837",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "lian2025loopnav": {
+      "id": "2505.22976",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "deepmind2026genie4": {
+      "id": "deepmind2026genie4",
+      "signals": [
+        "source_url"
+      ]
+    },
+    "hao2023rap": {
+      "id": "2305.14992",
+      "signals": [
+        "normalized_title"
+      ]
+    },
+    "wang2024bytesized": {
+      "id": "2406.06485",
+      "signals": [
+        "normalized_title"
+      ]
+    },
+    "gu2024webdreamer": {
+      "id": "2411.06559",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "ha2018worldmodels": {
+      "id": "1803.10122",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "hafner2023dreamerv3": {
+      "id": "2301.04104",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "zheng2026code2world": {
+      "id": "2602.09856",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "meta2025cwmllm": {
+      "id": "2510.02387",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "li2026pixelstostates": {
+      "id": "2607.14076",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2504_15785": {
+      "id": "2504.15785",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2601_18620": {
+      "id": "2601.18620",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2602_10480": {
+      "id": "2602.10480",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2608_30692": {
+      "id": "2608.30692",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2609_34221": {
+      "id": "2609.34221",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "cwm_2610_23542": {
+      "id": "2610.23542",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "lu2026wrbench": {
+      "id": "2606.20545",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "xu2026worldroambench": {
+      "id": "2606.31672",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "lin2026memorenderer": {
+      "id": "2611.37359",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "wang2026contextrenderer": {
+      "id": "2611.25838",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "lu2026neuralsrender": {
+      "id": "2610.29200",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "huang2026edenlive": {
+      "id": "edenlive",
+      "signals": [
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "lu2026streamrenderh3": {
+      "id": "streamrender_h3",
+      "signals": [
+        "normalized_title"
+      ]
+    },
+    "huang2025selfforcing": {
+      "id": "2506.08009",
+      "signals": [
+        "normalized_title"
+      ]
+    },
+    "xiao2025worldmem": {
+      "id": "2504.12369",
+      "signals": [
+        "normalized_title"
+      ]
+    },
+    "zhang2025framepack": {
+      "id": "2504.12626",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "zhang2026aeon": {
+      "id": "2610.28631",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "huang2026prio": {
+      "id": "2611.25500",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "meng2026marionette": {
+      "id": "2608.14530",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "kang2026swam": {
+      "id": "2611.30042",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "murphy2026inc": {
+      "id": "2611.32811",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "bardhan2026depthworld": {
+      "id": "2610.08780",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "gao2026lingbotworld": {
+      "id": "2607.07534",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "xiong2026actworld": {
+      "id": "2606.17730",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "worldlabs2025marble": {
+      "id": "marble",
+      "signals": [
+        "reviewed_primary_source_override"
+      ],
+      "evidence_url": "https://worldlabs.ai/blog/marble-world-model",
+      "note": "The manuscript gives only the company homepage and a paraphrased title/year. Verified against the 2025-11-12 Marble announcement."
+    },
+    "hunyuan2025world": {
+      "id": "2507.21809",
+      "signals": [
+        "arxiv_id",
+        "source_url"
+      ]
+    },
+    "li2026wmmllm": {
+      "id": "2611.24193",
+      "signals": [
+        "arxiv_id",
+        "source_url"
+      ]
+    },
+    "ying2026wbench": {
+      "id": "2605.25874",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "odyssey2026odyssey2": {
+      "id": "odyssey2",
+      "signals": [
+        "reviewed_primary_source_override"
+      ],
+      "evidence_url": "https://odyssey.systems/introducing-odyssey-2",
+      "note": "The manuscript gives only the company homepage and a paraphrased title/year. Verified against the 2025-10-27 Odyssey-2 announcement; do not silently substitute Odyssey-2 Max."
+    },
+    "bakshi2026worldbench": {
+      "id": "2610.10622",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "peng2026exeworldbench": {
+      "id": "2610.15166",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "ku2026worldediting": {
+      "id": "2610.02331",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "li2026pawlicy": {
+      "id": "2611.30898",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "do2026d3dgen": {
+      "id": "2608.11876",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "liu2026ivwmsurvey": {
+      "id": "2606.01164",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "xie20253dscenesurvey": {
+      "id": "2505.05474",
+      "signals": [
+        "arxiv_id",
+        "source_url",
+        "normalized_title"
+      ]
+    },
+    "brooks2024sora": {
+      "id": "sora2024",
+      "signals": [
+        "normalized_title"
+      ]
+    },
+    "bruce2024genie": {
+      "id": "2402.15391",
+      "signals": [
+        "normalized_title"
+      ]
+    }
+  },
+  "uncited_bib_keys": [
+    "cwm_2405_15383",
+    "cwm_2503_20124",
+    "cwm_2504_15785",
+    "cwm_2505_10819",
+    "cwm_2510_12088",
+    "cwm_2510_19788",
+    "cwm_2601_18620",
+    "cwm_2602_00929",
+    "cwm_2602_10480",
+    "cwm_2605_16725",
+    "cwm_2605_30880",
+    "cwm_2607_01531",
+    "cwm_2607_14169",
+    "cwm_2607_28287",
+    "cwm_2609_35047",
+    "cwm_2609_39140",
+    "cwm_2610_00834",
+    "cwm_2610_11794",
+    "cwm_2610_13172",
+    "cwm_2610_40503"
+  ],
+  "repo_sources_not_cited": [
+    "2009.08026",
+    "2107.12544",
+    "2305.14909",
+    "2312.09067",
+    "2403.01248",
+    "2403.09675",
+    "2405.15383",
+    "2408.02211",
+    "2502.04728",
+    "2502.20694",
+    "2503.18971",
+    "2503.20124",
+    "2504.05482",
+    "2504.13936",
+    "2504.15785",
+    "2505.02216",
+    "2505.10819",
+    "2508.11836",
+    "2510.04542",
+    "2510.12088",
+    "2510.16147",
+    "2510.19788",
+    "2512.14014",
+    "2512.22336",
+    "2601.04035",
+    "2601.04126",
+    "2601.18620",
+    "2602.00929",
+    "2602.01576",
+    "2602.05362",
+    "2602.10090",
+    "2602.10116",
+    "2602.10480",
+    "2602.11757",
+    "2602.14721",
+    "2602.15384",
+    "2602.17365",
+    "2604.02580",
+    "2604.14268",
+    "2604.22748",
+    "2605.05138",
+    "2605.09423",
+    "2605.10347",
+    "2605.13740",
+    "2605.14398",
+    "2605.14700",
+    "2605.16725",
+    "2605.18451",
+    "2605.19587",
+    "2605.19769",
+    "2605.24375",
+    "2605.30880",
+    "2606.00133",
+    "2606.01869",
+    "2606.09032",
+    "2606.12191",
+    "2606.15654",
+    "2606.16070",
+    "2606.31689",
+    "2607.01531",
+    "2607.01766",
+    "2607.14169",
+    "2607.15439",
+    "2607.15550",
+    "2607.17540",
+    "2607.18703",
+    "2607.25236",
+    "2607.28287",
+    "2608.05248",
+    "2608.05891",
+    "2608.15265",
+    "2608.16637",
+    "2608.17975",
+    "2608.23070",
+    "2608.27549",
+    "2608.29519",
+    "2608.30530",
+    "2609.00048",
+    "2609.09163",
+    "2609.11499",
+    "2609.16679",
+    "2609.29669",
+    "2609.35023",
+    "2609.35047",
+    "2609.35432",
+    "2609.36380",
+    "2609.36777",
+    "2609.39140",
+    "2610.00834",
+    "2610.01215",
+    "2610.04432",
+    "2610.05033",
+    "2610.07031",
+    "2610.08684",
+    "2610.11253",
+    "2610.11322",
+    "2610.11794",
+    "2610.11942",
+    "2610.13172",
+    "2610.14228",
+    "2610.17630",
+    "2610.17651",
+    "2610.18342",
+    "2610.18826",
+    "2610.18835",
+    "2610.19234",
+    "2610.19726",
+    "2610.19955",
+    "2610.22341",
+    "2610.22708",
+    "2610.23826",
+    "2610.23986",
+    "2610.24372",
+    "2610.25019",
+    "2610.26828",
+    "2610.26853",
+    "2610.27690",
+    "2610.28416",
+    "2610.28585",
+    "2610.28827",
+    "2610.29435",
+    "2610.31466",
+    "2610.31834",
+    "2610.32433",
+    "2610.32978",
+    "2610.33845",
+    "2610.33894",
+    "2610.34745",
+    "2610.34921",
+    "2610.35864",
+    "2610.35980",
+    "2610.37046",
+    "2610.38231",
+    "2610.38468",
+    "2610.39721",
+    "2610.40191",
+    "2610.40339",
+    "2610.40503",
+    "2610.40565",
+    "2610.40607",
+    "2610.40754",
+    "2610.40798",
+    "2611.02341",
+    "2611.02807",
+    "2611.03634",
+    "2611.06544",
+    "2611.09017",
+    "2611.09894",
+    "2611.10768",
+    "2611.10771",
+    "2611.11344",
+    "2611.12324",
+    "2611.12411",
+    "2611.14419",
+    "2611.15789",
+    "2611.16221",
+    "2611.17681",
+    "2611.17821",
+    "2611.18078",
+    "2611.20899",
+    "2611.22291",
+    "2611.24073",
+    "2611.24408",
+    "2611.24517",
+    "2611.24565",
+    "2611.27963",
+    "2611.28197",
+    "2611.28783",
+    "2611.28878",
+    "2611.29184",
+    "2611.29238",
+    "2611.30226",
+    "2611.30573",
+    "2611.31803",
+    "2611.31976",
+    "2611.32445",
+    "2611.32462",
+    "2611.32483",
+    "2611.32534",
+    "2611.32786",
+    "2611.33457",
+    "2611.33705",
+    "2611.33728",
+    "2611.34414",
+    "2611.34656",
+    "2611.34671",
+    "2611.34680",
+    "2611.34849",
+    "2611.35702",
+    "2611.36334",
+    "2611.36445",
+    "2611.36484",
+    "2611.37003",
+    "autumnsynth2023",
+    "csgnet2018",
+    "declared_world_model",
+    "gameengine2017",
+    "genrender",
+    "infinigen2023",
+    "mundo",
+    "pcg2013",
+    "streaming-cwm"
+  ],
+  "metadata_differences": [
+    {
+      "key": "geng2025motionprompting",
+      "id": "2412.02700",
+      "cited": true,
+      "differences": {
+        "source_year": {
+          "manuscript": "2025",
+          "canonical": 2024,
+          "note": "First-public source year; a verified conference/journal year may legitimately differ."
+        }
+      }
+    },
+    {
+      "key": "shin2026motionstream",
+      "id": "2511.01266",
+      "cited": true,
+      "differences": {
+        "source_year": {
+          "manuscript": "2026",
+          "canonical": 2025,
+          "note": "First-public source year; a verified conference/journal year may legitimately differ."
+        }
+      }
+    },
+    {
+      "key": "xie2026lavr",
+      "id": "2601.14674",
+      "cited": true,
+      "differences": {
+        "authors": {
+          "manuscript": "Mingyang Xie and Naeemullah Khan and Tianyi Wang and Nitesh Dhingra and Seonghyeon Nam and Hongyi Yang and Zhuo Hui and Christopher A. Metzler and Andrea Vedaldi and Hamed Pirsiavash",
+          "canonical": [
+            "Mingyang Xie",
+            "Numair Khan",
+            "Tianfu Wang",
+            "Naina Dhingra",
+            "Seonghyeon Nam",
+            "Haitao Yang",
+            "Zhuo Hui",
+            "Christopher Metzler",
+            "Andrea Vedaldi",
+            "Hamed Pirsiavash",
+            "Lei Luo"
+          ]
+        }
+      }
+    },
+    {
+      "key": "lv2024gpt4motion",
+      "id": "lv2024gpt4motion",
+      "cited": true,
+      "differences": {
+        "primary_url": {
+          "manuscript": [],
+          "canonical": "https://openaccess.thecvf.com/content/CVPR2024W/CVPM/html/Lv_GPT4Motion_Scripting_Physical_Motions_in_Text-to-Video_Generation_via_Blender-Oriented_GPT_CVPRW_2024_paper.html"
+        }
+      }
+    },
+    {
+      "key": "cwm_2609_32679",
+      "id": "2609.32679",
+      "cited": true,
+      "differences": {
+        "title": {
+          "manuscript": "{The GUI Is Not the State: Diagnosing State Aliasing in GUI World Models}",
+          "canonical": "The GUI Is Not the State: Benchmarking Hidden-State Dependence in GUI World Models"
+        },
+        "authors": {
+          "manuscript": "Dongsheng Liu and Chao Jin and Wenkui Yang and Hejin Wang and Junwei Yang and Zeren Zhang and Ziwei Chen and Huaibo Huang and Jie Cao and Ran He",
+          "canonical": [
+            "Dongsheng Liu",
+            "Chao Jin",
+            "Wenkui Yang",
+            "Hejin Wang",
+            "Junwei Yang",
+            "Zeren Zhang",
+            "Ziwei Chen",
+            "Huaibo Huang",
+            "Junxian Duan",
+            "Jie Cao"
+          ]
+        }
+      }
+    },
+    {
+      "key": "deepmind2026genie4",
+      "id": "deepmind2026genie4",
+      "cited": true,
+      "differences": {
+        "title": {
+          "manuscript": "{Genie 4: Interactive Multimodal World Simulation in Project Genie}",
+          "canonical": "Genie 4 is now available"
+        },
+        "authors": {
+          "manuscript": "{Google DeepMind}",
+          "canonical": [
+            "Diego Rivas",
+            "Pavan Kumar"
+          ]
+        }
+      }
+    },
+    {
+      "key": "hao2023rap",
+      "id": "2305.14992",
+      "cited": true,
+      "differences": {
+        "missing_eprint": {
+          "manuscript": null,
+          "canonical": "2305.14992"
+        },
+        "primary_url": {
+          "manuscript": [],
+          "canonical": "https://arxiv.org/abs/2305.14992"
+        }
+      }
+    },
+    {
+      "key": "wang2024bytesized",
+      "id": "2406.06485",
+      "cited": true,
+      "differences": {
+        "missing_eprint": {
+          "manuscript": null,
+          "canonical": "2406.06485"
+        },
+        "primary_url": {
+          "manuscript": [],
+          "canonical": "https://arxiv.org/abs/2406.06485"
+        }
+      }
+    },
+    {
+      "key": "meta2025cwmllm",
+      "id": "2510.02387",
+      "cited": true,
+      "differences": {
+        "authors": {
+          "manuscript": "{Meta FAIR CodeGen Team}",
+          "canonical": [
+            "FAIR CodeGen team",
+            "Jade Copet",
+            "Quentin Carbonneaux",
+            "Gal Cohen",
+            "Jonas Gehring",
+            "Jacob Kahn",
+            "Jannik Kossen",
+            "Felix Kreuk",
+            "Emily McMilin",
+            "Michel Meyer",
+            "Yuxiang Wei",
+            "David Zhang",
+            "Kunhao Zheng",
+            "Jordi Armengol-Estapé",
+            "Pedram Bashiri",
+            "Maximilian Beck",
+            "Pierre Chambon",
+            "Abhishek Charnalia",
+            "Chris Cummins",
+            "Juliette Decugis",
+            "Zacharias V. Fisches",
+            "François Fleuret",
+            "Fabian Gloeckle",
+            "Alex Gu",
+            "Michael Hassid",
+            "Daniel Haziza",
+            "Badr Youbi Idrissi",
+            "Christian Keller",
+            "Rahul Kindi",
+            "Hugh Leather",
+            "Gallil Maimon",
+            "Aram Markosyan",
+            "Francisco Massa",
+            "Pierre-Emmanuel Mazaré",
+            "Vegard Mella",
+            "Naila Murray",
+            "Keyur Muzumdar",
+            "Peter O'Hearn",
+            "Matteo Pagliardini",
+            "Dmitrii Pedchenko",
+            "Tal Remez",
+            "Volker Seeker",
+            "Marco Selvi",
+            "Oren Sultan",
+            "Sida Wang",
+            "Luca Wehrstedt",
+            "Ori Yoran",
+            "Lingming Zhang",
+            "Taco Cohen",
+            "Yossi Adi",
+            "Gabriel Synnaeve"
+          ]
+        }
+      }
+    },
+    {
+      "key": "lu2026streamrenderh3",
+      "id": "streamrender_h3",
+      "cited": true,
+      "differences": {
+        "primary_url": {
+          "manuscript": [
+            "https://github.com/NVlabs/Sana"
+          ],
+          "canonical": "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/"
+        }
+      }
+    },
+    {
+      "key": "huang2025selfforcing",
+      "id": "2506.08009",
+      "cited": true,
+      "differences": {
+        "missing_eprint": {
+          "manuscript": null,
+          "canonical": "2506.08009"
+        },
+        "primary_url": {
+          "manuscript": [],
+          "canonical": "https://arxiv.org/abs/2506.08009"
+        }
+      }
+    },
+    {
+      "key": "xiao2025worldmem",
+      "id": "2504.12369",
+      "cited": true,
+      "differences": {
+        "missing_eprint": {
+          "manuscript": null,
+          "canonical": "2504.12369"
+        },
+        "primary_url": {
+          "manuscript": [],
+          "canonical": "https://arxiv.org/abs/2504.12369"
+        }
+      }
+    },
+    {
+      "key": "worldlabs2025marble",
+      "id": "marble",
+      "cited": true,
+      "differences": {
+        "title": {
+          "manuscript": "{Marble: Persistent 3D World Generation and Exportable Spatial Assets}",
+          "canonical": "Marble: A Multimodal World Model"
+        },
+        "source_year": {
+          "manuscript": "2026",
+          "canonical": 2025,
+          "note": "First-public source year; a verified conference/journal year may legitimately differ."
+        },
+        "primary_url": {
+          "manuscript": [
+            "https://www.worldlabs.ai"
+          ],
+          "canonical": "https://worldlabs.ai/blog/marble-world-model"
+        }
+      }
+    },
+    {
+      "key": "hunyuan2025world",
+      "id": "2507.21809",
+      "cited": true,
+      "differences": {
+        "title": {
+          "manuscript": "{HunyuanWorld 1.0 and HY-World 2.0: Generating Immersive, Explorable, and Interactive 3D Worlds}",
+          "canonical": "HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels"
+        },
+        "authors": {
+          "manuscript": "{Tencent Hunyuan3D Team}",
+          "canonical": [
+            "HunyuanWorld Team",
+            "Zhenwei Wang",
+            "Yuhao Liu",
+            "Junta Wu",
+            "Zixiao Gu",
+            "Haoyuan Wang",
+            "Xuhui Zuo",
+            "Tianyu Huang",
+            "Wenhuan Li",
+            "Sheng Zhang",
+            "Yihang Lian",
+            "Yulin Tsai",
+            "Lifu Wang",
+            "Sicong Liu",
+            "Puhua Jiang",
+            "Xianghui Yang",
+            "Dongyuan Guo",
+            "Yixuan Tang",
+            "Xinyue Mao",
+            "Jiaao Yu",
+            "Junlin Yu",
+            "Jihong Zhang",
+            "Meng Chen",
+            "Liang Dong",
+            "Yiwen Jia",
+            "Chao Zhang",
+            "Yonghao Tan",
+            "Hao Zhang",
+            "Zheng Ye",
+            "Peng He",
+            "Runzhou Wu",
+            "Minghui Chen",
+            "Zhan Li",
+            "Wangchen Qin",
+            "Lei Wang",
+            "Yifu Sun",
+            "Lin Niu",
+            "Xiang Yuan",
+            "Xiaofeng Yang",
+            "Yingping He",
+            "Jie Xiao",
+            "Yangyu Tao",
+            "Jianchen Zhu",
+            "Jinbao Xue",
+            "Kai Liu",
+            "Chongqing Zhao",
+            "Xinming Wu",
+            "Tian Liu",
+            "Peng Chen",
+            "Di Wang",
+            "Yuhong Liu",
+            "Linus",
+            "Jie Jiang",
+            "Tengfei Wang",
+            "Chunchao Guo"
+          ]
+        },
+        "source_year": {
+          "manuscript": "2026",
+          "canonical": 2025,
+          "note": "First-public source year; a verified conference/journal year may legitimately differ."
+        }
+      }
+    },
+    {
+      "key": "li2026wmmllm",
+      "id": "2611.24193",
+      "cited": true,
+      "differences": {
+        "title": {
+          "manuscript": "{Turning MLLMs into World Models}",
+          "canonical": "WM^MLLM: Turning MLLMs into World Models"
+        }
+      }
+    },
+    {
+      "key": "odyssey2026odyssey2",
+      "id": "odyssey2",
+      "cited": true,
+      "differences": {
+        "title": {
+          "manuscript": "{Odyssey-2: Real-Time Interactive Video World Simulation}",
+          "canonical": "Introducing Odyssey-2: A General-Purpose World Model"
+        },
+        "authors": {
+          "manuscript": "{Odyssey AI}",
+          "canonical": [
+            "Oliver Cameron"
+          ]
+        },
+        "source_year": {
+          "manuscript": "2026",
+          "canonical": 2025,
+          "note": "First-public source year; a verified conference/journal year may legitimately differ."
+        },
+        "primary_url": {
+          "manuscript": [
+            "https://odyssey.systems"
+          ],
+          "canonical": "https://odyssey.systems/introducing-odyssey-2"
+        }
+      }
+    },
+    {
+      "key": "peng2026exeworldbench",
+      "id": "2610.15166",
+      "cited": true,
+      "differences": {
+        "authors": {
+          "manuscript": "Xinge Peng and Zhen Fang and Ruibing Wang and Yongxuan Lv and Haodong Li and Guohui Zhang and Xiaoxiao Ma and Yiting Lu and Lin Chen and Zehui Chen and Feng Zhao",
+          "canonical": [
+            "Xinge Peng",
+            "Zhen Fang",
+            "Ruibing Wang",
+            "Yongxuan Lv",
+            "Haodong Li",
+            "Guohui Zhang",
+            "Xiaoxiao Ma",
+            "Yiting Lu",
+            "Lin Chen",
+            "Zehui Chen",
+            "Jie Huang",
+            "Feng Zhao"
+          ]
+        }
+      }
+    },
+    {
+      "key": "do2026d3dgen",
+      "id": "2608.11876",
+      "cited": true,
+      "differences": {
+        "authors": {
+          "manuscript": "Anh Duc Do and Volodymyr Shcherbyna and Duc Tai Nguyen and Sparsh Thakkar and Zhengcheng Shen and Teham Bhuiyan and Archan Misra and Linh K{\\\"a}stner",
+          "canonical": [
+            "Anh Duc Do",
+            "Volodymyr Shcherbyna",
+            "Tai Duc Nguyen",
+            "Spaarsh Thakkar",
+            "Zhengcheng Shen",
+            "Teham Buiyan",
+            "Archan Misra",
+            "Linh Kästner"
+          ]
+        }
+      }
+    },
+    {
+      "key": "xie20253dscenesurvey",
+      "id": "2505.05474",
+      "cited": true,
+      "differences": {
+        "source_year": {
+          "manuscript": "2026",
+          "canonical": 2025,
+          "note": "First-public source year; a verified conference/journal year may legitimately differ."
+        }
+      }
+    },
+    {
+      "key": "brooks2024sora",
+      "id": "sora2024",
+      "cited": true,
+      "differences": {
+        "primary_url": {
+          "manuscript": [
+            "https://openai.com/research/video-generation-models-as-world-simulators"
+          ],
+          "canonical": "https://openai.com/index/video-generation-models-as-world-simulators/"
+        }
+      }
+    },
+    {
+      "key": "bruce2024genie",
+      "id": "2402.15391",
+      "cited": true,
+      "differences": {
+        "authors": {
+          "manuscript": "Jake Bruce and Michael D. Dennis and Ashley Edwards and Jack Parker-Holder and Yuge Shi and Edward Hughes and Matthew Lai and Aditi Mavalankar and Richie Steigerwald and Chris Apps and Yusuf Aytar and Sarah Maria Elisabeth Bechtle and Feryal Behbahani and Stephanie C. Y. Chan and Nicolas Heess and Lucy Gonzalez and Simon Osindero and Sherjil Ozair and Scott Reed and Jingwei Zhang and Konrad Zolna and Jeff Clune and Nando de Freitas and Satinder Singh and Tim Rockt{\\\"a}schel",
+          "canonical": [
+            "Jake Bruce",
+            "Michael Dennis",
+            "Ashley Edwards",
+            "Jack Parker-Holder",
+            "Yuge Shi",
+            "Edward Hughes",
+            "Matthew Lai",
+            "Aditi Mavalankar",
+            "Richie Steigerwald",
+            "Chris Apps",
+            "Yusuf Aytar",
+            "Sarah Bechtle",
+            "Feryal Behbahani",
+            "Stephanie Chan",
+            "Nicolas Heess",
+            "Lucy Gonzalez",
+            "Simon Osindero",
+            "Sherjil Ozair",
+            "Scott Reed",
+            "Jingwei Zhang",
+            "Konrad Zolna",
+            "Jeff Clune",
+            "Nando de Freitas",
+            "Satinder Singh",
+            "Tim Rocktäschel"
+          ]
+        },
+        "missing_eprint": {
+          "manuscript": null,
+          "canonical": "2402.15391"
+        },
+        "primary_url": {
+          "manuscript": [],
+          "canonical": "https://arxiv.org/abs/2402.15391"
+        }
+      }
+    }
+  ]
+}

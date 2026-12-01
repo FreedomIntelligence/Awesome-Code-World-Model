@@ -1,0 +1,22 @@
+{
+  "checked_on": "2026-12-01",
+  "scope": "Source preserved from upstream commit f8e1c7c and checked against the primary abstract during README promotion.",
+  "records": [
+    {
+      "id": "2611.36484",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "retained_upstream_source",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.36484v1",
+          "location": "Title, author list, submission date and complete abstract",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Agent-oriented mesh and scene construction; retained in the full library without asserting a complete dynamics/rendering system."
+      ]
+    }
+  ]
+}

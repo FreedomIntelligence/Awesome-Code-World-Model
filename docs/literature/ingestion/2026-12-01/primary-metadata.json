@@ -1,0 +1,629 @@
+{
+  "retrieved_on": "2026-12-01",
+  "purpose": "Frozen primary-source verification evidence, not maintained bibliography",
+  "records": {
+    "2610.08780": {
+      "url": "https://arxiv.org/abs/2610.08780v1",
+      "title": "DepthWorld: 3D World Model for Robot Manipulation",
+      "authors": [
+        "Jai Bardhan",
+        "Josef Sivic",
+        "Vladimir Petrik"
+      ],
+      "published": "2026-10-06T17:59:00Z",
+      "abstract_sha256": "6ed54ab38c4123b4e77bf474f44e5f5288d680c954768c27c54d0c002b850497"
+    },
+    "2402.15391": {
+      "url": "https://arxiv.org/abs/2402.15391v1",
+      "title": "Genie: Generative Interactive Environments",
+      "authors": [
+        "Jake Bruce",
+        "Michael Dennis",
+        "Ashley Edwards",
+        "Jack Parker-Holder",
+        "Yuge Shi",
+        "Edward Hughes",
+        "Matthew Lai",
+        "Aditi Mavalankar",
+        "Richie Steigerwald",
+        "Chris Apps",
+        "Yusuf Aytar",
+        "Sarah Bechtle",
+        "Feryal Behbahani",
+        "Stephanie Chan",
+        "Nicolas Heess",
+        "Lucy Gonzalez",
+        "Simon Osindero",
+        "Sherjil Ozair",
+        "Scott Reed",
+        "Jingwei Zhang",
+        "Konrad Zolna",
+        "Jeff Clune",
+        "Nando de Freitas",
+        "Satinder Singh",
+        "Tim Rocktäschel"
+      ],
+      "published": "2024-02-23T15:47:26Z",
+      "abstract_sha256": "68c2b5bbbb4a0897722d6e6325d3eca64ed34c5acb0c48406d8f64d3c6b17352"
+    },
+    "2608.11876": {
+      "url": "https://arxiv.org/abs/2608.11876v1",
+      "title": "D3D-GEN: Robot-Aware Domain-Grounded Interactive 3D World Generation for Social Robotics",
+      "authors": [
+        "Anh Duc Do",
+        "Volodymyr Shcherbyna",
+        "Tai Duc Nguyen",
+        "Spaarsh Thakkar",
+        "Zhengcheng Shen",
+        "Teham Buiyan",
+        "Archan Misra",
+        "Linh Kästner"
+      ],
+      "published": "2026-08-12T10:03:01Z",
+      "abstract_sha256": "6d4abb0eff78697d91ab39ec84b24964a912354efff9d628325250980cddb7fb"
+    },
+    "2607.07534": {
+      "url": "https://arxiv.org/abs/2607.07534v1",
+      "title": "Infinite Worlds with Versatile Interactions",
+      "authors": [
+        "Zelin Gao",
+        "Qiuyu Wang",
+        "Jiapeng Zhu",
+        "Jingye Chen",
+        "Zichen Liu",
+        "Qingyan Bai",
+        "Jiahao Wang",
+        "Yufeng Yuan",
+        "Hanlin Wang",
+        "Yichong Lu",
+        "Ka Leong Cheng",
+        "Haojie Zhang",
+        "Jian Gao",
+        "Tianrui Feng",
+        "Yuzheng Liu",
+        "Yao Yao",
+        "Yinghao Xu",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Hao Ouyang"
+      ],
+      "published": "2026-07-08T15:33:25Z",
+      "abstract_sha256": "8f7fc96a9f78a057008105c82dc01ec507b29b3a8ad851602134cf9ebc6f9fef"
+    },
+    "2506.08009": {
+      "url": "https://arxiv.org/abs/2506.08009v2",
+      "title": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion",
+      "authors": [
+        "Xun Huang",
+        "Zhengqi Li",
+        "Guande He",
+        "Mingyuan Zhou",
+        "Eli Shechtman"
+      ],
+      "published": "2025-06-09T17:59:55Z",
+      "abstract_sha256": "bbddeddd78ac52901fa3257132c31e162c81e50c297bdd6ceb60b4cfc2992465"
+    },
+    "2611.25500": {
+      "url": "https://arxiv.org/abs/2611.25500v1",
+      "title": "PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds",
+      "authors": [
+        "Shixun Huang",
+        "Lifu Wei",
+        "Yue Chang",
+        "Chen Geng",
+        "Heng Zhang",
+        "Jinhyung Ahn",
+        "Caoliwen Wang",
+        "Siyuan Chen",
+        "Donglai Xiang",
+        "Jiajun Wu",
+        "Peter Yichen Chen"
+      ],
+      "published": "2026-11-19T04:45:52Z",
+      "abstract_sha256": "99eaa9ed757c0643dc0bb70f107b85eff3616acc5a282dfd51490908eae59014"
+    },
+    "2507.21809": {
+      "url": "https://arxiv.org/abs/2507.21809v2",
+      "title": "HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels",
+      "authors": [
+        " HunyuanWorld Team",
+        "Zhenwei Wang",
+        "Yuhao Liu",
+        "Junta Wu",
+        "Zixiao Gu",
+        "Haoyuan Wang",
+        "Xuhui Zuo",
+        "Tianyu Huang",
+        "Wenhuan Li",
+        "Sheng Zhang",
+        "Yihang Lian",
+        "Yulin Tsai",
+        "Lifu Wang",
+        "Sicong Liu",
+        "Puhua Jiang",
+        "Xianghui Yang",
+        "Dongyuan Guo",
+        "Yixuan Tang",
+        "Xinyue Mao",
+        "Jiaao Yu",
+        "Junlin Yu",
+        "Jihong Zhang",
+        "Meng Chen",
+        "Liang Dong",
+        "Yiwen Jia",
+        "Chao Zhang",
+        "Yonghao Tan",
+        "Hao Zhang",
+        "Zheng Ye",
+        "Peng He",
+        "Runzhou Wu",
+        "Minghui Chen",
+        "Zhan Li",
+        "Wangchen Qin",
+        "Lei Wang",
+        "Yifu Sun",
+        "Lin Niu",
+        "Xiang Yuan",
+        "Xiaofeng Yang",
+        "Yingping He",
+        "Jie Xiao",
+        "Yangyu Tao",
+        "Jianchen Zhu",
+        "Jinbao Xue",
+        "Kai Liu",
+        "Chongqing Zhao",
+        "Xinming Wu",
+        "Tian Liu",
+        "Peng Chen",
+        "Di Wang",
+        "Yuhong Liu",
+        " Linus",
+        "Jie Jiang",
+        "Tengfei Wang",
+        "Chunchao Guo"
+      ],
+      "published": "2025-07-29T13:43:35Z",
+      "abstract_sha256": "b9e2328fc6b0c35503e61f127fe09f71dbaea31fc76190b165fc7a0bc71d61c9"
+    },
+    "2611.30042": {
+      "url": "https://arxiv.org/abs/2611.30042v1",
+      "title": "SWAM: State-aware World Action Model for Multi-Agent 3D Environments",
+      "authors": [
+        "Jenna Kang",
+        "Bingxuan Li",
+        "Colin Groth",
+        "Anatolii Evdokimov",
+        "Sai Zhang",
+        "Qi Sun"
+      ],
+      "published": "2026-11-23T04:49:25Z",
+      "abstract_sha256": "ff6d77f6fde8876d543f9a94a25d7337f2e8439d09b140b6eac683b7f5e6a130"
+    },
+    "2610.02331": {
+      "url": "https://arxiv.org/abs/2610.02331v1",
+      "title": "World Editing: Intervening on Executable Worlds at Increasing Depth",
+      "authors": [
+        "Max Ku",
+        "Nok-Kan Law",
+        "Yu-Chien Tang",
+        "Shih-Ying Yeh",
+        "Ping Nie",
+        "Andy Zheng",
+        "Tat Hei Lai",
+        "Fei-Yueh Chen",
+        "Nikko Yu",
+        "Wei-Chieh Sun",
+        "Suzy Huang",
+        "Chiao-Wei Hsu",
+        "Chih-Chuan Huang",
+        "Chak-Wing Mak",
+        "Ho Yin Sam Ng",
+        "Edisy Kin Wai Chan",
+        "Min-Hung Chen",
+        "Ho Kei Cheng"
+      ],
+      "published": "2026-10-01T18:05:47Z",
+      "abstract_sha256": "bd8a4d264ec98e71f34f18de430d8078964bfb4f8d366b521fee98ac91c4ac1f"
+    },
+    "2611.30898": {
+      "url": "https://arxiv.org/abs/2611.30898v1",
+      "title": "World Models as Native Latent Action Models",
+      "authors": [
+        "Qinyue Li",
+        "Weijie Qiao",
+        "Qingyi Tao",
+        "Zerui Gong",
+        "Zhe Yang",
+        "Quanzhou Li",
+        "Taolin Zhang",
+        "Jinglin He",
+        "Zhonghua Wu",
+        "Chen Change Loy"
+      ],
+      "published": "2026-11-23T16:01:06Z",
+      "abstract_sha256": "c594c0bc8d3236b30eb26a981e2c69fa6f34a44275d27ab023bae06bb36b36f9"
+    },
+    "2611.24193": {
+      "url": "https://arxiv.org/abs/2611.24193v1",
+      "title": "WM^MLLM: Turning MLLMs into World Models",
+      "authors": [
+        "Baiang Li",
+        "Enze Xie",
+        "Jincheng Yu",
+        "Jin Wang",
+        "Haozhe Liu",
+        "Yitong Li",
+        "Juanxi Tian",
+        "Felix Heide"
+      ],
+      "published": "2026-11-18T10:29:16Z",
+      "abstract_sha256": "e9d336a7cf16e9551f6996067652844e09ed523fd58bb98ad0cbd6f1abb992fc"
+    },
+    "2611.37359": {
+      "url": "https://arxiv.org/abs/2611.37359v1",
+      "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+      "authors": [
+        "Ming Lin",
+        "Li Yin",
+        "Zehuan Huang",
+        "Yuzhen Wang",
+        "Yang-Tian Sun",
+        "Haoran Feng",
+        "Jianyi Zhang",
+        "Zhenghao Song",
+        "Hongxing Fan",
+        "Yan-Pei Cao",
+        "Lu Sheng"
+      ],
+      "published": "2026-11-27T12:33:53Z",
+      "abstract_sha256": "3aa3091174752614e4a3b75af81cd15cc384a426f859a62b727c75e9529fcd8f"
+    },
+    "2610.29200": {
+      "url": "https://arxiv.org/abs/2610.29200v1",
+      "title": "NeuralSRender: G-Buffer Guided Video Diffusion for Sim-to-Real Rendering",
+      "authors": [
+        "Yipeng Lu",
+        "Youqi Liao",
+        "Zhenyu Wang",
+        "Yuning Peng",
+        "Zhen Dong"
+      ],
+      "published": "2026-10-21T04:45:19Z",
+      "abstract_sha256": "9b3fe89ff6a25e830eac1cfa1fc522735b5321f9f4d87875f1e01e558d4c7137"
+    },
+    "2608.14530": {
+      "url": "https://arxiv.org/abs/2608.14530v1",
+      "title": "Marionette: Predicting World States, Rendering Geometry, Painting Appearance",
+      "authors": [
+        "Zian Meng",
+        "Zhen Li",
+        "Chuanhao Li",
+        "Qiang Li",
+        "Kaipeng Zhang"
+      ],
+      "published": "2026-08-14T17:48:16Z",
+      "abstract_sha256": "80befd87226cc8daea4f32241d6efd5ab508b2c1019f2f3db8af685140025b90"
+    },
+    "2504.12369": {
+      "url": "https://arxiv.org/abs/2504.12369v3",
+      "title": "WorldMem: Long-term Consistent World Simulation with Memory",
+      "authors": [
+        "Zeqi Xiao",
+        "Yushi Lan",
+        "Yifan Zhou",
+        "Wenqi Ouyang",
+        "Shuai Yang",
+        "Yanhong Zeng",
+        "Xingang Pan"
+      ],
+      "published": "2025-04-16T17:59:30Z",
+      "abstract_sha256": "fd033861c8f1e0f18b01b291d14928a2cb87668eaaaacbe838d1c5fc4fbec251"
+    },
+    "2606.17730": {
+      "url": "https://arxiv.org/abs/2606.17730v1",
+      "title": "ActWorld: From Explorable to Interactive World Model via Action-Aware Memory",
+      "authors": [
+        "Zhexiao Xiong",
+        "Yizhi Song",
+        "Hao Kang",
+        "Qing Yan",
+        "Liming Jiang",
+        "Jenson Yang",
+        "Zhoujie Fu",
+        "Stathi Fotiadis",
+        "Angtian Wang",
+        "Zichuan Liu",
+        "Bo Liu",
+        "Yiding Yang",
+        "Xin Lu",
+        "Nathan Jacobs"
+      ],
+      "published": "2026-06-16T09:47:32Z",
+      "abstract_sha256": "c68649486ac804788411af64a7e86d98e0f65db7d65e305857a531be67fe4fb5"
+    },
+    "2606.31672": {
+      "url": "https://arxiv.org/abs/2606.31672v5",
+      "title": "WorldRoamBench: An Open-World Benchmark for Long-Horizon Stability of Interactive World Models",
+      "authors": [
+        "Ting-Bing Xu",
+        "Jiacheng Sui",
+        "Zhe Gao",
+        "Kewei Shi",
+        "Wenjin Yang",
+        "Zhicheng Liu",
+        "Zhaoxu Sun",
+        "Mingchao Sun",
+        "Hongyu Pan",
+        "Fan Jiang",
+        "Mu Xu",
+        "Qi Fan",
+        "Yang Gao",
+        "Yong Li",
+        "Baoquan Chen"
+      ],
+      "published": "2026-06-30T13:51:44Z",
+      "abstract_sha256": "61e7d77a048d62766cf623ab90e8254e77e528c0660b39d75972dcc1e5f2294b"
+    },
+    "2605.25874": {
+      "url": "https://arxiv.org/abs/2605.25874v1",
+      "title": "WBench: A Comprehensive Multi-turn Benchmark for Interactive Video World Model Evaluation",
+      "authors": [
+        "Kaining Ying",
+        "Hengrui Hu",
+        "Siyu Ren",
+        "Jiamu Li",
+        "Fengjiao Chen",
+        "Ziwen Wang",
+        "Xuezhi Cao",
+        "Xunliang Cai",
+        "Henghui Ding"
+      ],
+      "published": "2026-05-25T14:01:31Z",
+      "abstract_sha256": "1c364422a4d6418d7c83a6a51d543568d649b57d0ed16306816eada31676c7b6"
+    },
+    "2504.12626": {
+      "url": "https://arxiv.org/abs/2504.12626v3",
+      "title": "Frame Context Packing and Drift Prevention in Next-Frame-Prediction Video Diffusion Models",
+      "authors": [
+        "Lvmin Zhang",
+        "Shengqu Cai",
+        "Muyang Li",
+        "Gordon Wetzstein",
+        "Maneesh Agrawala"
+      ],
+      "published": "2025-04-17T04:02:31Z",
+      "abstract_sha256": "783aa5e4d0b88dace1e89e389711ca4de4146953d5a74fa4b9b7fe6146b651e7"
+    },
+    "2610.28631": {
+      "url": "https://arxiv.org/abs/2610.28631v2",
+      "title": "AEON: Unifying Video and 3D World Models",
+      "authors": [
+        "Weiqi Zhang",
+        "Wenyuan Zhang",
+        "Yu-Shen Liu",
+        "Junsheng Zhou"
+      ],
+      "published": "2026-10-20T17:59:51Z",
+      "abstract_sha256": "7a6391153f15330e38102516df4832021cb17ad0623d48953750a07994cb6f0c"
+    },
+    "2611.02341": {
+      "url": "https://arxiv.org/abs/2611.02341v1",
+      "title": "AgiWorld: An Agentic Video World Model for Building Persistent Worlds",
+      "authors": [
+        "Shaoheng Fang",
+        "Yiqun Mei",
+        "Hanwen Jiang",
+        "Xin Sun",
+        "Haitian Zheng",
+        "Hao Tan",
+        "Kalyan Sunkavalli",
+        "Georgios Pavlakos",
+        "Qixing Huang",
+        "Yiwei Hu"
+      ],
+      "published": "2026-11-02T00:39:40Z",
+      "abstract_sha256": "0c86d5c2a55266d8c5edbf1d1a839ab14c006df2ddc582a43f22548ff109bb31"
+    },
+    "2611.36445": {
+      "url": "https://arxiv.org/abs/2611.36445v1",
+      "title": "Apollo World: Building Driveable Worlds at Scale",
+      "authors": [
+        "Chao Ban",
+        "Yangyang Chang",
+        "Kai Cheng",
+        "Yu Guo",
+        "Baicheng Li",
+        "Jixuan Li",
+        "Nengjia Li",
+        "Shuyuan Li",
+        "Shurui Liu",
+        "Ruilin Lu",
+        "Zhongchang Luo",
+        "Linwei Song",
+        "Mai Su",
+        "Hao Sun",
+        "Rihui Sun",
+        "Xiaolin Sun",
+        "Yufan Sun",
+        "Aoze Wang",
+        "Xingshuo Wang",
+        "Dong Wu",
+        "Huaxing Yang",
+        "Jing Yang",
+        "Weifeng Yao",
+        "Jin Yu",
+        "Jingni Yuan",
+        "Qishi Zhang",
+        "Baozhu Zhao",
+        "Mingze Zhao",
+        "Liang Wang",
+        "Ze Yang"
+      ],
+      "published": "2026-11-26T17:34:23Z",
+      "abstract_sha256": "ba2c5d1c7f81d4e64ba20d04a991cfeb8468322c6e2f1c4749de3ad7461bc6da"
+    },
+    "2611.35702": {
+      "url": "https://arxiv.org/abs/2611.35702v1",
+      "title": "From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model",
+      "authors": [
+        "Yao Tong",
+        "Jiaxin Qi",
+        "Yan Cui",
+        "Yuhua Zheng",
+        "Jianqiang Huang"
+      ],
+      "published": "2026-11-26T07:46:29Z",
+      "abstract_sha256": "87ce86ca917287524d1472b9039e2d0f2333c8b073052bc0a3dd37bc7965cc1d"
+    },
+    "2611.30573": {
+      "url": "https://arxiv.org/abs/2611.30573v1",
+      "title": "Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting",
+      "authors": [
+        "ZiAn Wang",
+        "Tianyi Wang",
+        "Zhihao Chen",
+        "Manni Cui",
+        "Junkai Chen",
+        "ZhiJin Chen",
+        "Ruiqi Liu",
+        "Junfei Wu",
+        "Huanyu Zhang",
+        "Shu Wu"
+      ],
+      "published": "2026-11-23T12:17:40Z",
+      "abstract_sha256": "21169061946444d7ed1a75da6a6f7fd5c81ec9d7ebe6302c2946c3b3c11d591d"
+    },
+    "2611.37003": {
+      "url": "https://arxiv.org/abs/2611.37003v1",
+      "title": "World-R0: A Unified Representation for World Modeling",
+      "authors": [
+        "Yifeng Shi",
+        "Mingwei Xing",
+        "Xinliang Wang",
+        "Jinrang Jia",
+        "Zhenjia Li"
+      ],
+      "published": "2026-11-27T07:07:20Z",
+      "abstract_sha256": "7e9d795ca62dbda0620182b7f3766f3f78364e66b6e6a623ba8963f8199f2b05"
+    },
+    "2604.14268": {
+      "url": "https://arxiv.org/abs/2604.14268v1",
+      "title": "HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds",
+      "authors": [
+        "Team HY-World",
+        "Chenjie Cao",
+        "Xuhui Zuo",
+        "Zhenwei Wang",
+        "Yisu Zhang",
+        "Junta Wu",
+        "Zhenyang Liu",
+        "Yuning Gong",
+        "Yang Liu",
+        "Bo Yuan",
+        "Chao Zhang",
+        "Coopers Li",
+        "Dongyuan Guo",
+        "Fan Yang",
+        "Haiyu Zhang",
+        "Hang Cao",
+        "Jianchen Zhu",
+        "Jiaxin Lin",
+        "Jie Xiao",
+        "Jihong Zhang",
+        "Junlin Yu",
+        "Lei Wang",
+        "Lifu Wang",
+        "Lilin Wang",
+        " Linus",
+        "Minghui Chen",
+        "Peng He",
+        "Penghao Zhao",
+        "Qi Chen",
+        "Rui Chen",
+        "Rui Shao",
+        "Sicong Liu",
+        "Wangchen Qin",
+        "Xiaochuan Niu",
+        "Xiang Yuan",
+        "Yi Sun",
+        "Yifei Tang",
+        "Yifu Sun",
+        "Yihang Lian",
+        "Yonghao Tan",
+        "Yuhong Liu",
+        "Yuyang Yin",
+        "Zhiyuan Min",
+        "Tengfei Wang",
+        "Chunchao Guo"
+      ],
+      "published": "2026-04-15T17:59:17Z",
+      "abstract_sha256": "471035046713abb87bdeb8878dd879a5a9ca930f08a44dd7008a737d2aee6323"
+    },
+    "2610.07031": {
+      "url": "https://arxiv.org/abs/2610.07031v1",
+      "title": "Artemis: Geometry-Grounded Multi-Agent Driving World Models with Shared 3D State and Progressive Memory Update",
+      "authors": [
+        "Sitian Shen",
+        "Jiuming Liu",
+        "Mengmeng Liu",
+        "Yian Wang",
+        "Michael Ying Yang",
+        "Francesco Nex",
+        "Hao Cheng",
+        "Daniele De Martini",
+        "Ayush Tewari",
+        "Per Ola Kristensson"
+      ],
+      "published": "2026-10-04T18:54:00Z",
+      "abstract_sha256": "dda5f06881504b7f591ae5981818ee7376fbebbe56442f82d5f467f966b0349a"
+    },
+    "2611.36334": {
+      "url": "https://arxiv.org/abs/2611.36334v1",
+      "title": "BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving",
+      "authors": [
+        "Chaokang Jiang",
+        "Yucai Bai",
+        "Peng Zhou",
+        "Frank Zhang"
+      ],
+      "published": "2026-11-26T16:15:40Z",
+      "abstract_sha256": "04de6521b38dde4c3254fba4b59df121cbb940e7244dbe5857b1019bf276c9e7"
+    },
+    "2505.05474": {
+      "url": "https://arxiv.org/abs/2505.05474v2",
+      "title": "3D Scene Generation: A Survey",
+      "authors": [
+        "Haozhe Xie",
+        "Beichen Wen",
+        "Zhaoxi Chen",
+        "Fangzhou Hong",
+        "Ziwei Liu"
+      ],
+      "published": "2025-05-08T17:59:54Z",
+      "abstract_sha256": "7b355ce56995a62af732efb98a8f629a2ae3e40e9feb3b1177b07966716b8301"
+    },
+    "2611.37932": {
+      "url": "https://arxiv.org/abs/2611.37932v1",
+      "title": "Mundo: Towards Customizable World Models",
+      "authors": [
+        "Yihang Luo",
+        "Zunnan Xu",
+        "Shangchen Zhou",
+        "Yushi Lan",
+        "Kang Liao",
+        "Zerui Gong",
+        "Xiao-Ming Wu",
+        "Qingyi Tao",
+        "Zhonghua Wu",
+        "Bixuan Jin",
+        "Fei Wang",
+        "Zhi Hou",
+        "Xiaogang Wang",
+        "Xingang Pan",
+        "Chen Change Loy"
+      ],
+      "published": "2026-11-27T18:56:17Z",
+      "abstract_sha256": "95534841b219b0296d6fa0a595e3c7df400a8500cb306a6fa343f1cc50b77ad8"
+    }
+  }
+}

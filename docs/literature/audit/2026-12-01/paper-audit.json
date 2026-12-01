@@ -1,0 +1,5780 @@
+{
+  "status": "completed-first-pass-with-explicit-depth-limits",
+  "checked_on": "2026-12-01",
+  "scope": "All 264 existing library sources; bibliography identity and content review are separate. Current manuscript and candidate additions are audited separately.",
+  "records": [
+    {
+      "id": "pcg2013",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1145/2422956.2422957",
+          "location": "出版商注册元数据与摘要",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "历史 PCG 综述；Crossref 短题名与作者一致，作者版另带 A Survey 副标题，不作为错论文。"
+      ]
+    },
+    {
+      "id": "gameengine2017",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_source_matched",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://ijcai.org/proceedings/2017/518",
+          "location": "摘要、§3.1–3.3、§4",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "历史动力学归纳。需要预给 sprite palette 与事实提取函数；不是无需先验地从任意真实视频恢复物理。"
+      ],
+      "recommended_subsections": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "csgnet2018",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/1712.08290v2",
+          "location": "元数据、摘要、CVPR-2018 注记",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "形状到 CSG 程序的前置方法；2017 预印本与 2018 会议年份可以共存。"
+      ]
+    },
+    {
+      "id": "2009.08026",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2009.08026v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2107.12544",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2107.12544v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "infinigen2023",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2306.09310",
+          "location": "元数据与摘要",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "程序化世界/数据生成基础；不等于 agent 归纳交互动力学。"
+      ]
+    },
+    {
+      "id": "autumnsynth2023",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1145/3571249",
+          "location": "出版商注册元数据与摘要",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "功能合成与自动机合成交替，恢复潜变量状态；适合 Sec2/4 历史脉络。"
+      ],
+      "recommended_subsections": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "2305.14909",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2305.14909v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2312.09067",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2312.09067v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2403.09675",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2403.09675v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2402.12275",
+      "in_manuscript_sections": [
+        "02"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2402.12275v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "保留范围背景。摘要同时报告 gridworld 与 task planning；现稿不应概括为仅二维网格。"
+      ]
+    },
+    {
+      "id": "2403.01248",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2403.01248v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ],
+      "recommended_subsections": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "2405.15383",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2405.15383v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ],
+      "recommended_subsections": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "2408.02211",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2408.02211v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2502.04728",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2502.04728v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2502.13092",
+      "in_manuscript_sections": [
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2502.13092v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2502.20694",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2502.20694v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2503.20124",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.20124v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2504.05482",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2504.05482v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "与2510.16147存在强版本/扩展关系信号；保留两条来源，独立方法计数待去重确认。"
+      ]
+    },
+    {
+      "id": "2504.13936",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2504.13936v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2505.10819",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2505.10819v4",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "PoE-World 摘要明确包含复杂非网格域；若范围排除，应以无生成式视觉接口为理由，不能称仅二维网格。"
+      ],
+      "recommended_subsections": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "2508.11836",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2508.11836v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2510.04542",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2510.04542v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2510.12088",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2510.12088v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2510.16147",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2510.16147v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "与2504.05482作者高度重合，方法和82%/94%结果一致；标记可能的扩展/重投关系，查作者说明后决定related_work_id，暂不计作两个独立方法。"
+      ]
+    },
+    {
+      "id": "2512.14014",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2512.14014v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2512.22336",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2512.22336v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2512.23676",
+      "in_manuscript_sections": [
+        "03",
+        "04"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2512.23676v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "代码维护持久状态与规则，LLM 生成文本内容；属于机制对照，不是视频神经渲染系统。"
+      ]
+    },
+    {
+      "id": "2602.00929",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.00929v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.01576",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.01576v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.09856",
+      "in_manuscript_sections": [
+        "02"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.09856v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "GUI 下一观测代码预测；放在范围对照合适，不当作持久世界规则执行器。"
+      ]
+    },
+    {
+      "id": "2602.11757",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.11757v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "2.2",
+        "4.1"
+      ]
+    },
+    {
+      "id": "2602.14721",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.14721v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.17365",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.17365v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.05138",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.05138v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.10347",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.10347v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.14398",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.14398v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "2605.16725",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.16725v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.19587",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.19587v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "2605.19769",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.19769v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.30880",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.30880v4",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2606.01869",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.01869v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2606.16070",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.16070v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2606.31689",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.31689v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "2607.01531",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.01531v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.09163",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.09163v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.15439",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.15439v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.17540",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.17540v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.25236",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.25236v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.28287",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.28287v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2608.05248",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.05248v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2608.05891",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.05891v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2608.14490",
+      "in_manuscript_sections": [
+        "02"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.14490v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "网格游戏的反例修正与回放验证；97.8% 为关卡完成率，93.3 为基准分数，不能混用。"
+      ]
+    },
+    {
+      "id": "2608.25927",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.25927v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2608.27168",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.27168v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "已有引擎与独立渲染服务器；设计者定义规则，不能据此标为 agent 自动归纳世界程序。"
+      ]
+    },
+    {
+      "id": "2608.27549",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.27549v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "2608.29519",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.29519v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.00048",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.00048v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2608.30530",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.30530v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.10540",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.10540v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.10540v2",
+          "location": "§4.2、§5.1–5.2 Table1",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "核心系统；应补 CombatStateBench 到 Sec 7，并分别记录帧级 Count Accuracy 与事件级 State Accuracy。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2609.11499",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.11499v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.21562",
+      "in_manuscript_sections": [
+        "02",
+        "04",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.21562v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.21562v2",
+          "location": "§4.1、Table3、Conclusion",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "现稿 52.78% 被写成 tick-level assertion 指标有误；摘要明确是任务解决率。"
+      ]
+    },
+    {
+      "id": "2609.25652",
+      "in_manuscript_sections": [
+        "02",
+        "04",
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.25652v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "反馈驱动的规则控制与文本条件；说明 Code WM 并不都通过 RGB proxy 接口。"
+      ]
+    },
+    {
+      "id": "2609.26458",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.26458v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2609.32679",
+      "in_manuscript_sections": [
+        "07"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.32679v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "隐藏状态诊断适合作为 B3 对照；题名和作者列表需按版本修订。"
+      ],
+      "metadata_difference": {
+        "id": "2609.32679",
+        "flags": [
+          "title",
+          "authors"
+        ],
+        "current_version": "https://arxiv.org/abs/2609.32679v2",
+        "old": {
+          "title": "The GUI Is Not the State: Diagnosing State Aliasing in GUI World Models",
+          "authors": [
+            "Dongsheng Liu",
+            "Chao Jin",
+            "Wenkui Yang",
+            "Hejin Wang",
+            "Junwei Yang",
+            "Zeren Zhang",
+            "Ziwei Chen",
+            "Huaibo Huang",
+            "Jie Cao",
+            "Ran He"
+          ],
+          "first_public_date": "2026-09-26"
+        },
+        "new": {
+          "title": "The GUI Is Not the State: Benchmarking Hidden-State Dependence in GUI World Models",
+          "authors": [
+            "Dongsheng Liu",
+            "Chao Jin",
+            "Wenkui Yang",
+            "Hejin Wang",
+            "Junwei Yang",
+            "Zeren Zhang",
+            "Ziwei Chen",
+            "Huaibo Huang",
+            "Junxian Duan",
+            "Jie Cao"
+          ],
+          "published": "2026-09-26T14:35:45Z"
+        }
+      }
+    },
+    {
+      "id": "2609.35047",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.35047v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "EMPIRIC 用程序补全已有物理引擎的缺失机制，并估计参数；是Sec4程序归纳/混合执行的重要遗漏，不等同从零重写全部物理。"
+      ],
+      "recommended_subsections": [
+        "4.1",
+        "4.2"
+      ]
+    },
+    {
+      "id": "2609.36380",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.36380v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.00834",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.00834v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.01215",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.01215v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.02205",
+      "in_manuscript_sections": [
+        "05",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.02205v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "可覆盖程序日志到可见后果、LRA/ISR、视野外事件与部分多视角；它不是直接验证底层动力学正确性的测试。"
+      ]
+    },
+    {
+      "id": "2610.04432",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.04432v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2610.11253",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.11253v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.11322",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.11322v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.11794",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.11794v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.11942",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.11942v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.12374",
+      "in_manuscript_sections": [
+        "03",
+        "04",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.12374v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "程序仿真后端＋渲染器与 playbook 学习；四轮与百万轮的比较条件须正文核查，不能推广为通用效率增益。"
+      ]
+    },
+    {
+      "id": "2610.18835",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.18835v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.19234",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.19234v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "2610.18826",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.18826v5",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2610.17630",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.17630v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "2610.19955",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.19955v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.20571",
+      "in_manuscript_sections": [
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.20571v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "电影镜头／事件记忆的离线生成与注册；可作回写门控对照，不能直接作为实时可交互世界系统证据。"
+      ]
+    },
+    {
+      "id": "2610.23826",
+      "in_manuscript_sections": [],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.23826v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "metadata_difference": {
+        "id": "2610.23826",
+        "flags": [
+          "authors"
+        ],
+        "current_version": "https://arxiv.org/abs/2610.23826v3",
+        "old": {
+          "title": "Self-Building Labs",
+          "authors": [
+            "Jiaru Bai",
+            "Yuchi Zhao",
+            "Han Hao",
+            "Miroslav Bogdanovic",
+            "Yang Cao",
+            "Varinia Bernales",
+            "Alán Aspuru-Guzik"
+          ],
+          "first_public_date": "2026-10-16"
+        },
+        "new": {
+          "title": "Self-Building Labs",
+          "authors": [
+            "Jiaru Bai",
+            "Yuchi Zhao",
+            "Yang Cao",
+            "Han Hao",
+            "Elia Savino",
+            "Miroslav Bogdanovic",
+            "Geyuan Xie",
+            "Xiaoman Guo",
+            "Derk H. W. ten Klooster",
+            "Simone Pilon",
+            "Timothy Noël",
+            "Varinia Bernales",
+            "Alán Aspuru-Guzik"
+          ],
+          "published": "2026-10-16T17:48:29Z"
+        }
+      }
+    },
+    {
+      "id": "2610.25019",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.25019v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.26811",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "06",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.26811v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.26811v1",
+          "location": "§3–5、Appendix F.1",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "可执行规则与门控反馈合适；92% 是 50 对的 PairFollow，主评测不单独验证长期持久性或 3D preview 效果。"
+      ]
+    },
+    {
+      "id": "2610.26828",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.26828v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.29435",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.29435v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "Events, Not Pixels 适合B4与7.2，区分视频观感和reward/terminal关键事件误差。"
+      ],
+      "recommended_subsections": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "2610.23986",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.23986v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.22341",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.22341v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.22708",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.22708v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.24372",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.24372v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.27690",
+      "in_manuscript_sections": [],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.27690v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "metadata_difference": {
+        "id": "2610.27690",
+        "flags": [
+          "authors"
+        ],
+        "current_version": "https://arxiv.org/abs/2610.27690v2",
+        "old": {
+          "title": "NeoWorld-3: From Pixels to Code-Defined Physical Worlds",
+          "authors": [
+            "Eachen Soong",
+            "Zijian Niu",
+            "Haoran Xu",
+            "Yihong Dong",
+            "Yunbo Wang",
+            "Xiaokang Yang"
+          ],
+          "first_public_date": "2026-10-20"
+        },
+        "new": {
+          "title": "NeoWorld-3: From Pixels to Code-Defined Physical Worlds",
+          "authors": [
+            "Eachen Soong",
+            "Zijian Niu",
+            "Haoran Xu",
+            "Haoan Yu",
+            "Yihong Dong",
+            "Yunbo Wang",
+            "Xiaokang Yang"
+          ],
+          "published": "2026-10-20T06:05:06Z"
+        }
+      },
+      "recommended_subsections": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "2610.27999",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.27999v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.27999v1",
+          "location": "Abstract、§5、§6.4",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "核心交互系统；60 FPS 游戏、83 FPS 稳态吞吐与112ms按键到显示延迟为不同指标。"
+      ]
+    },
+    {
+      "id": "2610.28585",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.28585v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.28827",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.28827v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "WorldStream 以typed区域决策、固定procedural generator和持久记录支持重访/编辑；适合状态与控制对照，非视频神经渲染核心。"
+      ],
+      "recommended_subsections": [
+        "3.3",
+        "4.3",
+        "6.2"
+      ]
+    },
+    {
+      "id": "2610.28630",
+      "in_manuscript_sections": [
+        "02",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.28630v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "渲染组件；实时性需给分辨率、硬件、因果变体，不能由4步或12.3倍推出任意条件实时。"
+      ]
+    },
+    {
+      "id": "2610.28416",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.28416v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.01614",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.01614v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.01614v1",
+          "location": "§3.2、§4.1 InteractionBench",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "核心反馈系统；新实体注册与已移动实体的稳定姿态登记应分开，不能宣称任意未建模物理持续更新。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2610.21283",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.21283v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "核心遗漏于先前六系统矩阵；适合 Sec3、4、5、6 的对象结构、规则编辑和纹理记忆。"
+      ]
+    },
+    {
+      "id": "2610.15166",
+      "in_manuscript_sections": [
+        "07"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.15166v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "B1 位置合理；作者 Zehui Che/Chen 和 Jie Huang 缺失需要修订，不能用可运行性替代机制正确性。"
+      ],
+      "metadata_difference": {
+        "id": "2610.15166",
+        "flags": [
+          "authors"
+        ],
+        "current_version": "https://arxiv.org/abs/2610.15166v2",
+        "old": {
+          "title": "ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling",
+          "authors": [
+            "Xinge Peng",
+            "Zhen Fang",
+            "Ruibing Wang",
+            "Yongxuan Lv",
+            "Haodong Li",
+            "Guohui Zhang",
+            "Xiaoxiao Ma",
+            "Yiting Lu",
+            "Lin Chen",
+            "Zehui Che",
+            "Feng Zhao"
+          ],
+          "first_public_date": "2026-10-10"
+        },
+        "new": {
+          "title": "ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling",
+          "authors": [
+            "Xinge Peng",
+            "Zhen Fang",
+            "Ruibing Wang",
+            "Yongxuan Lv",
+            "Haodong Li",
+            "Guohui Zhang",
+            "Xiaoxiao Ma",
+            "Yiting Lu",
+            "Lin Chen",
+            "Zehui Chen",
+            "Jie Huang",
+            "Feng Zhao"
+          ],
+          "published": "2026-10-10T20:34:57Z"
+        }
+      }
+    },
+    {
+      "id": "2610.17651",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.17651v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "2610.13172",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.13172v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "edenlive",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://github.com/VAST-AI-Research/EdenLive",
+          "location": "README Overview、RTX 5090 inference、Citation",
+          "depth": "official_project"
+        }
+      ],
+      "notes": [
+        "身份与引用信息一致。5B、1280×704、单 RTX 5090、约24.7 FPS为吞吐条件；不能推广为所有型号与用户延迟。"
+      ],
+      "recommended_subsections": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "mundo",
+      "in_manuscript_sections": [],
+      "identity_check": "metadata_differences",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://mundo-world-model.github.io/",
+          "location": "Overview、Contributors、Citation",
+          "depth": "official_project"
+        }
+      ],
+      "notes": [
+        "正式题名为 Mundo: Towards Customizable World Models，新增 arXiv:2611.37932；Xiaoming Wu 应核对为 Xiao-Ming Wu。应合并到原 mundo ID，避免新增重复条目。"
+      ],
+      "recommended_subsections": [
+        "3.1",
+        "5.1",
+        "6.1"
+      ]
+    },
+    {
+      "id": "declared_world_model",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_source_matched",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://www.preprints.org/manuscript/202610.1139",
+          "location": "元数据、摘要、§1",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "身份一致，2026-10-13 发布的未同行评审预印本；适合规则泛化对照，不是生成渲染系统。"
+      ]
+    },
+    {
+      "id": "streamrender_h3",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/",
+          "location": "§2.1、推理性能、Citations",
+          "depth": "official_project"
+        }
+      ],
+      "notes": [
+        "项目引用信息一致。218ms 是8张GB200上的diffusion step，23.8ms是单卡VAE解码；不能合并为端到端交互延迟。"
+      ],
+      "recommended_subsections": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "2608.15265",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.15265v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.40607",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.40607v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "2610.36371",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.36371v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.36371v1",
+          "location": "Appendix C.2 PairedStateBench protocol",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "核心系统；PairedStateBench 应补入 Sec7，与隐藏规则评测及可见状态切换区别。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2610.38468",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.38468v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.37046",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.37046v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.31834",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.31834v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.40565",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.40565v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.26853",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.26853v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.34921",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.34921v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.40503",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.40503v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.19726",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.19726v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.38231",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.38231v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "3DCodeEdit 补编辑前后几何变化与指令遵循，但render-based checklist不等于底层物理机制证据。"
+      ],
+      "recommended_subsections": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "2610.35980",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.35980v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.33894",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.33894v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.39721",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.39721v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2610.40191",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.40191v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.34745",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.34745v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.31466",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.31466v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "2610.40339",
+      "in_manuscript_sections": [],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.40339v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "metadata_difference": {
+        "id": "2610.40339",
+        "flags": [
+          "authors"
+        ],
+        "current_version": "https://arxiv.org/abs/2610.40339v2",
+        "old": {
+          "title": "Wizard: Manipulate Any World in Real Time via Agentic Control",
+          "authors": [
+            "Yuzhe Wu",
+            "Zijun Lin",
+            "Yeying Jin"
+          ],
+          "first_public_date": "2026-10-29"
+        },
+        "new": {
+          "title": "Wizard: Manipulate Any World in Real Time via Agentic Control",
+          "authors": [
+            "Yuzhe Wu",
+            "Zijun Lin",
+            "Cheston Tan",
+            "Bihan Wen",
+            "Yeying Jin"
+          ],
+          "published": "2026-10-29T16:03:19Z"
+        }
+      }
+    },
+    {
+      "id": "2610.33845",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.33845v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "AutoTavern 构建/验证模拟器与训练玩法AI，可作应用对照，非独立的生成式渲染世界系统。"
+      ]
+    },
+    {
+      "id": "2610.32978",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.32978v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.39140",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.39140v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.14169",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.14169v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "Play-Adequacy 明确说明高transition accuracy不保证玩法成功；补7.2，不能把可执行/回放通过视为充分正确性。"
+      ],
+      "recommended_subsections": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "2605.24375",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.24375v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2601.18620",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.18620v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "2605.13740",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.13740v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.10480",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.10480v4",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2608.16637",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.16637v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2505.02216",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2505.02216v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2504.15785",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2504.15785v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.01766",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.01766v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.14700",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.14700v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.10116",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.10116v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.09423",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.09423v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.05362",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.05362v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.18342",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.18342v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "CityCode 的实体ID、版本化执行与状态恢复适合6.2机制对照；不是视频扩散世界。"
+      ],
+      "recommended_subsections": [
+        "3.1",
+        "6.2"
+      ]
+    },
+    {
+      "id": "2610.05033",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.05033v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2510.19788",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2510.19788v4",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.10622",
+      "in_manuscript_sections": [
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.10622v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "32% 为单一复杂场景规格的 required-item 判断分歧；不是32%的任务失败或广泛3D世界生成能力。"
+      ]
+    },
+    {
+      "id": "2610.04253",
+      "in_manuscript_sections": [
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.04253v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2601.04035",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.04035v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.15550",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.15550v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2601.04126",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.04126v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.10090",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.10090v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2604.22748",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2604.22748v3",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2606.09032",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.09032v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2608.23070",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.23070v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2606.12191",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.12191v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.16679",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.16679v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2503.18971",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.18971v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2607.14076",
+      "in_manuscript_sections": [
+        "02"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.14076v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2611.02807",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.02807v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.19247",
+      "in_manuscript_sections": [
+        "02",
+        "04",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.19247v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "引擎决定高层结果，生成模型补未指定微动作；不能把“只绘画”理解成每个像素和物理细节都由引擎决定。"
+      ]
+    },
+    {
+      "id": "2611.15602",
+      "in_manuscript_sections": [
+        "03",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.15602v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "共享proxy的双视角联合生成组件；不能由其推断完整实时多人执行、网络同步或任意玩家数。"
+      ]
+    },
+    {
+      "id": "2611.17821",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.17821v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "SceneAgent（portable game scene generation）不同于2610.34745 SceneAgent（3D/4D captures to simulation）；名称相同不合并。"
+      ]
+    },
+    {
+      "id": "2611.18078",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.18078v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "2611.03634",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.03634v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.14419",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.14419v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.16217",
+      "in_manuscript_sections": [
+        "02",
+        "05",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.16217v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "B2 位置合理；432=48世界族×3代理粒度×3外观条件，64%泄漏需保留模型与冲突条件。"
+      ]
+    },
+    {
+      "id": "2611.09017",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.09017v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.15789",
+      "in_manuscript_sections": [],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.15789v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "VibePrevisBench 的Scene Check与Screen Check分别验证4D场景事实和可见实现；补B1/B2接口评测。"
+      ],
+      "metadata_difference": {
+        "id": "2611.15789",
+        "flags": [
+          "authors"
+        ],
+        "current_version": "https://arxiv.org/abs/2611.15789v2",
+        "old": {
+          "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+          "authors": [
+            "Yuzhe Chen",
+            "Muxi Diao",
+            "Lele Yang",
+            "Wenbin Xu",
+            "Xuyang Liu",
+            "Qile Su",
+            "Changyi Liu",
+            "Jiankang Chen",
+            "Kaiyu Jiang",
+            "Haoyu Zhang",
+            "Hongyi Fu",
+            "Jianxiong Wang",
+            "Tianke Zhang",
+            "Haonan Fan",
+            "Yingxin Li",
+            "Bingyi Li",
+            "Xu Wang",
+            "Xuanyu Zheng",
+            "Bin Wen",
+            "Tingting Gao",
+            "Wentao Zhang",
+            "Jiale Cao"
+          ],
+          "first_public_date": "2026-11-11"
+        },
+        "new": {
+          "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+          "authors": [
+            "Yuzhe Chen",
+            "Muxi Diao",
+            "Lele Yang",
+            "Wenbin Xu",
+            "Xuyang Liu",
+            "Qile Su",
+            "Changyi Liu",
+            "Jiankang Chen",
+            "Kaiyu Jiang",
+            "Haoyu Zhang",
+            "Hongyi Fu",
+            "Jianxiong Wang",
+            "Tianke Zhang",
+            "Haonan Fan",
+            "Yingxin Li",
+            "Bingyi Li",
+            "Xu Wang",
+            "Xuanyu Zheng",
+            "Bin Wen",
+            "Tingting Gao",
+            "Jiale Cao"
+          ],
+          "published": "2026-11-11T18:02:07Z"
+        }
+      },
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2611.17681",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.17681v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.19822",
+      "in_manuscript_sections": [
+        "03",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.19822v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "B3 物理阈值测试；pair accuracy与25%随机对照有特定配对口径，不能替代普适动力学准确率。"
+      ]
+    },
+    {
+      "id": "2611.22925",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.22925v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "贡献重点为 Invoker-Render/ProForcing；现稿将其当成新 agent 世界程序归纳方法不准确，宜归渲染与流式组件。"
+      ],
+      "preview_action": "summary_corrected_in_vnext_only"
+    },
+    {
+      "id": "2606.00133",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.00133v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2606.01164",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.01164v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.29669",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.29669v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.35432",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.35432v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2606.15654",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.15654v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.32483",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32483v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.24869",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.24869v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.24869v2",
+          "location": "§4.3、§5.3 Table4",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "应补 RuleVerse 与存取档实验至 Sec7；98.17% Consistency 是恢复后视觉/感知评价，不能等同确定性逐bit回放。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2611.25838",
+      "in_manuscript_sections": [
+        "02",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.25838v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "渲染器贡献 DCL/RHC/CRFA；现稿把它归为完全替代 RGB proxy 的原生几何接口过于绝对。"
+      ]
+    },
+    {
+      "id": "2609.34221",
+      "in_manuscript_sections": [
+        "02",
+        "03"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.34221v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.34221v1",
+          "location": "§5 Limitations",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "WorldWeave 的正文限制明确聚焦静态几何，动态交互仍为未来工作；不能支撑视野外物体持续执行物理规则的表述。"
+      ],
+      "preview_action": "summary_corrected_in_vnext_only"
+    },
+    {
+      "id": "2607.18703",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.18703v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "2611.10768",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.10768v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "2608.17975",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.17975v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2605.18451",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.18451v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.32811",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32811v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.32811v1",
+          "location": "§5.3 memory transplantation",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "INC 是桌面/GUI 神经计算机。§5.3 memory transplant 是隐藏文件形状等记忆干预，不是原生3D物体/场景编辑。"
+      ],
+      "preview_action": "summary_corrected_in_vnext_only"
+    },
+    {
+      "id": "2611.06544",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.06544v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.14228",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.14228v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2602.15384",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.15384v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.30226",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.30226v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.24073",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.24073v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2609.36777",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.36777v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "Code4Scene 的引擎原生状态和保持性编辑检查，适合B1及6.2；避免仅靠截图判定编辑正确。"
+      ],
+      "recommended_subsections": [
+        "6.2",
+        "7.1"
+      ]
+    },
+    {
+      "id": "2604.02580",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2604.02580v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.35864",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.35864v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.08684",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.08684v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "RenderBench 是有真实目标的配对render-to-real评测；12场景、1496帧，不应当作大规模通用动力学基准。"
+      ],
+      "recommended_subsections": [
+        "5.3",
+        "7.1"
+      ]
+    },
+    {
+      "id": "2609.35023",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.35023v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Proxy2World 同时提出方法与ProxyBench；旧 benchmark 单标签遗漏方法贡献，应在Sec5.2与B2分别说明。"
+      ],
+      "recommended_subsections": [
+        "5.2",
+        "5.3",
+        "7.1"
+      ]
+    },
+    {
+      "id": "2611.24408",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.24408v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "StrideWorld 使用动作前固定的几何与校准步幅参考，补B3和7.2的参考泄漏/自由尺度问题。"
+      ],
+      "recommended_subsections": [
+        "7.1",
+        "7.2"
+      ]
+    },
+    {
+      "id": "2610.23542",
+      "in_manuscript_sections": [
+        "03",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.23542v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "MIST 将是否执行改变与后续记忆区分；适合Sec3持久性和Sec7解释诊断归因。"
+      ]
+    },
+    {
+      "id": "2608.30692",
+      "in_manuscript_sections": [
+        "03",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.30692v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "不只是一个壳游戏基准：还比较可修订状态和更新表达能力，应在Sec3/4讨论理论与架构证据。"
+      ]
+    },
+    {
+      "id": "2606.20545",
+      "in_manuscript_sections": [
+        "03",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.20545v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "摘要支持可观测性干预与离屏事件诊断；不能泛化“所有系统无状态”，要保留23模型和控制条件。"
+      ]
+    },
+    {
+      "id": "genrender",
+      "in_manuscript_sections": [],
+      "identity_check": "metadata_differences",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://genrender-hub.github.io/",
+          "location": "页面作者栏、系统矩阵、Citation；直接HTTP读取",
+          "depth": "official_project"
+        }
+      ],
+      "notes": [
+        "页面可通过直接HTTP读取，web工具访问失败不等于来源不存在。当前页面作者列表已扩充，计数为70系统/30基准，库中68/29已过时；仅可作为相关综述，不能替代逐篇原文证据。"
+      ],
+      "preview_action": "summary_corrected_in_vnext_only"
+    },
+    {
+      "id": "streaming-cwm",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://github.com/TingtingLiao/streaming-code-world-model",
+          "location": "README Highlights、Results、Citation",
+          "depth": "official_project"
+        }
+      ],
+      "notes": [
+        "项目与作者一致；0.71秒视频chunk在单H200上需5.1秒，明确非实时。四个CARLA片段、单seed的MSE测试不能当广泛世界稳定性评测。"
+      ],
+      "preview_action": "summary_corrected_in_vnext_only",
+      "recommended_subsections": [
+        "5.2",
+        "6.3"
+      ]
+    },
+    {
+      "id": "2611.27336",
+      "in_manuscript_sections": [
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.27336v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "应补进Sec4执行接口、Sec5流式渲染、Sec6运行时；23.82FPS为H200加两块H100服务配置，不是单卡端到端。"
+      ]
+    },
+    {
+      "id": "2611.34656",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.34656v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "直接读取环境源码后合成策略，研究code-as-policy的收益；不是从观测学习新世界模型，保留范围对照。"
+      ],
+      "recommended_subsections": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "2611.11344",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.11344v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.24517",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.24517v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "ABSClaw 为社会仿真，超出本文视觉Code WM主线；仅保留范围对照。"
+      ]
+    },
+    {
+      "id": "2610.32433",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.32433v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.28878",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.28878v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Paintress 用独立3D Gaussian外观记忆、置信门控写入与reader副本；Expedition-33检验首帧外生成外观的重访保留。宜补Sec3.3/5.1/6.1/7。"
+      ],
+      "recommended_subsections": [
+        "3.3",
+        "5.1",
+        "6.1",
+        "7.1"
+      ]
+    },
+    {
+      "id": "2611.32445",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32445v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "M2R 是网格表面特征记忆与因果渲染组件；对象坐标支持移动和跨视角读取，非新的程序归纳或动力学学习系统。"
+      ],
+      "recommended_subsections": [
+        "3.3",
+        "5.1",
+        "6.1"
+      ]
+    },
+    {
+      "id": "2611.32786",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32786v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "SimPWM 冻结物体proxy的干预表明：机械臂跟随proxy不代表物体因果跟随。宜补Sec4.4/5.3/7，区分MiniMax-H3与LTX-2.3结果。"
+      ],
+      "recommended_subsections": [
+        "4.4",
+        "5.3"
+      ]
+    },
+    {
+      "id": "2611.34671",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.34671v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "DemoFoundry 将代码仿真、渲染和机器人策略训练连接，适合作为B4补充；不能从画质提升直接推出策略收益，需保留对应实验条件。"
+      ],
+      "recommended_subsections": [
+        "5.2",
+        "7.1"
+      ]
+    },
+    {
+      "id": "2611.16221",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.16221v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.09894",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.09894v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "2611.34680",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.34680v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "NeurCo 是视频模型能力探测与编译；IR可编程不等于持久的可执行世界状态。"
+      ]
+    },
+    {
+      "id": "2611.32462",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32462v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "MAGPIE（2026-11，多参考图像生成）不同于2608.27168 Magpie（引擎＋视频渲染）；必须用ID消歧。"
+      ]
+    },
+    {
+      "id": "2611.12411",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.12411v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "PhysOPSD 把物理代码用于训练期特权上下文；不能当成推理期始终运行独立引擎的Code WM。"
+      ]
+    },
+    {
+      "id": "2611.28783",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.28783v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.34414",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.34414v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "2611.24565",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.24565v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.40754",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.40754v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.31976",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.31976v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.33705",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.33705v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.32534",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32534v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.29238",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.29238v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.33457",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.33457v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2610.40798",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.40798v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.33728",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.33728v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "Asset4D-Bench 独立重开工程检查运动和对象关系，适合B1；参考运动吻合不能替代相互作用正确。"
+      ],
+      "recommended_subsections": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "2611.28197",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.28197v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.34849",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.34849v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "recommended_subsections": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "2611.12324",
+      "in_manuscript_sections": [],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.12324v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ],
+      "metadata_difference": {
+        "id": "2611.12324",
+        "flags": [
+          "title"
+        ],
+        "current_version": "https://arxiv.org/abs/2611.12324v2",
+        "old": {
+          "title": "How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time",
+          "authors": [
+            "Ku Onoda",
+            "Haruto Kawano",
+            "Shota Takashiro",
+            "Kohei Hayashi"
+          ],
+          "first_public_date": "2026-11-09"
+        },
+        "new": {
+          "title": "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time",
+          "authors": [
+            "Ku Onoda",
+            "Haruto Kawano",
+            "Shota Takashiro",
+            "Kohei Hayashi"
+          ],
+          "published": "2026-11-09T12:45:40Z"
+        }
+      }
+    },
+    {
+      "id": "2611.27963",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.27963v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.31803",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.31803v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "SceneMemBench 区分已见视角回忆、未见视角恢复和轨迹漂移；补B3而不是只引一般视频质量指标。"
+      ],
+      "recommended_subsections": [
+        "7.1",
+        "7.2"
+      ]
+    },
+    {
+      "id": "2611.20899",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.20899v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.29184",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.10771",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.10771v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2611.22291",
+      "in_manuscript_sections": [],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "scope_screened_not_fulltext",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.22291v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract_excerpt"
+        }
+      ],
+      "notes": [
+        "已对照一手摘要中选出的机制句与库内简介，完成范围初筛；未逐句核验全部简介或实验细节。"
+      ]
+    },
+    {
+      "id": "2305.14992",
+      "in_manuscript_sections": [
+        "04"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2305.14992v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2610.25414",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "06"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.25414v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "可控3D记忆与干预，额外运动由视频模型补全；摘要只有定性跨rollout持久证据，不证明任意接触动力学。"
+      ],
+      "metadata_difference": {
+        "id": "2610.25414",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2610.25414v1",
+        "old": {
+          "title": "UniState: Unifying Memory and Intervention for Controllable World Simulation",
+          "authors": [
+            "Jaeseok Jeong",
+            "Kyungmook Choi",
+            "Sohyun Chung",
+            "Youngsik Yun",
+            "Youngjung Uh"
+          ],
+          "first_public_date": "2026-10-22"
+        },
+        "new": {
+          "title": "UniState: Unifying Memory and Intervention for Controllable World Simulation",
+          "authors": [
+            "Jaeseok Jeong",
+            "Kyungmook Choi",
+            "Sohyun Chung",
+            "Youngsik Yun",
+            "Youngjung Uh"
+          ],
+          "published": "2026-10-18T17:12:56Z"
+        }
+      }
+    },
+    {
+      "id": "1803.10122",
+      "in_manuscript_sections": [
+        "02"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/1803.10122v4",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2408.14837",
+      "in_manuscript_sections": [
+        "02",
+        "03"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2408.14837v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2611.07867",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.07867v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "显式状态学习型对照正确；160ms为完整后端时延，不是160FPS；局部窗口之外保留不等于继续动力学。"
+      ]
+    },
+    {
+      "id": "2608.06257",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "targeted_claims_reviewed",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.06257v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.06257v1",
+          "location": "§6.1、§7.1–7.3、§8.1–8.4",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "MASS 是 learned authoritative typed state；主对比为 multiplayer Snake，另有 Breakout、TileMerger 等跨游戏研究。不是原生3D连续物理预测器；1024人扩展实验与主比较条件分开。"
+      ],
+      "preview_action": "summary_corrected_in_vnext_only"
+    },
+    {
+      "id": "2603.03482",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2603.03482v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "显式3D潜场景演化与像素条件反馈；不能仅凭3D记忆推断规则或物理不变量。"
+      ],
+      "metadata_difference": {
+        "id": "2603.03482",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2603.03482v2",
+        "old": {
+          "title": "Beyond Pixel Histories: World Models with Persistent 3D State",
+          "authors": [
+            "Samuel Garcin",
+            "Thomas Walker",
+            "Steven McDonagh",
+            "Tim Pearce",
+            "Hakan Bilen",
+            "Tianyu He",
+            "Kaixin Wang",
+            "Jiang Bian"
+          ],
+          "first_public_date": "2026-03-04"
+        },
+        "new": {
+          "title": "Beyond Pixel Histories: World Models with Persistent 3D State",
+          "authors": [
+            "Samuel Garcin",
+            "Thomas Walker",
+            "Steven McDonagh",
+            "Tim Pearce",
+            "Hakan Bilen",
+            "Tianyu He",
+            "Kaixin Wang",
+            "Jiang Bian"
+          ],
+          "published": "2026-03-03T19:58:31Z"
+        }
+      }
+    },
+    {
+      "id": "2512.15716",
+      "in_manuscript_sections": [
+        "02",
+        "03",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2512.15716v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "视觉SLAM维护场景点云，动态静态解耦；外观/静态几何持久与动态实体仿真分开。"
+      ]
+    },
+    {
+      "id": "2606.09828",
+      "in_manuscript_sections": [
+        "02",
+        "03"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.09828v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "框架正式别名是 Mirage；稿件 LSM-World 应核对改名；空间潜缓存不等于状态动力学或对象规则库。"
+      ],
+      "metadata_difference": {
+        "id": "2606.09828",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2606.09828v2",
+        "old": {
+          "title": "Latent Spatial Memory for Video World Models",
+          "authors": [
+            "Weijie Wang",
+            "Haoyu Zhao",
+            "Yifan Yang",
+            "Feng Chen",
+            "Zeyu Zhang",
+            "Yefei He",
+            "Zicheng Duan",
+            "Donny Y. Chen",
+            "Yuqing Yang",
+            "Bohan Zhuang"
+          ],
+          "first_public_date": "2026-06-09"
+        },
+        "new": {
+          "title": "Latent Spatial Memory for Video World Models",
+          "authors": [
+            "Weijie Wang",
+            "Haoyu Zhao",
+            "Yifan Yang",
+            "Feng Chen",
+            "Zeyu Zhang",
+            "Yefei He",
+            "Zicheng Duan",
+            "Donny Y. Chen",
+            "Yuqing Yang",
+            "Bohan Zhuang"
+          ],
+          "published": "2026-06-08T17:59:54Z"
+        }
+      }
+    },
+    {
+      "id": "2603.06679",
+      "in_manuscript_sections": [
+        "04"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2603.06679v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "多人可编辑外部记忆/动力学/观测解耦；细节是显式记忆并用神经预测，不能统一说是纯像素历史。"
+      ],
+      "metadata_difference": {
+        "id": "2603.06679",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2603.06679v2",
+        "old": {
+          "title": "MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines",
+          "authors": [
+            "Ryan Po",
+            "David Junhao Zhang",
+            "Amir Hertz",
+            "Gordon Wetzstein",
+            "Neal Wadhwa",
+            "Nataniel Ruiz"
+          ],
+          "first_public_date": "2026-03-06"
+        },
+        "new": {
+          "title": "MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines",
+          "authors": [
+            "Ryan Po",
+            "David Junhao Zhang",
+            "Amir Hertz",
+            "Gordon Wetzstein",
+            "Neal Wadhwa",
+            "Nataniel Ruiz"
+          ],
+          "published": "2026-03-03T18:58:17Z"
+        }
+      }
+    },
+    {
+      "id": "2607.26754",
+      "in_manuscript_sections": [
+        "04"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.26754v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "显式状态与视觉分支联合预测对照；机制一致性来自学习目标，不是执行规则保证。"
+      ],
+      "metadata_difference": {
+        "id": "2607.26754",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2607.26754v1",
+        "old": {
+          "title": "StatePlay: State-Aware Game World Models for Mechanics-Consistent Generation",
+          "authors": [
+            "Zijun Lin",
+            "Zeqing Wang",
+            "Cheston Tan",
+            "Bihan Wen",
+            "Yeying Jin"
+          ],
+          "first_public_date": "2026-07-26"
+        },
+        "new": {
+          "title": "StatePlay: State-Aware Game World Models for Mechanics-Consistent Generation",
+          "authors": [
+            "Zijun Lin",
+            "Zeqing Wang",
+            "Cheston Tan",
+            "Bihan Wen",
+            "Yeying Jin"
+          ],
+          "published": "2026-07-29T10:49:30Z"
+        }
+      }
+    },
+    {
+      "id": "deepmind2026genie4",
+      "in_manuscript_sections": [
+        "02",
+        "04",
+        "06"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+          "location": "官方发布页标题、日期、功能说明",
+          "depth": "official_project"
+        }
+      ],
+      "notes": [
+        "官方题名为 Genie 4 is now available（2026-11-18），库内是概括性命名。标为产品发布，不冒充技术论文；未公开内部架构不能证明原生3D状态或多人共享后端。"
+      ],
+      "preview_action": "summary_corrected_in_vnext_only"
+    },
+    {
+      "id": "lv2024gpt4motion",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2311.12631v3",
+          "location": "元数据与摘要",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Blender物理脚本→结构条件→视频生成的离线前驱；2023预印本/2024会议不应误判为年份错误。"
+      ]
+    },
+    {
+      "id": "2607.27380",
+      "in_manuscript_sections": [
+        "02"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.27380v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "离线Blender时序草稿与视频编辑；适合渲染管线比较，不是在线行动响应世界。"
+      ],
+      "metadata_difference": {
+        "id": "2607.27380",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2607.27380v2",
+        "old": {
+          "title": "VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System",
+          "authors": [
+            "Haodong Li",
+            "Tianfei Ren",
+            "Xiaoxiao Ma",
+            "Chunmei Qing",
+            "Zhen Fang",
+            "Sipeng He",
+            "Ziyu Guo",
+            "Haoyu Wu",
+            "Juanxi Tian",
+            "Yihang Zou",
+            "Ruichuan An",
+            "Dongzhi Jiang",
+            "Boxue Yang",
+            "Ji Xie",
+            "Xu Huang",
+            "Wenhao Yan",
+            "Jialv Zou",
+            "Zhengrong Yue",
+            "Yaxin Luo",
+            "Xiaotong Li",
+            "Yuzhu Wang",
+            "Junyan Ye",
+            "Jinjing Zhao",
+            "Zehui Chen",
+            "Lin Chen",
+            "Renye Yan",
+            "Feng Zhao",
+            "Pheng-Ann Heng"
+          ],
+          "first_public_date": "2026-07-27"
+        },
+        "new": {
+          "title": "VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System",
+          "authors": [
+            "Haodong Li",
+            "Tianfei Ren",
+            "Xiaoxiao Ma",
+            "Chunmei Qing",
+            "Zhen Fang",
+            "Sipeng He",
+            "Ziyu Guo",
+            "Haoyu Wu",
+            "Juanxi Tian",
+            "Yihang Zou",
+            "Ruichuan An",
+            "Dongzhi Jiang",
+            "Boxue Yang",
+            "Ji Xie",
+            "Xu Huang",
+            "Wenhao Yan",
+            "Jialv Zou",
+            "Zhengrong Yue",
+            "Yaxin Luo",
+            "Xiaotong Li",
+            "Yuzhu Wang",
+            "Junyan Ye",
+            "Jinjing Zhao",
+            "Zehui Chen",
+            "Lin Chen",
+            "Renye Yan",
+            "Feng Zhao",
+            "Pheng-Ann Heng"
+          ],
+          "published": "2026-07-29T18:38:23Z"
+        }
+      }
+    },
+    {
+      "id": "2611.26595",
+      "in_manuscript_sections": [
+        "05",
+        "07"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.26595v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Coda-DaVinci 既有 proxy粒度/物理/提示的对照实验，也提出任务自适应多agent框架；不能仅介绍成分析论文。"
+      ],
+      "metadata_difference": {
+        "id": "2611.26595",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2611.26595v2",
+        "old": {
+          "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+          "authors": [
+            "Yiyan Ji",
+            "Qixun Wang",
+            "Yang Shi",
+            "Zhuoran Zhang",
+            "Yifan Xu",
+            "Tengfei Liu",
+            "Yuqi Tang",
+            "Xiaohan Zhang",
+            "Shujie Li",
+            "Jiafu Tang",
+            "Xuanyu Zhu",
+            "Xinyu Liu",
+            "Yan He",
+            "Yushuo Guan",
+            "Zihao Wang",
+            "Xianghua Ying",
+            "Shixuan Liu",
+            "Haotian Wang",
+            "Wenjing Yang",
+            "Zhaoxiang Zhang",
+            "Yuanxing Zhang",
+            "Pengfei Wan",
+            "Jiaheng Liu"
+          ],
+          "first_public_date": "2026-11-20"
+        },
+        "new": {
+          "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+          "authors": [
+            "Yiyan Ji",
+            "Qixun Wang",
+            "Yang Shi",
+            "Zhuoran Zhang",
+            "Yifan Xu",
+            "Tengfei Liu",
+            "Yuqi Tang",
+            "Xiaohan Zhang",
+            "Shujie Li",
+            "Jiafu Tang",
+            "Xuanyu Zhu",
+            "Xinyu Liu",
+            "Yan He",
+            "Yushuo Guan",
+            "Zihao Wang",
+            "Xianghua Ying",
+            "Shixuan Liu",
+            "Haotian Wang",
+            "Wenjing Yang",
+            "Zhaoxiang Zhang",
+            "Yuanxing Zhang",
+            "Pengfei Wan",
+            "Jiaheng Liu"
+          ],
+          "published": "2026-11-19T18:51:58Z"
+        }
+      },
+      "preview_action": "summary_corrected_in_vnext_only"
+    },
+    {
+      "id": "2601.14674",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.14674v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "视频重渲染与重建潜表示，作用为条件接口；作者与首发日期有差异，需版本锁定。"
+      ],
+      "metadata_difference": {
+        "id": "2601.14674",
+        "flags": [
+          "authors",
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2601.14674v2",
+        "old": {
+          "title": "LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models",
+          "authors": [
+            "Mingyang Xie",
+            "Naeemullah Khan",
+            "Tianyi Wang",
+            "Nitesh Dhingra",
+            "Seonghyeon Nam",
+            "Hongyi Yang",
+            "Zhuo Hui",
+            "Christopher A. Metzler",
+            "Andrea Vedaldi",
+            "Hamed Pirsiavash"
+          ],
+          "first_public_date": "2026-01-15"
+        },
+        "new": {
+          "title": "LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models",
+          "authors": [
+            "Mingyang Xie",
+            "Numair Khan",
+            "Tianfu Wang",
+            "Naina Dhingra",
+            "Seonghyeon Nam",
+            "Haitao Yang",
+            "Zhuo Hui",
+            "Christopher Metzler",
+            "Andrea Vedaldi",
+            "Hamed Pirsiavash",
+            "Lei Luo"
+          ],
+          "published": "2026-01-21T05:46:03Z"
+        }
+      }
+    },
+    {
+      "id": "2511.01266",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2511.01266v5",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ],
+      "metadata_difference": {
+        "id": "2511.01266",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2511.01266v5",
+        "old": {
+          "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+          "authors": [
+            "Joonghyuk Shin",
+            "Zhengqi Li",
+            "Richard Zhang",
+            "Jun-Yan Zhu",
+            "Jaesik Park",
+            "Eli Shechtman",
+            "Xun Huang"
+          ],
+          "first_public_date": "2026"
+        },
+        "new": {
+          "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+          "authors": [
+            "Joonghyuk Shin",
+            "Zhengqi Li",
+            "Richard Zhang",
+            "Jun-Yan Zhu",
+            "Jaesik Park",
+            "Eli Shechtman",
+            "Xun Huang"
+          ],
+          "published": "2025-11-03T06:37:53Z"
+        }
+      }
+    },
+    {
+      "id": "2409.18964",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2409.18964v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    },
+    {
+      "id": "2503.20746",
+      "in_manuscript_sections": [
+        "04",
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.20746v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "显式物理仿真＋传统可微/物理渲染参照；不应统一放入神经视频渲染器类型。"
+      ]
+    },
+    {
+      "id": "2503.03751",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.03751v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "几何缓存和新视角生成对照；缓存持久不等于规则执行或主动离屏动力学。"
+      ]
+    },
+    {
+      "id": "2412.02700",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2412.02700v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "轨迹条件视频生成接口；轨迹控制不能直接证明模型自身可计算状态转移。"
+      ],
+      "metadata_difference": {
+        "id": "2412.02700",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2412.02700v2",
+        "old": {
+          "title": "Motion Prompting: Controlling Video Generation with Motion Trajectories",
+          "authors": [
+            "Daniel Geng",
+            "Charles Herrmann",
+            "Junhwa Hur",
+            "Forrester Cole",
+            "Serena Zhang",
+            "Tobias Pfaff",
+            "Tatiana Lopez-Guevara",
+            "Carl Doersch",
+            "Yusuf Aytar",
+            "Michael Rubinstein",
+            "Chen Sun",
+            "Oliver Wang",
+            "Andrew Owens",
+            "Deqing Sun"
+          ],
+          "first_public_date": "2025"
+        },
+        "new": {
+          "title": "Motion Prompting: Controlling Video Generation with Motion Trajectories",
+          "authors": [
+            "Daniel Geng",
+            "Charles Herrmann",
+            "Junhwa Hur",
+            "Forrester Cole",
+            "Serena Zhang",
+            "Tobias Pfaff",
+            "Tatiana Lopez-Guevara",
+            "Carl Doersch",
+            "Yusuf Aytar",
+            "Michael Rubinstein",
+            "Chen Sun",
+            "Oliver Wang",
+            "Andrew Owens",
+            "Deqing Sun"
+          ],
+          "published": "2024-12-03T18:59:56Z"
+        }
+      }
+    },
+    {
+      "id": "2502.04299",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2502.04299v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "电影镜头与对象/相机控制工具，定位Sec5接口对照合理。"
+      ]
+    },
+    {
+      "id": "2502.08639",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2502.08639v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "3D包围盒/深度/相机条件组件，不是完整闭环交互世界。"
+      ]
+    },
+    {
+      "id": "2601.05138",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.05138v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "4D几何控制指定轨迹，不等同学习动力学或程序执行器。"
+      ]
+    },
+    {
+      "id": "2610.25276",
+      "in_manuscript_sections": [
+        "05"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.25276v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "源视频4D重建＋新轨迹重拍；作为渲染条件对照，不能称自主生成物理世界。"
+      ],
+      "metadata_difference": {
+        "id": "2610.25276",
+        "flags": [
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2610.25276v1",
+        "old": {
+          "title": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion",
+          "authors": [
+            "Yushi Lan",
+            "Zeren Jiang",
+            "Koichi Namekata",
+            "Xingang Pan",
+            "Chuanxia Zheng",
+            "Andrea Vedaldi"
+          ],
+          "first_public_date": "2026-10-22"
+        },
+        "new": {
+          "title": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion",
+          "authors": [
+            "Yushi Lan",
+            "Zeren Jiang",
+            "Koichi Namekata",
+            "Xingang Pan",
+            "Chuanxia Zheng",
+            "Andrea Vedaldi"
+          ],
+          "published": "2026-10-18T13:47:01Z"
+        }
+      }
+    },
+    {
+      "id": "2505.22976",
+      "in_manuscript_sections": [
+        "03",
+        "07"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2505.22976v4",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "重访场景图一致性基准；不能以重访图像一致推断离屏事件持续演化。"
+      ]
+    },
+    {
+      "id": "2411.06559",
+      "in_manuscript_sections": [
+        "04"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2411.06559v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "LLM文本状态预测与网页规划背景；与可执行世界程序区分。"
+      ]
+    },
+    {
+      "id": "2301.04104",
+      "in_manuscript_sections": [
+        "02",
+        "03"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2301.04104v2",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "有递归潜状态和动力学；现稿“端到端世界模型省略状态”的总论必须限制到特定纯视频模型。"
+      ]
+    },
+    {
+      "id": "2510.02387",
+      "in_manuscript_sections": [
+        "02"
+      ],
+      "identity_check": "metadata_differences",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2510.02387v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "术语消歧位置合适；应承认Python与agentic Docker两类轨迹，不仅Python解释器；作者/日期差异待修订。"
+      ],
+      "metadata_difference": {
+        "id": "2510.02387",
+        "flags": [
+          "authors",
+          "date"
+        ],
+        "current_version": "https://arxiv.org/abs/2510.02387v1",
+        "old": {
+          "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+          "authors": [
+            "Meta FAIR CodeGen Team"
+          ],
+          "first_public_date": "2025-10-02"
+        },
+        "new": {
+          "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+          "authors": [
+            " FAIR CodeGen team",
+            "Jade Copet",
+            "Quentin Carbonneaux",
+            "Gal Cohen",
+            "Jonas Gehring",
+            "Jacob Kahn",
+            "Jannik Kossen",
+            "Felix Kreuk",
+            "Emily McMilin",
+            "Michel Meyer",
+            "Yuxiang Wei",
+            "David Zhang",
+            "Kunhao Zheng",
+            "Jordi Armengol-Estapé",
+            "Pedram Bashiri",
+            "Maximilian Beck",
+            "Pierre Chambon",
+            "Abhishek Charnalia",
+            "Chris Cummins",
+            "Juliette Decugis",
+            "Zacharias V. Fisches",
+            "François Fleuret",
+            "Fabian Gloeckle",
+            "Alex Gu",
+            "Michael Hassid",
+            "Daniel Haziza",
+            "Badr Youbi Idrissi",
+            "Christian Keller",
+            "Rahul Kindi",
+            "Hugh Leather",
+            "Gallil Maimon",
+            "Aram Markosyan",
+            "Francisco Massa",
+            "Pierre-Emmanuel Mazaré",
+            "Vegard Mella",
+            "Naila Murray",
+            "Keyur Muzumdar",
+            "Peter O'Hearn",
+            "Matteo Pagliardini",
+            "Dmitrii Pedchenko",
+            "Tal Remez",
+            "Volker Seeker",
+            "Marco Selvi",
+            "Oren Sultan",
+            "Sida Wang",
+            "Luca Wehrstedt",
+            "Ori Yoran",
+            "Lingming Zhang",
+            "Taco Cohen",
+            "Yossi Adi",
+            "Gabriel Synnaeve"
+          ],
+          "published": "2025-09-30T21:47:10Z"
+        }
+      }
+    },
+    {
+      "id": "2406.06485",
+      "in_manuscript_sections": [
+        "04"
+      ],
+      "identity_check": "primary_metadata_consistent",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_at_abstract_level",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2406.06485v1",
+          "location": "arXiv Atom metadata and abstract retrieved 2026-12-01",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "现有简介的主要机制与一手摘要相符；详细能力和实验条件不由摘要确认。"
+      ]
+    }
+  ],
+  "depth_definitions": {
+    "abstract_excerpt_screened": "人工读过一手摘要中选出的机制句，与库内简介作范围初筛；不等于读完摘要。",
+    "abstract_reviewed": "人工读过完整一手摘要；没有默认核实正文实验。",
+    "targeted_fulltext_reviewed": "仅核查evidence列出的正文部分，非整篇精读或复现。",
+    "official_project_reviewed": "官方页面/README的指定部分，非同行评审论文。"
+  },
+  "counts": {
+    "records": 264,
+    "identity": {
+      "primary_source_matched": 10,
+      "primary_metadata_consistent": 232,
+      "metadata_differences": 22
+    },
+    "content": {
+      "abstract_reviewed": 81,
+      "targeted_fulltext_reviewed": 12,
+      "abstract_excerpt_screened": 165,
+      "official_project_reviewed": 6
+    }
+  },
+  "limitations": [
+    "本轮251条arXiv题录为API逐字段比对；13条非arXiv为官方来源人工核对，检查方式不同。",
+    "不把论文作者自报的实验结果视为独立复现；没有运行模型实验。",
+    "主库与TeX未改；新发现保存在审计证据与修订建议中。",
+    "Gemini辅助worker因401认证失败未产出，本报告未使用其结论。"
+  ]
+}

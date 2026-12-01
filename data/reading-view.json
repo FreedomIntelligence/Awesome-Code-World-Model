@@ -1,0 +1,3196 @@
+{
+  "schema_version": 1,
+  "status": "active",
+  "updated_on": "2026-12-01",
+  "description": "Contribution-based Sec 2–7 reading organization for the canonical bilingual READMEs. Bibliographic metadata stays in data/papers.json; manuscript citation locations are a separate read-only snapshot.",
+  "systems": [
+    {
+      "id": "2608.25927",
+      "label": "CWM",
+      "focus": "coding agent 如何通过可复用代码维护世界，并连接视频生成",
+      "acquisition": "扩展已有引擎与 proxy primitives；并非全部从零生成",
+      "state": "可执行状态与视觉状态分开表示",
+      "execution": "agent 处理高层决策，代码执行频繁的状态更新",
+      "rendering": "状态编译为粗 proxy 视频，并结合文本条件",
+      "feedback": "反馈改变哪些字段仍需专项核查",
+      "runtime": "代码、agent 和渲染的频率分离；端到端性能待专项比较",
+      "sections": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2608.25927v1",
+          "location": "§3.1、§4.1",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2609.10540",
+      "label": "PWM",
+      "focus": "3D 实体、非视觉属性和规则如何形成可执行的持久世界",
+      "acquisition": "视觉布局初始化，agent 将世界规格写成引擎可读程序",
+      "state": "3D OBB、实体属性、关系与规则",
+      "execution": "轻量引擎检查动作并提交规则后果",
+      "rendering": "投影控制信号，配合时序历史和几何对齐外观记忆",
+      "feedback": "渲染记忆更新与世界规则回写分开记录",
+      "runtime": "分块自回归渲染；实时性待专项比较",
+      "sections": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2609.10540v2",
+          "location": "§4.1–4.2、§4.4.2",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2610.26811",
+      "label": "State World Models",
+      "focus": "规则先确定后果，视觉反馈在兼容条件下影响后续状态",
+      "acquisition": "coding agent 编写类型化世界定义",
+      "state": "语义、空间事实与规则状态",
+      "execution": "运行时先执行规则，再进行视觉生成",
+      "rendering": "规则约束下的条件编译与冻结视频渲染器",
+      "feedback": "接受规则兼容的观察更新，不推翻已确定的规则结果",
+      "runtime": "规则与回写顺序已查；在线编辑和时延另行核查",
+      "sections": [
+        "02",
+        "03",
+        "04",
+        "06"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2610.26811v1",
+          "location": "摘要、附录 F.1；结合既有主库机制记录",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2610.01614",
+      "label": "Oneira",
+      "focus": "可执行状态表怎样吸收新观察到的实体",
+      "acquisition": "agent 规划交互并维护可扩展世界状态",
+      "state": "包含实体与属性的世界状态表",
+      "execution": "确定性表更新与视觉补全分工",
+      "rendering": "状态派生的粗视觉条件；完整接口留待 Sec 5",
+      "feedback": "注册新实体；移动对象在视野内静止后可重新注册",
+      "runtime": "本轮未核查端到端时延",
+      "sections": [
+        "03",
+        "04",
+        "06"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2610.01614v1",
+          "location": "§3.2、式 5–7",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2611.24869",
+      "label": "WorldRuler",
+      "focus": "可执行规则图与感知绑定怎样共同维护世界",
+      "acquisition": "将可配置规则组织为执行图；生成细节继续核查",
+      "state": "3D 规则图、实体状态与感知绑定",
+      "execution": "执行规则所规定的状态变化",
+      "rendering": "与规则图关联的视频生成；条件格式继续核查",
+      "feedback": "更新实例绑定和局部几何，区分规则结果与视觉证据",
+      "runtime": "保存恢复相关机制已定向阅读；时延待查",
+      "sections": [
+        "03",
+        "04",
+        "06"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2611.24869v2",
+          "location": "§3.2–3.3、§5.3",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2610.27999",
+      "label": "Matrix-Game 4.0",
+      "focus": "引擎、coding agent 与因果视频渲染怎样组成可玩系统",
+      "acquisition": "coding agent 修改已有游戏代码与场景",
+      "state": "引擎持有游戏实体、属性与交互规则",
+      "execution": "引擎确定动作后果，agent 改写玩法",
+      "rendering": "低模 proxy、动态语义条件与自回归视频",
+      "feedback": "已读流程为引擎到渲染；不据此推断感知回写能力",
+      "runtime": "交互性能需分别读取吞吐率与按键到显示延迟",
+      "sections": [
+        "02",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2610.27999v1",
+          "location": "§2、§5、§6.4",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "2611.25838",
+      "label": "ContextRenderer",
+      "focus": "动态世界条件与历史压缩",
+      "interface": "proxy 视频、文本、参考图和视觉历史",
+      "boundary": "上游引擎提供状态；该论文贡献主要在渲染端",
+      "sections": [
+        "05"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2611.25838v1",
+          "location": "§3.1–3.2",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2611.32445",
+      "label": "M2R",
+      "focus": "物体表面的持久外观记忆",
+      "interface": "粗 proxy 与对象坐标下的表面记忆",
+      "boundary": "外观持久性与动力学正确性需要分别评价",
+      "sections": [
+        "05"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32445v1",
+          "location": "v1 摘要、作者论文 §4",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "2609.21562",
+      "label": "GameLogicBench",
+      "target": "代码实现的游戏行为",
+      "question": "程序是否正确完成要求的游戏逻辑？",
+      "boundary": "任务解决率与 tick 断言通过率不是同一个指标",
+      "sections": [
+        "04",
+        "07"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2609.21562v2",
+          "location": "§4.1、§6",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2611.16217",
+      "label": "WorldDraft",
+      "target": "程序化轨迹到生成视频的保真度",
+      "question": "结构与运动是否保留，外观是否遵守目标？",
+      "boundary": "必须保留 proxy 粒度、模型和冲突外观等实验条件",
+      "sections": [
+        "05",
+        "07"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2611.16217v1",
+          "location": "§3.3–3.4、§5.2、表 1",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2606.20545",
+      "label": "WRBench",
+      "target": "视野外事件与持续状态",
+      "question": "改变可观察性后，世界演化是否保持一致？",
+      "boundary": "目前仅摘要核查，指标与协议需要阅读全文",
+      "sections": [
+        "03",
+        "07"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.20545",
+          "location": "摘要",
+          "depth": "abstract"
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "2402.12275",
+      "label": "WorldCoder",
+      "role": "程序化模型学习与规划",
+      "focus": "从交互学习 Python 转移与奖励模型",
+      "boundary": "综述可聚焦视觉世界，但该工作并不只包含二维网格任务",
+      "sections": [
+        "02",
+        "04"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2402.12275v3",
+          "location": "§2.1–2.2、AlfWorld 实验",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2505.10819",
+      "label": "PoE-World",
+      "role": "概率程序化模型",
+      "focus": "组合程序专家并学习权重",
+      "boundary": "程序化表示不等于确定性模型；这里使用结构化对象观测",
+      "sections": [
+        "02",
+        "04"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2505.10819v4",
+          "location": "§2、§3.1–3.2",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2611.07867",
+      "label": "PlayGen2",
+      "role": "显式状态的学习型动力学对照",
+      "focus": "学习型模型更新 3D 状态，另由神经渲染器生成观察",
+      "boundary": "局部处理区域外的对象被保留，但不持续模拟",
+      "sections": [
+        "02",
+        "03",
+        "04"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2611.07867v1",
+          "location": "§2.2、§3.1–3.2",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2608.15265",
+      "label": "VibeWorlding",
+      "role": "世界构建与编辑",
+      "focus": "通过资产和变换工具构建、修订 3D 场景",
+      "boundary": "建造回合与世界自身的仿真时间分开评价",
+      "sections": [
+        "02",
+        "07"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2608.15265v2",
+          "location": "§2.1–2.2",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    },
+    {
+      "id": "2602.09856",
+      "label": "Code2World",
+      "role": "GUI 世界预测",
+      "focus": "预测下一界面的 HTML，再由浏览器渲染",
+      "boundary": "代码作为观测表示，不自动证明存在持久规则执行器",
+      "sections": [
+        "02"
+      ],
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2602.09856v1",
+          "location": "§3、式 1",
+          "depth": "targeted_fulltext"
+        }
+      ]
+    }
+  ],
+  "reading_collections": [
+    {
+      "title": "程序、实体与规则",
+      "question": "世界状态如何变为可执行的动作后果？",
+      "ids": [
+        "2608.25927",
+        "2609.10540",
+        "2610.26811"
+      ]
+    },
+    {
+      "title": "感知注册与反馈权限",
+      "question": "观察能修改哪些状态，哪些规则仍然有效？",
+      "ids": [
+        "2610.01614",
+        "2611.24869",
+        "2610.26811"
+      ]
+    },
+    {
+      "title": "执行与交互渲染",
+      "question": "世界执行和视觉生成如何协调？",
+      "ids": [
+        "2610.27999",
+        "2611.25838",
+        "2611.32445"
+      ]
+    }
+  ],
+  "paper_sections": [
+    {
+      "id": "02",
+      "tex_file": "sections/02-foundations.tex",
+      "title_en": "Foundations and Paradigm Evolution",
+      "title_zh": "基础与范式演化",
+      "question_en": "How do end-to-end video models, Code WMs, and emerging decoupled components relate?",
+      "question_zh": "端到端视频、Code WM 与新型解耦组件如何联系？",
+      "subsections": [
+        {
+          "key": "2.1",
+          "title_en": "Problem Formulation, Behavioral Probes, and Scope",
+          "title_zh": "问题定义、行为探针与范围",
+          "focus_en": "Define state, transitions, observations, and inclusion boundaries.",
+          "focus_zh": "定义状态、转移、观测与纳入边界。",
+          "citation_keys": [
+            "cwm_2402_12275",
+            "cwm_2608_14490",
+            "cwm_2608_25927",
+            "cwm_2610_26811",
+            "cwm_2610_28630",
+            "ha2018worldmodels",
+            "hou2026worlddraft",
+            "huang2026edenlive",
+            "hunyuan2025world",
+            "li2026pixelstostates",
+            "li2026videococo",
+            "lu2026neuralsrender",
+            "meta2025cwmllm",
+            "worldlabs2025marble",
+            "zheng2026code2world"
+          ],
+          "ids": [
+            "1803.10122",
+            "2402.12275",
+            "2507.21809",
+            "2510.02387",
+            "2602.09856",
+            "2607.14076",
+            "2607.27380",
+            "2608.14490",
+            "2608.25927",
+            "2610.26811",
+            "2610.28630",
+            "2610.29200",
+            "2611.16217",
+            "edenlive",
+            "marble"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "2.2",
+          "title_en": "From End-to-End Video Models to Code World Models and Beyond",
+          "title_zh": "从端到端视频到 Code WM 及后续方向",
+          "focus_en": "Stage 1 supplies context; Stage 2 Code WMs are the focus; Stage 3 describes a target design and maturing components.",
+          "focus_zh": "Stage 1 提供背景，Stage 2 Code WM 是重点，Stage 3 描述目标架构与逐渐成熟的组件。",
+          "citation_keys": [
+            "bruce2024genie",
+            "cai2026mass",
+            "cwm_2608_25927",
+            "cwm_2609_10540",
+            "cwm_2609_21562",
+            "cwm_2609_25652",
+            "cwm_2609_26458",
+            "cwm_2609_34221",
+            "cwm_2610_01614",
+            "cwm_2610_21283",
+            "cwm_2610_26811",
+            "cwm_2610_27999",
+            "cwm_2610_36371",
+            "deepmind2026genie4",
+            "gao2026lingbotworld",
+            "garcin2026persist",
+            "hafner2023dreamerv3",
+            "he2026gamewm",
+            "hou2026worlddraft",
+            "huang2026edenlive",
+            "huang2026prio",
+            "hunyuan2025world",
+            "jeong2026unistate",
+            "kang2026swam",
+            "ku2026worldediting",
+            "li2026wmmllm",
+            "lin2026memorenderer",
+            "lu2026neuralsrender",
+            "meng2026marionette",
+            "murphy2026inc",
+            "odyssey2026odyssey2",
+            "valevski2024gamengen",
+            "wang2026contextrenderer",
+            "wang2026cwm2",
+            "wang2026lsmworld",
+            "worldlabs2025marble",
+            "xiong2026actworld",
+            "zhai2026worldruler",
+            "zhang2026aeon",
+            "zhang2026playgen2",
+            "zhao2025spatia"
+          ],
+          "ids": [
+            "2301.04104",
+            "2402.15391",
+            "2408.14837",
+            "2507.21809",
+            "2512.15716",
+            "2603.03482",
+            "2606.09828",
+            "2606.17730",
+            "2607.07534",
+            "2608.06257",
+            "2608.14530",
+            "2608.25927",
+            "2609.10540",
+            "2609.21562",
+            "2609.25652",
+            "2609.26458",
+            "2609.34221",
+            "2610.01614",
+            "2610.02331",
+            "2610.21283",
+            "2610.25414",
+            "2610.26811",
+            "2610.27999",
+            "2610.28631",
+            "2610.29200",
+            "2610.36371",
+            "2611.07867",
+            "2611.16217",
+            "2611.19247",
+            "2611.22925",
+            "2611.24193",
+            "2611.24869",
+            "2611.25500",
+            "2611.25838",
+            "2611.30042",
+            "2611.32811",
+            "2611.37359",
+            "deepmind2026genie4",
+            "edenlive",
+            "marble",
+            "odyssey2"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "2.3",
+          "title_en": "Two-Timescale Engine Formulation",
+          "title_zh": "双时间尺度引擎形式化",
+          "focus_en": "Separate fast state execution and rendering from slower semantic edits.",
+          "focus_zh": "区分快速状态执行与渲染，以及较慢的语义编辑。",
+          "citation_keys": [],
+          "ids": [],
+          "pending_keys": []
+        }
+      ],
+      "citation_keys": [
+        "bruce2024genie",
+        "cai2026mass",
+        "cwm_2402_12275",
+        "cwm_2608_14490",
+        "cwm_2608_25927",
+        "cwm_2609_10540",
+        "cwm_2609_21562",
+        "cwm_2609_25652",
+        "cwm_2609_26458",
+        "cwm_2609_34221",
+        "cwm_2610_01614",
+        "cwm_2610_21283",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_28630",
+        "cwm_2610_36371",
+        "deepmind2026genie4",
+        "gao2026lingbotworld",
+        "garcin2026persist",
+        "ha2018worldmodels",
+        "hafner2023dreamerv3",
+        "he2026gamewm",
+        "hou2026worlddraft",
+        "huang2026edenlive",
+        "huang2026prio",
+        "hunyuan2025world",
+        "jeong2026unistate",
+        "kang2026swam",
+        "ku2026worldediting",
+        "li2026pixelstostates",
+        "li2026videococo",
+        "li2026wmmllm",
+        "lin2026memorenderer",
+        "lu2026neuralsrender",
+        "meng2026marionette",
+        "meta2025cwmllm",
+        "murphy2026inc",
+        "odyssey2026odyssey2",
+        "valevski2024gamengen",
+        "wang2026contextrenderer",
+        "wang2026cwm2",
+        "wang2026lsmworld",
+        "worldlabs2025marble",
+        "xiong2026actworld",
+        "zhai2026worldruler",
+        "zhang2026aeon",
+        "zhang2026playgen2",
+        "zhao2025spatia",
+        "zheng2026code2world"
+      ],
+      "ids": [
+        "1803.10122",
+        "2301.04104",
+        "2402.12275",
+        "2402.15391",
+        "2408.14837",
+        "2507.21809",
+        "2510.02387",
+        "2512.15716",
+        "2602.09856",
+        "2603.03482",
+        "2606.09828",
+        "2606.17730",
+        "2607.07534",
+        "2607.14076",
+        "2607.27380",
+        "2608.06257",
+        "2608.14490",
+        "2608.14530",
+        "2608.25927",
+        "2609.10540",
+        "2609.21562",
+        "2609.25652",
+        "2609.26458",
+        "2609.34221",
+        "2610.01614",
+        "2610.02331",
+        "2610.21283",
+        "2610.25414",
+        "2610.26811",
+        "2610.27999",
+        "2610.28630",
+        "2610.28631",
+        "2610.29200",
+        "2610.36371",
+        "2611.07867",
+        "2611.16217",
+        "2611.19247",
+        "2611.22925",
+        "2611.24193",
+        "2611.24869",
+        "2611.25500",
+        "2611.25838",
+        "2611.30042",
+        "2611.32811",
+        "2611.37359",
+        "deepmind2026genie4",
+        "edenlive",
+        "marble",
+        "odyssey2"
+      ],
+      "pending_keys": [],
+      "intro_citation_keys": []
+    },
+    {
+      "id": "03",
+      "tex_file": "sections/03-paradigms.tex",
+      "title_en": "World State Substrates",
+      "title_zh": "世界状态载体",
+      "question_en": "What persists beyond the current frame, and at what granularity?",
+      "question_zh": "哪些事实跨帧持久存在，以什么粒度存储？",
+      "subsections": [
+        {
+          "key": "3.1",
+          "title_en": "Symbolic Tables, Bounding Boxes, and Whitebox Proxies",
+          "title_zh": "符号表、包围盒与白模代理",
+          "focus_en": "Compare Code WM ledgers, entity boxes, executable scenes, and the limitations of frame history.",
+          "focus_zh": "比较 Code WM 的状态表、实体包围盒和可执行场景，并以帧历史作为对照。",
+          "citation_keys": [
+            "cwm_2512_23676",
+            "cwm_2608_25927",
+            "cwm_2609_10540",
+            "cwm_2609_26458",
+            "cwm_2609_34221",
+            "cwm_2610_01614",
+            "cwm_2610_12374",
+            "cwm_2610_21283",
+            "cwm_2610_26811",
+            "cwm_2610_27999",
+            "cwm_2610_36371",
+            "gao2026lingbotworld",
+            "hafner2023dreamerv3",
+            "li2026cocodeworld",
+            "valevski2024gamengen",
+            "wang2026cwm2",
+            "xiao2025worldmem",
+            "xiong2026actworld",
+            "zhai2026worldruler"
+          ],
+          "ids": [
+            "2301.04104",
+            "2408.14837",
+            "2504.12369",
+            "2512.23676",
+            "2606.17730",
+            "2607.07534",
+            "2608.25927",
+            "2609.10540",
+            "2609.26458",
+            "2609.34221",
+            "2610.01614",
+            "2610.12374",
+            "2610.21283",
+            "2610.26811",
+            "2610.27999",
+            "2610.36371",
+            "2611.15602",
+            "2611.22925",
+            "2611.24869"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "3.2",
+          "title_en": "Native 3D, 4D, and Multimodal Spatial Representations",
+          "title_zh": "原生 3D、4D 与多模态空间表示",
+          "focus_en": "Compare explicit spatial representations and memory with programmatic proxies.",
+          "focus_zh": "将显式空间表示和记忆与程序化代理进行比较。",
+          "citation_keys": [
+            "cai2026mass",
+            "garcin2026persist",
+            "huang2026edenlive",
+            "huang2026prio",
+            "hunyuan2025world",
+            "jeong2026unistate",
+            "li2026wmmllm",
+            "lin2026memorenderer",
+            "meng2026marionette",
+            "murphy2026inc",
+            "wang2026lsmworld",
+            "worldlabs2025marble",
+            "zhang2026aeon",
+            "zhang2026playgen2",
+            "zhao2025spatia"
+          ],
+          "ids": [
+            "2507.21809",
+            "2512.15716",
+            "2603.03482",
+            "2606.09828",
+            "2608.06257",
+            "2608.14530",
+            "2610.25414",
+            "2610.28631",
+            "2611.07867",
+            "2611.24193",
+            "2611.25500",
+            "2611.32811",
+            "2611.37359",
+            "edenlive",
+            "marble"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "3.3",
+          "title_en": "Commitment Granularity and Off-Screen Persistence",
+          "title_zh": "状态承诺粒度与视野外持久性",
+          "focus_en": "Distinguish stored facts, appearance caches, off-screen retention, and continued simulation.",
+          "focus_zh": "区分状态事实、外观缓存、视野外保留和持续仿真。",
+          "citation_keys": [
+            "cwm_2512_23676",
+            "cwm_2608_25927",
+            "cwm_2608_30692",
+            "cwm_2609_10540",
+            "cwm_2609_34221",
+            "cwm_2610_01614",
+            "cwm_2610_23542",
+            "cwm_2610_26811",
+            "cwm_2610_27999",
+            "cwm_2610_36371",
+            "cwm_2611_19822",
+            "garcin2026persist",
+            "jeong2026unistate",
+            "kang2026swam",
+            "li2026wmmllm",
+            "lian2025loopnav",
+            "lin2026memorenderer",
+            "lu2026wrbench",
+            "wang2026lsmworld",
+            "xiao2025worldmem",
+            "zhai2026worldruler",
+            "zhang2026playgen2",
+            "zhao2025spatia"
+          ],
+          "ids": [
+            "2504.12369",
+            "2505.22976",
+            "2512.15716",
+            "2512.23676",
+            "2603.03482",
+            "2606.09828",
+            "2606.20545",
+            "2608.25927",
+            "2608.30692",
+            "2609.10540",
+            "2609.34221",
+            "2610.01614",
+            "2610.23542",
+            "2610.25414",
+            "2610.26811",
+            "2610.27999",
+            "2610.36371",
+            "2611.07867",
+            "2611.19822",
+            "2611.24193",
+            "2611.24869",
+            "2611.30042",
+            "2611.37359"
+          ],
+          "pending_keys": []
+        }
+      ],
+      "citation_keys": [
+        "cai2026mass",
+        "cwm_2512_23676",
+        "cwm_2608_25927",
+        "cwm_2608_30692",
+        "cwm_2609_10540",
+        "cwm_2609_26458",
+        "cwm_2609_34221",
+        "cwm_2610_01614",
+        "cwm_2610_12374",
+        "cwm_2610_21283",
+        "cwm_2610_23542",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_36371",
+        "cwm_2611_19822",
+        "gao2026lingbotworld",
+        "garcin2026persist",
+        "hafner2023dreamerv3",
+        "huang2026edenlive",
+        "huang2026prio",
+        "hunyuan2025world",
+        "jeong2026unistate",
+        "kang2026swam",
+        "li2026cocodeworld",
+        "li2026wmmllm",
+        "lian2025loopnav",
+        "lin2026memorenderer",
+        "lu2026wrbench",
+        "meng2026marionette",
+        "murphy2026inc",
+        "valevski2024gamengen",
+        "wang2026cwm2",
+        "wang2026lsmworld",
+        "worldlabs2025marble",
+        "xiao2025worldmem",
+        "xiong2026actworld",
+        "zhai2026worldruler",
+        "zhang2026aeon",
+        "zhang2026playgen2",
+        "zhao2025spatia"
+      ],
+      "ids": [
+        "2301.04104",
+        "2408.14837",
+        "2504.12369",
+        "2505.22976",
+        "2507.21809",
+        "2512.15716",
+        "2512.23676",
+        "2603.03482",
+        "2606.09828",
+        "2606.17730",
+        "2606.20545",
+        "2607.07534",
+        "2608.06257",
+        "2608.14530",
+        "2608.25927",
+        "2608.30692",
+        "2609.10540",
+        "2609.26458",
+        "2609.34221",
+        "2610.01614",
+        "2610.12374",
+        "2610.21283",
+        "2610.23542",
+        "2610.25414",
+        "2610.26811",
+        "2610.27999",
+        "2610.28631",
+        "2610.36371",
+        "2611.07867",
+        "2611.15602",
+        "2611.19822",
+        "2611.22925",
+        "2611.24193",
+        "2611.24869",
+        "2611.25500",
+        "2611.30042",
+        "2611.32811",
+        "2611.37359",
+        "edenlive",
+        "marble"
+      ],
+      "pending_keys": [],
+      "intro_citation_keys": []
+    },
+    {
+      "id": "04",
+      "tex_file": "sections/04-representation-execution.tex",
+      "title_en": "World Dynamics and Control",
+      "title_zh": "世界动力学与控制",
+      "question_en": "Who computes action consequences, and which state is authoritative?",
+      "question_zh": "谁计算动作后果，冲突时采用哪个状态？",
+      "subsections": [
+        {
+          "key": "4.1",
+          "title_en": "Programmatic and Engine Execution in Code World Models",
+          "title_zh": "Code WM 中的程序与引擎执行",
+          "focus_en": "Compare code acquisition, engine reuse, rule execution, and the division between agents and runtimes.",
+          "focus_zh": "比较代码获取、已有引擎复用、规则执行，以及 agent 与运行时的分工。",
+          "citation_keys": [
+            "chen2025physgen3d",
+            "cwm_2512_23676",
+            "cwm_2608_25927",
+            "cwm_2609_10540",
+            "cwm_2609_21562",
+            "cwm_2610_01614",
+            "cwm_2610_12374",
+            "cwm_2610_21283",
+            "cwm_2610_26811",
+            "cwm_2610_27999",
+            "cwm_2610_36371",
+            "gu2024webdreamer",
+            "hao2023rap",
+            "he2026gamewm",
+            "wang2024bytesized",
+            "wang2026cwm2",
+            "zhai2026worldruler"
+          ],
+          "ids": [
+            "2305.14992",
+            "2406.06485",
+            "2411.06559",
+            "2503.20746",
+            "2512.23676",
+            "2608.25927",
+            "2609.10540",
+            "2609.21562",
+            "2610.01614",
+            "2610.12374",
+            "2610.21283",
+            "2610.26811",
+            "2610.27999",
+            "2610.36371",
+            "2611.19247",
+            "2611.22925",
+            "2611.24869"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "4.2",
+          "title_en": "Learned 3D and 4D Physical Dynamics",
+          "title_zh": "学习型 3D 与 4D 物理动力学",
+          "focus_en": "Use learned spatial transitions as a mechanism comparison to executable programs.",
+          "focus_zh": "以学习型空间转移对照可执行程序的机制与边界。",
+          "citation_keys": [
+            "bardhan2026depthworld",
+            "cai2026mass",
+            "cwm_2607_26754",
+            "garcin2026persist",
+            "huang2026prio",
+            "kang2026swam",
+            "meng2026marionette",
+            "po2026multigen",
+            "zhang2026aeon",
+            "zhang2026playgen2"
+          ],
+          "ids": [
+            "2603.03482",
+            "2603.06679",
+            "2607.26754",
+            "2608.06257",
+            "2608.14530",
+            "2610.08780",
+            "2610.28631",
+            "2611.07867",
+            "2611.25500",
+            "2611.30042"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "4.3",
+          "title_en": "MLLM Controllers and Hierarchical Control",
+          "title_zh": "MLLM 控制器与分层控制",
+          "focus_en": "Separate semantic instruction handling from per-step state updates.",
+          "focus_zh": "区分语义指令处理与逐步状态更新。",
+          "citation_keys": [
+            "deepmind2026genie4",
+            "huang2026edenlive",
+            "li2026wmmllm",
+            "odyssey2026odyssey2"
+          ],
+          "ids": [
+            "2611.24193",
+            "deepmind2026genie4",
+            "edenlive",
+            "odyssey2"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "4.4",
+          "title_en": "Authoritative State Ownership",
+          "title_zh": "权威状态的决定权",
+          "focus_en": "Trace conflict resolution when executable state and generated observations disagree.",
+          "focus_zh": "追踪可执行状态与生成观察不一致时的处理规则。",
+          "citation_keys": [
+            "cai2026mass",
+            "cwm_2607_26754",
+            "cwm_2609_10540",
+            "cwm_2609_25652",
+            "cwm_2610_01614",
+            "cwm_2610_27999",
+            "cwm_2610_36371",
+            "garcin2026persist",
+            "he2026gamewm",
+            "jeong2026unistate",
+            "li2026wmmllm",
+            "po2026multigen",
+            "wang2026cwm2",
+            "zhai2026worldruler",
+            "zhang2026playgen2"
+          ],
+          "ids": [
+            "2603.03482",
+            "2603.06679",
+            "2607.26754",
+            "2608.06257",
+            "2609.10540",
+            "2609.25652",
+            "2610.01614",
+            "2610.25414",
+            "2610.27999",
+            "2610.36371",
+            "2611.07867",
+            "2611.19247",
+            "2611.22925",
+            "2611.24193",
+            "2611.24869"
+          ],
+          "pending_keys": []
+        }
+      ],
+      "citation_keys": [
+        "bardhan2026depthworld",
+        "cai2026mass",
+        "chen2025physgen3d",
+        "cwm_2512_23676",
+        "cwm_2607_26754",
+        "cwm_2608_25927",
+        "cwm_2609_10540",
+        "cwm_2609_21562",
+        "cwm_2609_25652",
+        "cwm_2610_01614",
+        "cwm_2610_12374",
+        "cwm_2610_21283",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_36371",
+        "deepmind2026genie4",
+        "garcin2026persist",
+        "gu2024webdreamer",
+        "hao2023rap",
+        "he2026gamewm",
+        "huang2026edenlive",
+        "huang2026prio",
+        "jeong2026unistate",
+        "kang2026swam",
+        "li2026wmmllm",
+        "meng2026marionette",
+        "odyssey2026odyssey2",
+        "po2026multigen",
+        "wang2024bytesized",
+        "wang2026cwm2",
+        "zhai2026worldruler",
+        "zhang2026aeon",
+        "zhang2026playgen2"
+      ],
+      "ids": [
+        "2305.14992",
+        "2406.06485",
+        "2411.06559",
+        "2503.20746",
+        "2512.23676",
+        "2603.03482",
+        "2603.06679",
+        "2607.26754",
+        "2608.06257",
+        "2608.14530",
+        "2608.25927",
+        "2609.10540",
+        "2609.21562",
+        "2609.25652",
+        "2610.01614",
+        "2610.08780",
+        "2610.12374",
+        "2610.21283",
+        "2610.25414",
+        "2610.26811",
+        "2610.27999",
+        "2610.28631",
+        "2610.36371",
+        "2611.07867",
+        "2611.19247",
+        "2611.22925",
+        "2611.24193",
+        "2611.24869",
+        "2611.25500",
+        "2611.30042",
+        "deepmind2026genie4",
+        "edenlive",
+        "odyssey2"
+      ],
+      "pending_keys": [],
+      "intro_citation_keys": []
+    },
+    {
+      "id": "05",
+      "tex_file": "sections/05-observation.tex",
+      "title_en": "Generative Neural Rendering",
+      "title_zh": "生成式神经渲染",
+      "question_en": "How does world state constrain appearance over time?",
+      "question_zh": "世界状态如何约束持续生成的外观？",
+      "subsections": [
+        {
+          "key": "5.1",
+          "title_en": "Conditioning Interfaces and Geometric Memory",
+          "title_zh": "条件接口与几何记忆",
+          "focus_en": "Compare projected proxies, geometric signals, references, and coordinate-indexed appearance memory.",
+          "focus_zh": "比较投影 proxy、几何信号、参考图及坐标索引的外观记忆。",
+          "citation_keys": [
+            "cai2026mass",
+            "cwm_2608_25927",
+            "cwm_2608_27168",
+            "cwm_2609_10540",
+            "cwm_2609_25652",
+            "cwm_2610_01614",
+            "cwm_2610_27999",
+            "cwm_2610_28630",
+            "cwm_2610_36371",
+            "garcin2026persist",
+            "he2026gamewm",
+            "huang2026edenlive",
+            "lan2026holo4d",
+            "li2026cocodeworld",
+            "lin2026memorenderer",
+            "lu2026neuralsrender",
+            "meng2026marionette",
+            "ren2025gen3c",
+            "wang2025cinemaster",
+            "wang2026contextrenderer",
+            "wang2026cwm2",
+            "xie2026lavr",
+            "xing2025motioncanvas",
+            "zhang2026aeon",
+            "zhang2026playgen2",
+            "zhao2025spatia",
+            "zheng2026versecrafter"
+          ],
+          "ids": [
+            "2502.04299",
+            "2502.08639",
+            "2503.03751",
+            "2512.15716",
+            "2601.05138",
+            "2601.14674",
+            "2603.03482",
+            "2608.06257",
+            "2608.14530",
+            "2608.25927",
+            "2608.27168",
+            "2609.10540",
+            "2609.25652",
+            "2610.01614",
+            "2610.25276",
+            "2610.27999",
+            "2610.28630",
+            "2610.28631",
+            "2610.29200",
+            "2610.36371",
+            "2611.07867",
+            "2611.15602",
+            "2611.19247",
+            "2611.22925",
+            "2611.25838",
+            "2611.37359",
+            "edenlive"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "5.2",
+          "title_en": "Sim-to-Real Training and Real-Time Streaming",
+          "title_zh": "Sim-to-Real 训练与实时流式生成",
+          "focus_en": "Compare data pairing, adaptation, causal sampling, latency, and memory budgets.",
+          "focus_zh": "比较数据配对、适配、因果采样、时延与记忆预算。",
+          "citation_keys": [
+            "cai2026mass",
+            "chen2025physgen3d",
+            "cwm_2608_27168",
+            "cwm_2610_27999",
+            "cwm_2610_28630",
+            "geng2025motionprompting",
+            "hou2026worlddraft",
+            "huang2025selfforcing",
+            "huang2026edenlive",
+            "lin2026memorenderer",
+            "lu2026neuralsrender",
+            "lu2026streamrenderh3",
+            "lv2024gpt4motion",
+            "shin2026motionstream",
+            "wang2026cwm2",
+            "xiao2025worldmem",
+            "zhang2025framepack",
+            "zhang2026playgen2",
+            "zhang2026zing"
+          ],
+          "ids": [
+            "2412.02700",
+            "2503.20746",
+            "2504.12369",
+            "2504.12626",
+            "2506.08009",
+            "2511.01266",
+            "2608.06257",
+            "2608.27168",
+            "2610.27999",
+            "2610.28630",
+            "2610.29200",
+            "2611.07867",
+            "2611.16217",
+            "2611.22925",
+            "2611.27336",
+            "2611.37359",
+            "edenlive",
+            "lv2024gpt4motion",
+            "streamrender_h3"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "5.3",
+          "title_en": "Proxy Leakage and Cross-Proxy Invariance",
+          "title_zh": "Proxy 泄漏与跨 Proxy 不变性",
+          "focus_en": "Separate structure and motion adherence from unwanted proxy appearance transfer.",
+          "focus_zh": "区分结构与运动遵循，以及不期望的 proxy 外观迁移。",
+          "citation_keys": [
+            "cwm_2609_10540",
+            "cwm_2610_02205",
+            "he2026gamewm",
+            "hou2026worlddraft",
+            "ji2026codadavinci",
+            "lin2026memorenderer",
+            "liu2024physgen",
+            "lu2026neuralsrender",
+            "wang2026contextrenderer",
+            "wang2026cwm2",
+            "xie2026lavr"
+          ],
+          "ids": [
+            "2409.18964",
+            "2601.14674",
+            "2609.10540",
+            "2610.02205",
+            "2610.29200",
+            "2611.16217",
+            "2611.19247",
+            "2611.22925",
+            "2611.25838",
+            "2611.26595",
+            "2611.37359"
+          ],
+          "pending_keys": []
+        }
+      ],
+      "citation_keys": [
+        "cai2026mass",
+        "chen2025physgen3d",
+        "cwm_2608_25927",
+        "cwm_2608_27168",
+        "cwm_2609_10540",
+        "cwm_2609_25652",
+        "cwm_2610_01614",
+        "cwm_2610_02205",
+        "cwm_2610_27999",
+        "cwm_2610_28630",
+        "cwm_2610_36371",
+        "garcin2026persist",
+        "geng2025motionprompting",
+        "he2026gamewm",
+        "hou2026worlddraft",
+        "huang2025selfforcing",
+        "huang2026edenlive",
+        "ji2026codadavinci",
+        "lan2026holo4d",
+        "li2026cocodeworld",
+        "lin2026memorenderer",
+        "liu2024physgen",
+        "lu2026neuralsrender",
+        "lu2026streamrenderh3",
+        "lv2024gpt4motion",
+        "meng2026marionette",
+        "ren2025gen3c",
+        "shin2026motionstream",
+        "wang2025cinemaster",
+        "wang2026contextrenderer",
+        "wang2026cwm2",
+        "xiao2025worldmem",
+        "xie2026lavr",
+        "xing2025motioncanvas",
+        "zhang2025framepack",
+        "zhang2026aeon",
+        "zhang2026playgen2",
+        "zhang2026zing",
+        "zhao2025spatia",
+        "zheng2026versecrafter"
+      ],
+      "ids": [
+        "2409.18964",
+        "2412.02700",
+        "2502.04299",
+        "2502.08639",
+        "2503.03751",
+        "2503.20746",
+        "2504.12369",
+        "2504.12626",
+        "2506.08009",
+        "2511.01266",
+        "2512.15716",
+        "2601.05138",
+        "2601.14674",
+        "2603.03482",
+        "2608.06257",
+        "2608.14530",
+        "2608.25927",
+        "2608.27168",
+        "2609.10540",
+        "2609.25652",
+        "2610.01614",
+        "2610.02205",
+        "2610.25276",
+        "2610.27999",
+        "2610.28630",
+        "2610.28631",
+        "2610.29200",
+        "2610.36371",
+        "2611.07867",
+        "2611.15602",
+        "2611.16217",
+        "2611.19247",
+        "2611.22925",
+        "2611.25838",
+        "2611.26595",
+        "2611.27336",
+        "2611.37359",
+        "edenlive",
+        "lv2024gpt4motion",
+        "streamrender_h3"
+      ],
+      "pending_keys": [],
+      "intro_citation_keys": []
+    },
+    {
+      "id": "06",
+      "tex_file": "sections/06-update-learning.tex",
+      "title_en": "Closing the Loop",
+      "title_zh": "闭环",
+      "question_en": "What can observations and live edits change in a running world?",
+      "question_zh": "观察与在线编辑可以改变运行中世界的哪些部分？",
+      "subsections": [
+        {
+          "key": "6.1",
+          "title_en": "Observation Feedback and Writeback Gating",
+          "title_zh": "观测反馈与回写门控",
+          "focus_en": "Separate visual history, appearance memory, state writeback, and action-mediated feedback.",
+          "focus_zh": "分别比较视觉历史、外观记忆、状态回写与经由动作产生的反馈。",
+          "citation_keys": [
+            "cwm_2609_25652",
+            "cwm_2609_26458",
+            "cwm_2610_01614",
+            "cwm_2610_12374",
+            "cwm_2610_20571",
+            "cwm_2610_21283",
+            "cwm_2610_26811",
+            "cwm_2610_27999",
+            "cwm_2610_36371",
+            "jeong2026unistate",
+            "li2026wmmllm",
+            "lin2026memorenderer",
+            "wang2026cwm2",
+            "zhai2026worldruler",
+            "zhang2026zing"
+          ],
+          "ids": [
+            "2609.25652",
+            "2609.26458",
+            "2610.01614",
+            "2610.12374",
+            "2610.20571",
+            "2610.21283",
+            "2610.25414",
+            "2610.26811",
+            "2610.27999",
+            "2610.36371",
+            "2611.22925",
+            "2611.24193",
+            "2611.24869",
+            "2611.27336",
+            "2611.37359"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "6.2",
+          "title_en": "World Editing and Save-Load Consistency",
+          "title_zh": "世界编辑与存取档一致性",
+          "focus_en": "Compare edit scope, preservation of unaffected state, and serialization.",
+          "focus_zh": "比较编辑范围、未受影响状态的保留和序列化。",
+          "citation_keys": [
+            "cwm_2610_01614",
+            "ku2026worldediting",
+            "li2026wmmllm",
+            "murphy2026inc",
+            "zhai2026worldruler",
+            "zhang2026playgen2"
+          ],
+          "ids": [
+            "2610.01614",
+            "2610.02331",
+            "2611.07867",
+            "2611.24193",
+            "2611.24869",
+            "2611.32811"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "6.3",
+          "title_en": "Live Steering and Two-Timescale Execution",
+          "title_zh": "实时操控与双时间尺度执行",
+          "focus_en": "Compare continuous execution with staged, validated semantic or rule edits.",
+          "focus_zh": "比较持续执行与分阶段检查、提交的语义或规则编辑。",
+          "citation_keys": [
+            "cwm_2609_25652",
+            "cwm_2610_01614",
+            "cwm_2610_21283",
+            "cwm_2610_27999",
+            "deepmind2026genie4",
+            "huang2026edenlive",
+            "jeong2026unistate",
+            "li2026wmmllm",
+            "murphy2026inc",
+            "odyssey2026odyssey2",
+            "zhai2026worldruler",
+            "zhang2026playgen2"
+          ],
+          "ids": [
+            "2609.25652",
+            "2610.01614",
+            "2610.21283",
+            "2610.25414",
+            "2610.27999",
+            "2611.07867",
+            "2611.24193",
+            "2611.24869",
+            "2611.32811",
+            "deepmind2026genie4",
+            "edenlive",
+            "odyssey2"
+          ],
+          "pending_keys": []
+        }
+      ],
+      "citation_keys": [
+        "cwm_2609_25652",
+        "cwm_2609_26458",
+        "cwm_2610_01614",
+        "cwm_2610_12374",
+        "cwm_2610_20571",
+        "cwm_2610_21283",
+        "cwm_2610_26811",
+        "cwm_2610_27999",
+        "cwm_2610_36371",
+        "deepmind2026genie4",
+        "huang2026edenlive",
+        "jeong2026unistate",
+        "ku2026worldediting",
+        "li2026wmmllm",
+        "lin2026memorenderer",
+        "murphy2026inc",
+        "odyssey2026odyssey2",
+        "wang2026cwm2",
+        "zhai2026worldruler",
+        "zhang2026playgen2",
+        "zhang2026zing"
+      ],
+      "ids": [
+        "2609.25652",
+        "2609.26458",
+        "2610.01614",
+        "2610.02331",
+        "2610.12374",
+        "2610.20571",
+        "2610.21283",
+        "2610.25414",
+        "2610.26811",
+        "2610.27999",
+        "2610.36371",
+        "2611.07867",
+        "2611.22925",
+        "2611.24193",
+        "2611.24869",
+        "2611.27336",
+        "2611.32811",
+        "2611.37359",
+        "deepmind2026genie4",
+        "edenlive",
+        "odyssey2"
+      ],
+      "pending_keys": [],
+      "intro_citation_keys": []
+    },
+    {
+      "id": "07",
+      "tex_file": "sections/07-evaluation.tex",
+      "title_en": "Evaluation and Benchmarks",
+      "title_zh": "评测与基准",
+      "question_en": "Which layer does a benchmark test, under what conditions?",
+      "question_zh": "基准测试哪个环节，使用什么条件和指标？",
+      "subsections": [
+        {
+          "key": "7.1",
+          "title_en": "Functional Evaluation Hierarchy",
+          "title_zh": "功能评测体系",
+          "focus_en": "Use the manuscript’s current B1–B4 definitions, with target-specific metrics and protocols.",
+          "focus_zh": "采用现稿 B1–B4 定义，分别记录对象、指标和实验协议。",
+          "tiers": [
+            {
+              "key": "B1",
+              "title_en": "Executable 3D/code construction and world editing",
+              "title_zh": "可执行 3D／代码构建与世界编辑",
+              "citation_keys": [
+                "bakshi2026worldbench",
+                "cwm_2502_13092",
+                "cwm_2609_21562",
+                "cwm_2610_04253",
+                "ku2026worldediting",
+                "peng2026exeworldbench"
+              ],
+              "ids": [
+                "2502.13092",
+                "2609.21562",
+                "2610.02331",
+                "2610.04253",
+                "2610.10622",
+                "2610.15166"
+              ],
+              "pending_keys": []
+            },
+            {
+              "key": "B2",
+              "title_en": "Structure-to-video rendering fidelity",
+              "title_zh": "结构到视频的渲染保真度",
+              "citation_keys": [
+                "cwm_2610_02205",
+                "hou2026worlddraft",
+                "ji2026codadavinci",
+                "lin2026memorenderer"
+              ],
+              "ids": [
+                "2610.02205",
+                "2611.16217",
+                "2611.26595",
+                "2611.37359"
+              ],
+              "pending_keys": []
+            },
+            {
+              "key": "B3",
+              "title_en": "Persistence, revisit consistency, and causal dynamics",
+              "title_zh": "持久性、重访一致性与因果动力学",
+              "citation_keys": [
+                "cwm_2608_30692",
+                "cwm_2609_32679",
+                "cwm_2610_23542",
+                "cwm_2610_26811",
+                "cwm_2611_19822",
+                "li2026wmmllm",
+                "lian2025loopnav",
+                "lu2026wrbench",
+                "xu2026worldroambench",
+                "ying2026wbench"
+              ],
+              "ids": [
+                "2505.22976",
+                "2605.25874",
+                "2606.20545",
+                "2606.31672",
+                "2608.30692",
+                "2609.32679",
+                "2610.23542",
+                "2610.26811",
+                "2611.19822",
+                "2611.24193"
+              ],
+              "pending_keys": []
+            },
+            {
+              "key": "B4",
+              "title_en": "Downstream embodied utility",
+              "title_zh": "下游具身效用",
+              "citation_keys": [
+                "do2026d3dgen",
+                "huang2026prio",
+                "li2026pawlicy"
+              ],
+              "ids": [
+                "2608.11876",
+                "2611.25500",
+                "2611.30898"
+              ],
+              "pending_keys": []
+            }
+          ],
+          "citation_keys": [
+            "bakshi2026worldbench",
+            "cwm_2502_13092",
+            "cwm_2608_30692",
+            "cwm_2609_21562",
+            "cwm_2609_32679",
+            "cwm_2610_02205",
+            "cwm_2610_04253",
+            "cwm_2610_23542",
+            "cwm_2610_26811",
+            "cwm_2611_19822",
+            "do2026d3dgen",
+            "hou2026worlddraft",
+            "huang2026prio",
+            "ji2026codadavinci",
+            "ku2026worldediting",
+            "li2026pawlicy",
+            "li2026wmmllm",
+            "lian2025loopnav",
+            "lin2026memorenderer",
+            "lu2026wrbench",
+            "peng2026exeworldbench",
+            "xu2026worldroambench",
+            "ying2026wbench"
+          ],
+          "ids": [
+            "2502.13092",
+            "2505.22976",
+            "2605.25874",
+            "2606.20545",
+            "2606.31672",
+            "2608.11876",
+            "2608.30692",
+            "2609.21562",
+            "2609.32679",
+            "2610.02205",
+            "2610.02331",
+            "2610.04253",
+            "2610.10622",
+            "2610.15166",
+            "2610.23542",
+            "2610.26811",
+            "2611.16217",
+            "2611.19822",
+            "2611.24193",
+            "2611.25500",
+            "2611.26595",
+            "2611.30898",
+            "2611.37359"
+          ],
+          "pending_keys": []
+        },
+        {
+          "key": "7.2",
+          "title_en": "Evaluation Pitfalls and Open Gaps",
+          "title_zh": "评测陷阱与未覆盖问题",
+          "focus_en": "Check judge disagreement, matched budgets, feedback conflicts, and systems reporting.",
+          "focus_zh": "检查评判器分歧、预算匹配、反馈冲突与系统性能报告。",
+          "citation_keys": [
+            "bakshi2026worldbench"
+          ],
+          "ids": [
+            "2610.10622"
+          ],
+          "pending_keys": []
+        }
+      ],
+      "citation_keys": [
+        "bakshi2026worldbench",
+        "cwm_2502_13092",
+        "cwm_2608_30692",
+        "cwm_2609_21562",
+        "cwm_2609_32679",
+        "cwm_2610_02205",
+        "cwm_2610_04253",
+        "cwm_2610_23542",
+        "cwm_2610_26811",
+        "cwm_2611_19822",
+        "do2026d3dgen",
+        "hou2026worlddraft",
+        "huang2026prio",
+        "ji2026codadavinci",
+        "ku2026worldediting",
+        "li2026pawlicy",
+        "li2026wmmllm",
+        "lian2025loopnav",
+        "lin2026memorenderer",
+        "lu2026wrbench",
+        "peng2026exeworldbench",
+        "xu2026worldroambench",
+        "ying2026wbench"
+      ],
+      "ids": [
+        "2502.13092",
+        "2505.22976",
+        "2605.25874",
+        "2606.20545",
+        "2606.31672",
+        "2608.11876",
+        "2608.30692",
+        "2609.21562",
+        "2609.32679",
+        "2610.02205",
+        "2610.02331",
+        "2610.04253",
+        "2610.10622",
+        "2610.15166",
+        "2610.23542",
+        "2610.26811",
+        "2611.16217",
+        "2611.19822",
+        "2611.24193",
+        "2611.25500",
+        "2611.26595",
+        "2611.30898",
+        "2611.37359"
+      ],
+      "pending_keys": [],
+      "intro_citation_keys": []
+    }
+  ],
+  "manuscript_alignment": {
+    "source": "Programmatic_World_Models__A_Survey/overleaf-collab",
+    "scope": "Sec 2–7 citation locations; identity matches are not new primary-source reviews",
+    "input_sha256": {
+      "references.bib": "38da2386cf6d3e625ff0a18e1fe866a3dd34d2c62075b4cb0e0d1da7c6a00251",
+      "sections/02-foundations.tex": "6b23f51e9474b212235a5edd1b713c5bd5890e28b30ba0e411df5f33a87290c0",
+      "sections/03-paradigms.tex": "4b7021f5104995a89594cff9025967f997093bf1bc647eb9b57d31768c2c3b84",
+      "sections/04-representation-execution.tex": "6e5943c0019b5b9a48e2f26d3258619aa4691eae002cc0324881d3c1c092b845",
+      "sections/05-observation.tex": "75f1170b6fa92d7d03c72a1f7ca87cc4986734503df7d43ce37909aba779ca74",
+      "sections/06-update-learning.tex": "4442b8956247535ac9c90cd401ccd5d24e304cea74b35545fa232ba3cc0fe346",
+      "sections/07-evaluation.tex": "d8df81d912edd7e07f51ad0ef3531fb55360ca1c3d166f6219b7c02111fec726"
+    },
+    "citation_matches": {
+      "bakshi2026worldbench": {
+        "id": "2610.10622",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "bardhan2026depthworld": {
+        "id": "2610.08780",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "bruce2024genie": {
+        "id": "2402.15391",
+        "signals": [
+          "normalized_title"
+        ]
+      },
+      "cai2026mass": {
+        "id": "2608.06257",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "chen2025physgen3d": {
+        "id": "2503.20746",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2402_12275": {
+        "id": "2402.12275",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2502_13092": {
+        "id": "2502.13092",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2512_23676": {
+        "id": "2512.23676",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2607_26754": {
+        "id": "2607.26754",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2608_14490": {
+        "id": "2608.14490",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2608_25927": {
+        "id": "2608.25927",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2608_27168": {
+        "id": "2608.27168",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2608_30692": {
+        "id": "2608.30692",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2609_10540": {
+        "id": "2609.10540",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2609_21562": {
+        "id": "2609.21562",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2609_25652": {
+        "id": "2609.25652",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2609_26458": {
+        "id": "2609.26458",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2609_32679": {
+        "id": "2609.32679",
+        "signals": [
+          "arxiv_id",
+          "source_url"
+        ]
+      },
+      "cwm_2609_34221": {
+        "id": "2609.34221",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_01614": {
+        "id": "2610.01614",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_02205": {
+        "id": "2610.02205",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_04253": {
+        "id": "2610.04253",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_12374": {
+        "id": "2610.12374",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_20571": {
+        "id": "2610.20571",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_21283": {
+        "id": "2610.21283",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_23542": {
+        "id": "2610.23542",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_26811": {
+        "id": "2610.26811",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_27999": {
+        "id": "2610.27999",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_28630": {
+        "id": "2610.28630",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2610_36371": {
+        "id": "2610.36371",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "cwm_2611_19822": {
+        "id": "2611.19822",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "deepmind2026genie4": {
+        "id": "deepmind2026genie4",
+        "signals": [
+          "source_url"
+        ]
+      },
+      "do2026d3dgen": {
+        "id": "2608.11876",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "gao2026lingbotworld": {
+        "id": "2607.07534",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "garcin2026persist": {
+        "id": "2603.03482",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "geng2025motionprompting": {
+        "id": "2412.02700",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "gu2024webdreamer": {
+        "id": "2411.06559",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "ha2018worldmodels": {
+        "id": "1803.10122",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "hafner2023dreamerv3": {
+        "id": "2301.04104",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "hao2023rap": {
+        "id": "2305.14992",
+        "signals": [
+          "normalized_title"
+        ]
+      },
+      "he2026gamewm": {
+        "id": "2611.19247",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "hou2026worlddraft": {
+        "id": "2611.16217",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "huang2025selfforcing": {
+        "id": "2506.08009",
+        "signals": [
+          "normalized_title"
+        ]
+      },
+      "huang2026edenlive": {
+        "id": "edenlive",
+        "signals": [
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "huang2026prio": {
+        "id": "2611.25500",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "hunyuan2025world": {
+        "id": "2507.21809",
+        "signals": [
+          "arxiv_id",
+          "source_url"
+        ]
+      },
+      "jeong2026unistate": {
+        "id": "2610.25414",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "ji2026codadavinci": {
+        "id": "2611.26595",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "kang2026swam": {
+        "id": "2611.30042",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "ku2026worldediting": {
+        "id": "2610.02331",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "lan2026holo4d": {
+        "id": "2610.25276",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "li2026cocodeworld": {
+        "id": "2611.15602",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "li2026pawlicy": {
+        "id": "2611.30898",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "li2026pixelstostates": {
+        "id": "2607.14076",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "li2026videococo": {
+        "id": "2607.27380",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "li2026wmmllm": {
+        "id": "2611.24193",
+        "signals": [
+          "arxiv_id",
+          "source_url"
+        ]
+      },
+      "lian2025loopnav": {
+        "id": "2505.22976",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "lin2026memorenderer": {
+        "id": "2611.37359",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "liu2024physgen": {
+        "id": "2409.18964",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "lu2026neuralsrender": {
+        "id": "2610.29200",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "lu2026streamrenderh3": {
+        "id": "streamrender_h3",
+        "signals": [
+          "normalized_title"
+        ]
+      },
+      "lu2026wrbench": {
+        "id": "2606.20545",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "lv2024gpt4motion": {
+        "id": "lv2024gpt4motion",
+        "signals": [
+          "normalized_title"
+        ]
+      },
+      "meng2026marionette": {
+        "id": "2608.14530",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "meta2025cwmllm": {
+        "id": "2510.02387",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "murphy2026inc": {
+        "id": "2611.32811",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "odyssey2026odyssey2": {
+        "id": "odyssey2",
+        "signals": [
+          "reviewed_primary_source_override"
+        ],
+        "evidence_url": "https://odyssey.systems/introducing-odyssey-2",
+        "note": "The manuscript gives only the company homepage and a paraphrased title/year. Verified against the 2025-10-27 Odyssey-2 announcement; do not silently substitute Odyssey-2 Max."
+      },
+      "peng2026exeworldbench": {
+        "id": "2610.15166",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "po2026multigen": {
+        "id": "2603.06679",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "ren2025gen3c": {
+        "id": "2503.03751",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "shin2026motionstream": {
+        "id": "2511.01266",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "valevski2024gamengen": {
+        "id": "2408.14837",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "wang2024bytesized": {
+        "id": "2406.06485",
+        "signals": [
+          "normalized_title"
+        ]
+      },
+      "wang2025cinemaster": {
+        "id": "2502.08639",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "wang2026contextrenderer": {
+        "id": "2611.25838",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "wang2026cwm2": {
+        "id": "2611.22925",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "wang2026lsmworld": {
+        "id": "2606.09828",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "worldlabs2025marble": {
+        "id": "marble",
+        "signals": [
+          "reviewed_primary_source_override"
+        ],
+        "evidence_url": "https://worldlabs.ai/blog/marble-world-model",
+        "note": "The manuscript gives only the company homepage and a paraphrased title/year. Verified against the 2025-11-12 Marble announcement."
+      },
+      "xiao2025worldmem": {
+        "id": "2504.12369",
+        "signals": [
+          "normalized_title"
+        ]
+      },
+      "xie2026lavr": {
+        "id": "2601.14674",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "xing2025motioncanvas": {
+        "id": "2502.04299",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "xiong2026actworld": {
+        "id": "2606.17730",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "xu2026worldroambench": {
+        "id": "2606.31672",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "ying2026wbench": {
+        "id": "2605.25874",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zhai2026worldruler": {
+        "id": "2611.24869",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zhang2025framepack": {
+        "id": "2504.12626",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zhang2026aeon": {
+        "id": "2610.28631",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zhang2026playgen2": {
+        "id": "2611.07867",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zhang2026zing": {
+        "id": "2611.27336",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zhao2025spatia": {
+        "id": "2512.15716",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zheng2026code2world": {
+        "id": "2602.09856",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      },
+      "zheng2026versecrafter": {
+        "id": "2601.05138",
+        "signals": [
+          "arxiv_id",
+          "source_url",
+          "normalized_title"
+        ]
+      }
+    }
+  },
+  "research_supplements": [
+    {
+      "subsection": "2.1",
+      "ids": [
+        "2405.15383",
+        "2505.10819",
+        "2601.18620",
+        "2611.34656"
+      ],
+      "reason_zh": "范围对照：程序动力学、GUI、代码策略，与生成式视觉Code WM分开。",
+      "reason_en": "Scope comparisons: program dynamics, GUI simulators, and code policies."
+    },
+    {
+      "subsection": "2.2",
+      "ids": [
+        "gameengine2017",
+        "autumnsynth2023",
+        "2403.01248",
+        "2602.11757"
+      ],
+      "reason_zh": "补程序合成、世界构建与渲染的历史衔接。",
+      "reason_en": "Connect program induction, world construction, and generative rendering."
+    },
+    {
+      "subsection": "3.1",
+      "ids": [
+        "2605.19587",
+        "2610.27690",
+        "2610.18342",
+        "2611.34414",
+        "mundo"
+      ],
+      "reason_zh": "补可执行世界构建与真实观测到proxy；区分构建阶段和运行阶段。",
+      "reason_en": "Add executable construction and real-observation-to-proxy methods."
+    },
+    {
+      "subsection": "3.3",
+      "ids": [
+        "2611.28878",
+        "2611.32445",
+        "2610.28827"
+      ],
+      "reason_zh": "分开规则状态持久性、结构持久性与生成外观记忆。",
+      "reason_en": "Separate rule-state, geometric, and generated-appearance persistence."
+    },
+    {
+      "subsection": "4.1",
+      "ids": [
+        "2608.27549",
+        "2609.35047",
+        "2605.14398",
+        "2602.11757",
+        "2610.17651",
+        "2611.09894"
+      ],
+      "reason_zh": "程序获取细分为从指令构建、从轨迹归纳、补全引擎、执行反馈修复。",
+      "reason_en": "Distinguish instruction compilation, trajectory induction, engine extension, and repair."
+    },
+    {
+      "subsection": "4.2",
+      "ids": [
+        "2609.35047",
+        "2610.17630",
+        "2611.18078"
+      ],
+      "reason_zh": "补显式物理引擎＋学习/代码残差的混合路线，避免强制二分。",
+      "reason_en": "Include hybrid physics with learned or programmatic residual mechanisms."
+    },
+    {
+      "subsection": "4.3",
+      "ids": [
+        "2610.28827",
+        "2610.19234"
+      ],
+      "reason_zh": "补控制器如何形成可执行动作与持久计划；保持范围标识。",
+      "reason_en": "Add controller-to-executable-action interfaces and persistent plans."
+    },
+    {
+      "subsection": "4.4",
+      "ids": [
+        "2611.32786",
+        "2610.40607"
+      ],
+      "reason_zh": "用干预区分后端决定了状态和视频确实遵循状态。",
+      "reason_en": "Distinguish backend authority from actual renderer adherence using interventions."
+    },
+    {
+      "subsection": "5.1",
+      "ids": [
+        "2611.28878",
+        "2611.32445",
+        "mundo",
+        "2610.31466"
+      ],
+      "reason_zh": "补Gaussian、网格表面两类外观记忆和真实场景proxy。",
+      "reason_en": "Add Gaussian and mesh-surface appearance memory plus real-scene proxies."
+    },
+    {
+      "subsection": "5.2",
+      "ids": [
+        "2609.35023",
+        "2611.34671",
+        "2607.18703",
+        "streaming-cwm"
+      ],
+      "reason_zh": "补无作者proxy配对训练、机器人数据渲染和非实时streaming对照。",
+      "reason_en": "Add unpaired proxy training, robot data rendering, and non-real-time streaming."
+    },
+    {
+      "subsection": "5.3",
+      "ids": [
+        "2610.08684",
+        "2611.32786",
+        "2609.35023"
+      ],
+      "reason_zh": "补真实配对目标与proxy因果干预，避免只测观感。",
+      "reason_en": "Add paired real targets and causal proxy interventions."
+    },
+    {
+      "subsection": "6.1",
+      "ids": [
+        "2611.28878",
+        "2611.32445",
+        "mundo"
+      ],
+      "reason_zh": "分开几何/规则回写与外观记忆写入；二者权限不同。",
+      "reason_en": "Distinguish world-state writeback from appearance-memory updates."
+    },
+    {
+      "subsection": "6.2",
+      "ids": [
+        "2609.36777",
+        "2610.38231",
+        "2610.18342",
+        "2610.28827",
+        "2611.10768"
+      ],
+      "reason_zh": "补场景/程序编辑、版本化恢复和保持性检查。",
+      "reason_en": "Add scene/program editing, versioned recovery, and preservation checks."
+    },
+    {
+      "subsection": "6.3",
+      "ids": [
+        "streamrender_h3",
+        "edenlive",
+        "streaming-cwm"
+      ],
+      "reason_zh": "补真实streaming系统与非实时边界，逐项报告硬件/时延。",
+      "reason_en": "Compare streaming systems with explicit hardware and latency conditions."
+    },
+    {
+      "subsection": "7.1",
+      "ids": [
+        "2606.01869",
+        "2610.04432",
+        "2609.36777",
+        "2611.15789",
+        "2611.33728",
+        "2610.08684",
+        "2609.35023",
+        "2610.01614",
+        "2609.10540",
+        "2610.36371",
+        "2611.24869",
+        "2611.28878",
+        "2611.31803",
+        "2611.24408",
+        "2610.39721",
+        "2611.34671",
+        "2610.18826"
+      ],
+      "reason_zh": "B1补构建/编辑/4D可执行检查；B2补配对保真和状态可见性；B3补外观与长期记忆；B4补策略效用。",
+      "reason_en": "Expand B1 construction/editing, B2 fidelity, B3 persistence, and B4 downstream utility."
+    },
+    {
+      "subsection": "7.2",
+      "ids": [
+        "2607.14169",
+        "2610.29435",
+        "2606.31689",
+        "2611.31803",
+        "2611.24408",
+        "2611.34849"
+      ],
+      "reason_zh": "补可运行不充分、关键事件、轨迹混杂、分数分母与独立验证。",
+      "reason_en": "Add executable-but-wrong behavior, pivotal events, trajectory confounds, and independent verification."
+    }
+  ],
+  "audit_report": "docs/literature/audit/2026-12-01/README.md",
+  "reviewed_summaries": {},
+  "repo_evaluation_tiers": {
+    "B1": [
+      "2609.21562",
+      "2610.04253",
+      "2610.10622",
+      "2610.15166",
+      "2606.01869",
+      "2610.04432",
+      "2609.36777",
+      "2611.15789",
+      "2611.33728",
+      "2611.09017",
+      "2610.23986",
+      "2610.35980",
+      "2611.24073",
+      "2610.38231",
+      "2604.02580",
+      "2610.02331"
+    ],
+    "B2": [
+      "2610.02205",
+      "2611.16217",
+      "2610.08684",
+      "2609.35023",
+      "2611.15789",
+      "2610.31466",
+      "2609.10540",
+      "2610.36371",
+      "2611.32786"
+    ],
+    "B3": [
+      "2505.22976",
+      "2606.20545",
+      "2608.30692",
+      "2610.23542",
+      "2610.26811",
+      "2611.19822",
+      "2610.01614",
+      "2609.10540",
+      "2610.36371",
+      "2611.24869",
+      "2611.28878",
+      "2611.31803",
+      "2611.24408",
+      "2610.39721",
+      "2610.33894",
+      "2611.27963",
+      "2611.20899",
+      "2611.29184",
+      "2611.37359",
+      "2606.31672",
+      "2605.25874"
+    ],
+    "B4": [
+      "2611.34671",
+      "2610.18826",
+      "2610.12374"
+    ]
+  },
+  "repo_assignments": {
+    "2.1": {
+      "ids": [
+        "1803.10122",
+        "2301.04104",
+        "2607.14076",
+        "2402.15391",
+        "2607.07534",
+        "odyssey2",
+        "sora2024"
+      ],
+      "comparison_ids": [
+        "2402.12275",
+        "2405.15383",
+        "2505.10819",
+        "2512.23676",
+        "2602.09856",
+        "2611.32811",
+        "2510.02387",
+        "2611.34656",
+        "2502.13092",
+        "2305.14992",
+        "2406.06485",
+        "2411.06559",
+        "2608.14490",
+        "2611.35702"
+      ]
+    },
+    "2.2": {
+      "ids": [
+        "gameengine2017",
+        "autumnsynth2023",
+        "2403.01248",
+        "lv2024gpt4motion",
+        "2408.14837",
+        "2602.11757",
+        "2608.25927",
+        "2609.10540",
+        "2610.26811",
+        "2611.07867",
+        "2611.19247"
+      ],
+      "comparison_ids": [
+        "2608.06257",
+        "deepmind2026genie4"
+      ]
+    },
+    "2.3": {
+      "ids": [
+        "2608.25927",
+        "2610.27999",
+        "2611.27336",
+        "edenlive",
+        "streamrender_h3"
+      ],
+      "comparison_ids": [
+        "streaming-cwm"
+      ]
+    },
+    "3.1": {
+      "ids": [
+        "2608.25927",
+        "2609.10540",
+        "2609.25652",
+        "2609.26458",
+        "2610.01614",
+        "2610.12374",
+        "2610.21283",
+        "2610.26811",
+        "2610.27999",
+        "2610.36371",
+        "2611.24869",
+        "mundo",
+        "2605.19587",
+        "2610.27690",
+        "2610.18342",
+        "2611.34414",
+        "2608.11876"
+      ],
+      "comparison_ids": []
+    },
+    "3.2": {
+      "ids": [
+        "2512.15716",
+        "2603.03482",
+        "2606.09828",
+        "2610.25414",
+        "2611.07867",
+        "2601.14674",
+        "2610.25276",
+        "2610.08780",
+        "2611.25500",
+        "2507.21809",
+        "2608.14530",
+        "2610.28631",
+        "2604.14268",
+        "marble"
+      ],
+      "comparison_ids": [
+        "2611.37003"
+      ]
+    },
+    "3.3": {
+      "ids": [
+        "2512.15716",
+        "2603.03482",
+        "2606.09828",
+        "2608.25927",
+        "2609.10540",
+        "2609.34221",
+        "2610.01614",
+        "2610.25414",
+        "2610.26811",
+        "2610.27999",
+        "2610.36371",
+        "2611.07867",
+        "2611.24869",
+        "2611.28878",
+        "2611.32445",
+        "2610.28827",
+        "2611.30042",
+        "2611.37359",
+        "2504.12369",
+        "2606.17730",
+        "2611.02341",
+        "2610.07031"
+      ],
+      "comparison_ids": [
+        "2608.06257",
+        "2611.30573"
+      ]
+    },
+    "4.1": {
+      "ids": [
+        "2608.25927",
+        "2609.10540",
+        "2609.26458",
+        "2610.01614",
+        "2610.12374",
+        "2610.21283",
+        "2610.26811",
+        "2610.27999",
+        "2610.36371",
+        "2611.19247",
+        "2611.24869",
+        "2608.27168",
+        "mundo",
+        "2608.27549",
+        "2609.35047",
+        "2605.14398",
+        "2602.11757",
+        "2610.17651",
+        "2611.09894",
+        "2611.16221",
+        "2611.18078",
+        "2503.20746",
+        "2607.27380",
+        "2608.11876",
+        "2611.36334"
+      ],
+      "comparison_ids": [
+        "2402.12275",
+        "2405.15383",
+        "2505.10819",
+        "2608.14490",
+        "2611.35702"
+      ]
+    },
+    "4.2": {
+      "ids": [
+        "2603.03482",
+        "2603.06679",
+        "2611.07867",
+        "2611.25500",
+        "2611.30042",
+        "2608.14530",
+        "2610.28631"
+      ],
+      "comparison_ids": [
+        "2607.26754",
+        "2608.06257",
+        "2609.35047",
+        "2610.17630",
+        "2610.08780",
+        "2611.30898",
+        "2606.17730"
+      ]
+    },
+    "4.3": {
+      "ids": [
+        "2608.25927",
+        "2609.25652",
+        "2609.26458",
+        "2610.01614",
+        "2610.12374",
+        "2610.21283",
+        "2610.27999",
+        "2611.24869",
+        "2610.28827",
+        "2611.24193",
+        "2611.02341",
+        "2611.36445"
+      ],
+      "comparison_ids": [
+        "2610.19234"
+      ]
+    },
+    "4.4": {
+      "ids": [
+        "2603.03482",
+        "2603.06679",
+        "2607.26754",
+        "2608.06257",
+        "2609.10540",
+        "2609.25652",
+        "2610.01614",
+        "2610.25414",
+        "2610.26811",
+        "2610.27999",
+        "2610.36371",
+        "2611.07867",
+        "2611.19247",
+        "2611.24869",
+        "2611.32786",
+        "2611.30042"
+      ],
+      "comparison_ids": []
+    },
+    "5.1": {
+      "ids": [
+        "2502.04299",
+        "2502.08639",
+        "2503.03751",
+        "2512.15716",
+        "2601.05138",
+        "2601.14674",
+        "2603.03482",
+        "2608.25927",
+        "2608.27168",
+        "2609.10540",
+        "2609.25652",
+        "2610.01614",
+        "2610.25276",
+        "2610.27999",
+        "2610.28630",
+        "2610.36371",
+        "2611.07867",
+        "2611.15602",
+        "2611.19247",
+        "2611.22925",
+        "2611.25838",
+        "edenlive",
+        "2611.28878",
+        "2611.32445",
+        "mundo",
+        "2610.31466",
+        "2503.20746",
+        "lv2024gpt4motion",
+        "2607.27380",
+        "2412.02700",
+        "2611.37359",
+        "2610.29200",
+        "2608.14530",
+        "2504.12369",
+        "2611.36445",
+        "2610.07031",
+        "2611.36334"
+      ],
+      "comparison_ids": []
+    },
+    "5.2": {
+      "ids": [
+        "2511.01266",
+        "2608.27168",
+        "2610.27999",
+        "2610.28630",
+        "2611.22925",
+        "2611.27336",
+        "edenlive",
+        "streamrender_h3",
+        "2609.35023",
+        "2611.34671",
+        "2607.18703",
+        "2611.32445",
+        "2607.27380",
+        "2607.07534",
+        "2506.08009",
+        "2610.29200",
+        "2504.12626",
+        "2611.36334"
+      ],
+      "comparison_ids": [
+        "streaming-cwm"
+      ]
+    },
+    "5.3": {
+      "ids": [
+        "2609.10540",
+        "2611.19247",
+        "2611.22925",
+        "2611.25838",
+        "2611.26595",
+        "2611.32786",
+        "2609.35023"
+      ],
+      "comparison_ids": [
+        "2610.02205",
+        "2611.16217",
+        "2610.08684",
+        "2409.18964",
+        "2601.14674"
+      ]
+    },
+    "6.1": {
+      "ids": [
+        "2609.25652",
+        "2610.01614",
+        "2610.21283",
+        "2610.25414",
+        "2610.26811",
+        "2611.24869",
+        "2611.28878",
+        "2611.32445",
+        "2611.24193",
+        "2611.02341",
+        "2610.07031"
+      ],
+      "comparison_ids": [
+        "2610.20571",
+        "2608.27549"
+      ]
+    },
+    "6.2": {
+      "ids": [
+        "2610.01614",
+        "2610.21283",
+        "2611.07867",
+        "2611.24869",
+        "2610.18342",
+        "2610.28827",
+        "2611.10768",
+        "2605.19587",
+        "2603.03482",
+        "2603.06679",
+        "2610.02331",
+        "2611.24193",
+        "2604.14268",
+        "marble"
+      ],
+      "comparison_ids": [
+        "2609.36777",
+        "2610.38231"
+      ]
+    },
+    "6.3": {
+      "ids": [
+        "2609.25652",
+        "2610.21283",
+        "2610.27999",
+        "2611.07867",
+        "2611.24869",
+        "2611.27336",
+        "edenlive",
+        "streamrender_h3",
+        "2608.27168",
+        "2611.19247"
+      ],
+      "comparison_ids": [
+        "streaming-cwm",
+        "deepmind2026genie4",
+        "2607.07534",
+        "odyssey2"
+      ]
+    },
+    "7.2": {
+      "ids": [
+        "2610.10622",
+        "2607.14169",
+        "2610.29435",
+        "2606.31689",
+        "2611.31803",
+        "2611.24408",
+        "2611.34849",
+        "2606.31672",
+        "2605.25874"
+      ],
+      "comparison_ids": [
+        "2609.32679"
+      ]
+    },
+    "7.1": {
+      "ids": [
+        "2505.22976",
+        "2604.02580",
+        "2606.01869",
+        "2606.20545",
+        "2608.30692",
+        "2609.10540",
+        "2609.21562",
+        "2609.35023",
+        "2609.36777",
+        "2610.01614",
+        "2610.02205",
+        "2610.04253",
+        "2610.04432",
+        "2610.08684",
+        "2610.10622",
+        "2610.12374",
+        "2610.15166",
+        "2610.18826",
+        "2610.23542",
+        "2610.23986",
+        "2610.26811",
+        "2610.31466",
+        "2610.33894",
+        "2610.35980",
+        "2610.36371",
+        "2610.38231",
+        "2610.39721",
+        "2611.09017",
+        "2611.15789",
+        "2611.16217",
+        "2611.19822",
+        "2611.20899",
+        "2611.24073",
+        "2611.24408",
+        "2611.24869",
+        "2611.27963",
+        "2611.28878",
+        "2611.29184",
+        "2611.31803",
+        "2611.32786",
+        "2611.33728",
+        "2611.34671",
+        "2610.02331",
+        "2611.37359",
+        "2606.31672",
+        "2605.25874"
+      ],
+      "comparison_ids": [
+        "2502.13092",
+        "2609.32679"
+      ]
+    }
+  },
+  "repo_organization": {
+    "updated_on": "2026-12-01",
+    "basis": "Contribution-based repository directory. Existing agreed section titles are retained; manuscript citation locations do not control repository placement.",
+    "evidence": "docs/literature/audit/2026-12-01/paper-audit.json",
+    "notes": {
+      "3.2": "INC、MASS、EdenLive不作为原生3D/4D状态方法；INC转范围对照，MASS保留typed-state机制对照，EdenLive归渲染与运行时。",
+      "4.1": "CWM2转渲染部分；RAP/WebDreamer/ByteSized转背景；程序获取按实际执行贡献补齐。",
+      "4.2": "StatePlay/MASS不是原生连续3D物理；EMPIRIC/DR-WM为不同机制的物理对照。",
+      "4.3": "不从闭源产品功能推断内部控制器架构。",
+      "6.1": "不把渲染历史缓存或agent开发修复自动当成运行时世界状态回写。",
+      "6.3": "非实时streaming和闭源产品分列对照，不与已公开执行链路混写。",
+      "7.1": "系统论文也可作为其内部基准来源；计入B1–B4的是评测用途，不改变论文身份。"
+    },
+    "ingestion_report": "docs/literature/ingestion/2026-12-01/README.md"
+  },
+  "repo_summary_notes": {
+    "3.1": {
+      "en": "Compare state fields and executable scene representations, including construction interfaces.",
+      "zh": "比较状态字段和可执行场景表示，同时收录相关构建接口。"
+    },
+    "3.2": {
+      "en": "Spatial-state methods and representation components; their dynamics mechanisms differ.",
+      "zh": "原生空间状态与表示组件；状态更新机制须逐篇区分。"
+    },
+    "3.3": {
+      "en": "Distinguish persistent geometry, rule facts, appearance memory, and off-screen evolution.",
+      "zh": "区分几何保留、规则事实、外观记忆和视野外演化。"
+    },
+    "4.1": {
+      "en": "Program acquisition, engine extension, simulation construction, and execution.",
+      "zh": "按程序获取、引擎扩展、仿真构建与执行展开。"
+    },
+    "4.2": {
+      "en": "Spatial dynamics models, followed by explicit comparisons with typed-state and hybrid physics methods.",
+      "zh": "先列空间动力学方法，再单列typed-state与混合物理机制对照。"
+    },
+    "6.1": {
+      "en": "Separate world-state writeback, appearance-memory writes, and development-time revision.",
+      "zh": "区分世界状态回写、外观记忆写入和开发阶段修订。"
+    },
+    "6.3": {
+      "en": "Reported live systems; streaming alone does not establish real-time interaction.",
+      "zh": "收录公开的实时运行系统；流式生成本身不代表实时交互。"
+    },
+    "7.1": {
+      "en": "Include dedicated benchmarks and evaluations introduced within system papers.",
+      "zh": "同时收录独立基准和系统论文内部的评测；同一来源可跨评测层级。"
+    }
+  }
+}

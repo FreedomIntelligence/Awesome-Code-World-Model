@@ -1,0 +1,177 @@
+{
+  "checked_on": "2026-12-01",
+  "inputs": {
+    "data/papers.json": "acc0fb0ec5eb5e4031511b95078d0b291ef3df66b3b5c2470cc6df9db8d8125d",
+    "data/classification.json": "1b0a92b416ea9b8df81d49953a013b6c91c253463efe25ea0b44e894cf7be2f5",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/references.bib": "38da2386cf6d3e625ff0a18e1fe866a3dd34d2c62075b4cb0e0d1da7c6a00251",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/01-introduction.tex": "6d1000414b3e4bc8bd436cdeb96a38b5273d9fc649d2b6a19f5349cec3b6da52",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/02-foundations.tex": "6b23f51e9474b212235a5edd1b713c5bd5890e28b30ba0e411df5f33a87290c0",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/03-paradigms.tex": "4b7021f5104995a89594cff9025967f997093bf1bc647eb9b57d31768c2c3b84",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/04-representation-execution.tex": "6e5943c0019b5b9a48e2f26d3258619aa4691eae002cc0324881d3c1c092b845",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/05-observation.tex": "75f1170b6fa92d7d03c72a1f7ca87cc4986734503df7d43ce37909aba779ca74",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/06-update-learning.tex": "4442b8956247535ac9c90cd401ccd5d24e304cea74b35545fa232ba3cc0fe346",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/07-evaluation.tex": "d8df81d912edd7e07f51ad0ef3531fb55360ca1c3d166f6219b7c02111fec726",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/08-applications.tex": "a24e99dce6208a84a326a1b1883c2288e0a1a8d2f1bbe2d35dc149011fd379ed",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/09-challenges.tex": "a7dc634738f3df4bf7b8a59883251752ebc20a2990dd91f886fc901ff736f2ab",
+    "/Users/yihdu/Codefield/CodeWM-合集/Programmatic_World_Models__A_Survey/overleaf-collab/sections/10-conclusion.tex": "28454619d271f5f398b88ee4b936f6424782573f0dd34e876d2ce1195baec7b3"
+  },
+  "existing_records": 264,
+  "pending_manuscript_keys": 22,
+  "additional_candidates": 8,
+  "candidate_identity_notes": [
+    {
+      "citation_key": "bardhan2026depthworld",
+      "url": "https://arxiv.org/abs/2610.08780",
+      "recommended_sections": "3.2/4.2/8",
+      "review_depth": "完整摘要",
+      "note": "多视角RGB/depth；几何监督改善预测，不自动证明接触规律。"
+    },
+    {
+      "citation_key": "bruce2024genie",
+      "url": "https://arxiv.org/abs/2402.15391",
+      "recommended_sections": "2.2",
+      "review_depth": "完整摘要",
+      "note": "补2402.15391；Stage1背景。"
+    },
+    {
+      "citation_key": "do2026d3dgen",
+      "url": "https://arxiv.org/abs/2608.11876",
+      "recommended_sections": "3.1/8",
+      "review_depth": "完整摘要",
+      "note": "领域知识与场景生成，前置仿真环境构建。"
+    },
+    {
+      "citation_key": "gao2026lingbotworld",
+      "url": "https://arxiv.org/abs/2607.07534",
+      "recommended_sections": "2.2/4.3/6.3",
+      "review_depth": "完整摘要",
+      "note": "LingBot-World2.0/Infinity；注意具体版本与硬件，非全部结构公开。"
+    },
+    {
+      "citation_key": "huang2025selfforcing",
+      "url": "https://arxiv.org/abs/2506.08009",
+      "recommended_sections": "5.2",
+      "review_depth": "完整摘要",
+      "note": "补2506.08009；训练/流式基础组件，非完整Code WM。"
+    },
+    {
+      "citation_key": "huang2026prio",
+      "url": "https://arxiv.org/abs/2611.25500",
+      "recommended_sections": "3.2/4.2",
+      "review_depth": "完整摘要",
+      "note": "学习配置空间＋物理力学执行，不是逐步神经网络代替一切物理。"
+    },
+    {
+      "citation_key": "hunyuan2025world",
+      "url": "https://arxiv.org/abs/2507.21809",
+      "recommended_sections": "3.2",
+      "review_depth": "完整摘要",
+      "note": "当前把1.0和2.0合在一个title、year2026却指向2025的1.0，必须拆分。"
+    },
+    {
+      "citation_key": "kang2026swam",
+      "url": "https://arxiv.org/abs/2611.30042",
+      "recommended_sections": "3.3/4.2/8",
+      "review_depth": "完整摘要",
+      "note": "独立于生成帧的3D角色状态更新，Godot FPS设置。"
+    },
+    {
+      "citation_key": "ku2026worldediting",
+      "url": "https://arxiv.org/abs/2610.02331",
+      "recommended_sections": "6.2/7 B1",
+      "review_depth": "定向正文",
+      "note": "优先入库；保持性225checks/30tasks，不是所有任务的穷尽保证。"
+    },
+    {
+      "citation_key": "li2026pawlicy",
+      "url": "https://arxiv.org/abs/2611.30898",
+      "recommended_sections": "4.3/8",
+      "review_depth": "完整摘要",
+      "note": "Native LAM/PAWlicy是动作表示与VLA预训练，不能称生成视频的Code WM系统。"
+    },
+    {
+      "citation_key": "li2026wmmllm",
+      "url": "https://arxiv.org/abs/2611.24193",
+      "recommended_sections": "4.3/6.1/6.2/7",
+      "review_depth": "完整摘要",
+      "note": "全景revision和局部写入；正式标题带WM^MLLM前缀。"
+    },
+    {
+      "citation_key": "lin2026memorenderer",
+      "url": "https://arxiv.org/abs/2611.37359",
+      "recommended_sections": "5.1/7 B3",
+      "review_depth": "定向正文",
+      "note": "优先入库；CodeMemBench17/12为memory合格子集。"
+    },
+    {
+      "citation_key": "lu2026neuralsrender",
+      "url": "https://arxiv.org/abs/2610.29200",
+      "recommended_sections": "5.1/5.2/8",
+      "review_depth": "完整摘要",
+      "note": "G-buffer引导sim-to-real；两阶段适配与驾驶感知下游。"
+    },
+    {
+      "citation_key": "meng2026marionette",
+      "url": "https://arxiv.org/abs/2608.14530",
+      "recommended_sections": "3.2/4.2/5.1",
+      "review_depth": "完整摘要",
+      "note": "显式骨架状态＋无参数graphics桥＋外观模型，规则可修正长期行为。"
+    },
+    {
+      "citation_key": "odyssey2026odyssey2",
+      "url": "https://odyssey.systems/introducing-odyssey-2",
+      "recommended_sections": "2.2/6.3",
+      "review_depth": "官方发布页",
+      "note": "Odyssey-2为2025-10-27；若指2026版本，应改引2 Max并明确版本，不能混用。"
+    },
+    {
+      "citation_key": "worldlabs2025marble",
+      "url": "https://worldlabs.ai/blog/marble-world-model",
+      "recommended_sections": "3.2",
+      "review_depth": "官方发布页",
+      "note": "正式发布2025-11-12；引用产品页功能，不推断未公开的动力学内部。"
+    },
+    {
+      "citation_key": "xiao2025worldmem",
+      "url": "https://arxiv.org/abs/2504.12369",
+      "recommended_sections": "3.3/5.1",
+      "review_depth": "完整摘要",
+      "note": "补2504.12369；frames＋poses/timestamps记忆，不是世界规则引擎。"
+    },
+    {
+      "citation_key": "xiong2026actworld",
+      "url": "https://arxiv.org/abs/2606.17730",
+      "recommended_sections": "3.3/6.1",
+      "review_depth": "完整摘要",
+      "note": "动作相关历史与事件/身份token记忆；不等于显式程序执行。"
+    },
+    {
+      "citation_key": "xu2026worldroambench",
+      "url": "https://arxiv.org/abs/2606.31672",
+      "recommended_sections": "7 B3",
+      "review_depth": "完整摘要",
+      "note": "10–60秒连续交互，控制动作/轨迹混杂。"
+    },
+    {
+      "citation_key": "ying2026wbench",
+      "url": "https://arxiv.org/abs/2605.25874",
+      "recommended_sections": "7",
+      "review_depth": "完整摘要",
+      "note": "289cases/1058turns/22submetrics；注意case与turn分母。"
+    },
+    {
+      "citation_key": "zhang2025framepack",
+      "url": "https://arxiv.org/abs/2504.12626",
+      "recommended_sections": "5.2",
+      "review_depth": "完整摘要",
+      "note": "补2504.12626；固定历史context预算与漂移控制。"
+    },
+    {
+      "citation_key": "zhang2026aeon",
+      "url": "https://arxiv.org/abs/2610.28631",
+      "recommended_sections": "3.2/4.2",
+      "review_depth": "完整摘要",
+      "note": "可渲染4DGS表示；另核查动作控制与物理执行，不从4D字样直接推断。"
+    }
+  ]
+}

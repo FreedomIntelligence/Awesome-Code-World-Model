@@ -1,13 +1,20 @@
 # Taxonomy & scope
 
-The repository uses one public classification layer with three primary families, split by how much of the world the code carries:
+The [README](../README.md#contents) centers on **Code World Models**. Its Sec 2–7 organization follows the agreed survey outline; each source is placed by its contribution.
 
-1. **WorldCoder-type — Programmatic Dynamics (state only):** code predicts action consequences or extends a simulator with executable mechanisms; it does not produce rendered appearance.
-2. **Code-as-World-type — Whitebox Worlds + Generative Rendering:** code maintains persistent state and rules over a whitebox/proxy world, and a generative renderer supplies the appearance.
-3. **VibeWorlding-type — Agentic 3D World Construction (full 3D):** an agent writes or edits a complete 3D world in code (geometry, materials, layout, optionally physics), rendered or simulated by conventional engines. Static scenes are included.
+| Part | Reading focus |
+|---|---|
+| Sec 2 · Foundations and Paradigm Evolution | Definitions, scope, three-stage overview and execution formalization |
+| Sec 3 · World State Substrates | Program state, geometry, granularity and persistence |
+| Sec 4 · World Dynamics and Control | Program execution, learned dynamics, semantic control and state authority |
+| Sec 5 · Generative Neural Rendering | Conditioning, memory, training, streaming and proxy leakage |
+| Sec 6 · Closing the Loop | Feedback, gated writeback, editing, save/load and live steering |
+| Sec 7 · Evaluation and Benchmarks | B1–B4 targets, protocols and limitations |
 
-Everything else sits under **Other**, split into **GUI world models** (including renderable-code screen predictors such as gWorld and Code2World) and **benchmarks** grouped by what they evaluate. Related surveys are listed in the README with a note on how this survey differs.
+The four technical parts are Sec 3–6. A source can appear in several parts while remaining one record in `data/papers.json`. `data/reading-view.json` stores source IDs and their uses, including explicitly separated comparisons. Manuscript citations are recorded separately and do not automatically assign README positions.
 
-The [three-family guide](coarse-taxonomy.md) defines the placement rules. The [paper master list](paper-master-list.md) gives one primary family for every record, and [data/classification.json](../data/classification.json) stores the same assignment for filtering.
+The three-stage overview distinguishes end-to-end video models, code world models, and an emerging design combining native 3D/4D state, dynamics, neural rendering and semantic control. Component contributions do not establish that a complete system realizes that design.
 
-Robotics is not a separate survey family. A robot or physics-engine setting appears only when it supports an executable-dynamics, world-program, or world-construction contribution.
+The existing [coarse-family guide](coarse-taxonomy.md) and `data/classification.json` remain auxiliary metadata for the [master list](paper-master-list.md): WorldCoder-type dynamics, Code-as-World-type proxy worlds with generative rendering, and VibeWorlding-type agentic 3D construction. These are not an alternative README organization.
+
+See [maintenance](literature/maintenance.md) for the single build command and [source review](literature/repo-check.md) for evidence and remaining limits.

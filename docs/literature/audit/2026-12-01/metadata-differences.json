@@ -1,0 +1,806 @@
+{
+  "checked_on": "2026-12-01",
+  "arxiv_differences": [
+    {
+      "id": "2609.32679",
+      "flags": [
+        "title",
+        "authors"
+      ],
+      "current_version": "https://arxiv.org/abs/2609.32679v2",
+      "old": {
+        "title": "The GUI Is Not the State: Diagnosing State Aliasing in GUI World Models",
+        "authors": [
+          "Dongsheng Liu",
+          "Chao Jin",
+          "Wenkui Yang",
+          "Hejin Wang",
+          "Junwei Yang",
+          "Zeren Zhang",
+          "Ziwei Chen",
+          "Huaibo Huang",
+          "Jie Cao",
+          "Ran He"
+        ],
+        "first_public_date": "2026-09-26"
+      },
+      "new": {
+        "title": "The GUI Is Not the State: Benchmarking Hidden-State Dependence in GUI World Models",
+        "authors": [
+          "Dongsheng Liu",
+          "Chao Jin",
+          "Wenkui Yang",
+          "Hejin Wang",
+          "Junwei Yang",
+          "Zeren Zhang",
+          "Ziwei Chen",
+          "Huaibo Huang",
+          "Junxian Duan",
+          "Jie Cao"
+        ],
+        "published": "2026-09-26T14:35:45Z"
+      }
+    },
+    {
+      "id": "2610.23826",
+      "flags": [
+        "authors"
+      ],
+      "current_version": "https://arxiv.org/abs/2610.23826v3",
+      "old": {
+        "title": "Self-Building Labs",
+        "authors": [
+          "Jiaru Bai",
+          "Yuchi Zhao",
+          "Han Hao",
+          "Miroslav Bogdanovic",
+          "Yang Cao",
+          "Varinia Bernales",
+          "Alán Aspuru-Guzik"
+        ],
+        "first_public_date": "2026-10-16"
+      },
+      "new": {
+        "title": "Self-Building Labs",
+        "authors": [
+          "Jiaru Bai",
+          "Yuchi Zhao",
+          "Yang Cao",
+          "Han Hao",
+          "Elia Savino",
+          "Miroslav Bogdanovic",
+          "Geyuan Xie",
+          "Xiaoman Guo",
+          "Derk H. W. ten Klooster",
+          "Simone Pilon",
+          "Timothy Noël",
+          "Varinia Bernales",
+          "Alán Aspuru-Guzik"
+        ],
+        "published": "2026-10-16T17:48:29Z"
+      }
+    },
+    {
+      "id": "2610.27690",
+      "flags": [
+        "authors"
+      ],
+      "current_version": "https://arxiv.org/abs/2610.27690v2",
+      "old": {
+        "title": "NeoWorld-3: From Pixels to Code-Defined Physical Worlds",
+        "authors": [
+          "Eachen Soong",
+          "Zijian Niu",
+          "Haoran Xu",
+          "Yihong Dong",
+          "Yunbo Wang",
+          "Xiaokang Yang"
+        ],
+        "first_public_date": "2026-10-20"
+      },
+      "new": {
+        "title": "NeoWorld-3: From Pixels to Code-Defined Physical Worlds",
+        "authors": [
+          "Eachen Soong",
+          "Zijian Niu",
+          "Haoran Xu",
+          "Haoan Yu",
+          "Yihong Dong",
+          "Yunbo Wang",
+          "Xiaokang Yang"
+        ],
+        "published": "2026-10-20T06:05:06Z"
+      }
+    },
+    {
+      "id": "2610.15166",
+      "flags": [
+        "authors"
+      ],
+      "current_version": "https://arxiv.org/abs/2610.15166v2",
+      "old": {
+        "title": "ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling",
+        "authors": [
+          "Xinge Peng",
+          "Zhen Fang",
+          "Ruibing Wang",
+          "Yongxuan Lv",
+          "Haodong Li",
+          "Guohui Zhang",
+          "Xiaoxiao Ma",
+          "Yiting Lu",
+          "Lin Chen",
+          "Zehui Che",
+          "Feng Zhao"
+        ],
+        "first_public_date": "2026-10-10"
+      },
+      "new": {
+        "title": "ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling",
+        "authors": [
+          "Xinge Peng",
+          "Zhen Fang",
+          "Ruibing Wang",
+          "Yongxuan Lv",
+          "Haodong Li",
+          "Guohui Zhang",
+          "Xiaoxiao Ma",
+          "Yiting Lu",
+          "Lin Chen",
+          "Zehui Chen",
+          "Jie Huang",
+          "Feng Zhao"
+        ],
+        "published": "2026-10-10T20:34:57Z"
+      }
+    },
+    {
+      "id": "2610.40339",
+      "flags": [
+        "authors"
+      ],
+      "current_version": "https://arxiv.org/abs/2610.40339v2",
+      "old": {
+        "title": "Wizard: Manipulate Any World in Real Time via Agentic Control",
+        "authors": [
+          "Yuzhe Wu",
+          "Zijun Lin",
+          "Yeying Jin"
+        ],
+        "first_public_date": "2026-10-29"
+      },
+      "new": {
+        "title": "Wizard: Manipulate Any World in Real Time via Agentic Control",
+        "authors": [
+          "Yuzhe Wu",
+          "Zijun Lin",
+          "Cheston Tan",
+          "Bihan Wen",
+          "Yeying Jin"
+        ],
+        "published": "2026-10-29T16:03:19Z"
+      }
+    },
+    {
+      "id": "2611.15789",
+      "flags": [
+        "authors"
+      ],
+      "current_version": "https://arxiv.org/abs/2611.15789v2",
+      "old": {
+        "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+        "authors": [
+          "Yuzhe Chen",
+          "Muxi Diao",
+          "Lele Yang",
+          "Wenbin Xu",
+          "Xuyang Liu",
+          "Qile Su",
+          "Changyi Liu",
+          "Jiankang Chen",
+          "Kaiyu Jiang",
+          "Haoyu Zhang",
+          "Hongyi Fu",
+          "Jianxiong Wang",
+          "Tianke Zhang",
+          "Haonan Fan",
+          "Yingxin Li",
+          "Bingyi Li",
+          "Xu Wang",
+          "Xuanyu Zheng",
+          "Bin Wen",
+          "Tingting Gao",
+          "Wentao Zhang",
+          "Jiale Cao"
+        ],
+        "first_public_date": "2026-11-11"
+      },
+      "new": {
+        "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+        "authors": [
+          "Yuzhe Chen",
+          "Muxi Diao",
+          "Lele Yang",
+          "Wenbin Xu",
+          "Xuyang Liu",
+          "Qile Su",
+          "Changyi Liu",
+          "Jiankang Chen",
+          "Kaiyu Jiang",
+          "Haoyu Zhang",
+          "Hongyi Fu",
+          "Jianxiong Wang",
+          "Tianke Zhang",
+          "Haonan Fan",
+          "Yingxin Li",
+          "Bingyi Li",
+          "Xu Wang",
+          "Xuanyu Zheng",
+          "Bin Wen",
+          "Tingting Gao",
+          "Jiale Cao"
+        ],
+        "published": "2026-11-11T18:02:07Z"
+      }
+    },
+    {
+      "id": "2611.12324",
+      "flags": [
+        "title"
+      ],
+      "current_version": "https://arxiv.org/abs/2611.12324v2",
+      "old": {
+        "title": "How Many Exposures Does a World Model Need? Learning Unseen Game Mechanics at Test Time",
+        "authors": [
+          "Ku Onoda",
+          "Haruto Kawano",
+          "Shota Takashiro",
+          "Kohei Hayashi"
+        ],
+        "first_public_date": "2026-11-09"
+      },
+      "new": {
+        "title": "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time",
+        "authors": [
+          "Ku Onoda",
+          "Haruto Kawano",
+          "Shota Takashiro",
+          "Kohei Hayashi"
+        ],
+        "published": "2026-11-09T12:45:40Z"
+      }
+    },
+    {
+      "id": "2610.25414",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2610.25414v1",
+      "old": {
+        "title": "UniState: Unifying Memory and Intervention for Controllable World Simulation",
+        "authors": [
+          "Jaeseok Jeong",
+          "Kyungmook Choi",
+          "Sohyun Chung",
+          "Youngsik Yun",
+          "Youngjung Uh"
+        ],
+        "first_public_date": "2026-10-22"
+      },
+      "new": {
+        "title": "UniState: Unifying Memory and Intervention for Controllable World Simulation",
+        "authors": [
+          "Jaeseok Jeong",
+          "Kyungmook Choi",
+          "Sohyun Chung",
+          "Youngsik Yun",
+          "Youngjung Uh"
+        ],
+        "published": "2026-10-18T17:12:56Z"
+      }
+    },
+    {
+      "id": "2603.03482",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2603.03482v2",
+      "old": {
+        "title": "Beyond Pixel Histories: World Models with Persistent 3D State",
+        "authors": [
+          "Samuel Garcin",
+          "Thomas Walker",
+          "Steven McDonagh",
+          "Tim Pearce",
+          "Hakan Bilen",
+          "Tianyu He",
+          "Kaixin Wang",
+          "Jiang Bian"
+        ],
+        "first_public_date": "2026-03-04"
+      },
+      "new": {
+        "title": "Beyond Pixel Histories: World Models with Persistent 3D State",
+        "authors": [
+          "Samuel Garcin",
+          "Thomas Walker",
+          "Steven McDonagh",
+          "Tim Pearce",
+          "Hakan Bilen",
+          "Tianyu He",
+          "Kaixin Wang",
+          "Jiang Bian"
+        ],
+        "published": "2026-03-03T19:58:31Z"
+      }
+    },
+    {
+      "id": "2606.09828",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2606.09828v2",
+      "old": {
+        "title": "Latent Spatial Memory for Video World Models",
+        "authors": [
+          "Weijie Wang",
+          "Haoyu Zhao",
+          "Yifan Yang",
+          "Feng Chen",
+          "Zeyu Zhang",
+          "Yefei He",
+          "Zicheng Duan",
+          "Donny Y. Chen",
+          "Yuqing Yang",
+          "Bohan Zhuang"
+        ],
+        "first_public_date": "2026-06-09"
+      },
+      "new": {
+        "title": "Latent Spatial Memory for Video World Models",
+        "authors": [
+          "Weijie Wang",
+          "Haoyu Zhao",
+          "Yifan Yang",
+          "Feng Chen",
+          "Zeyu Zhang",
+          "Yefei He",
+          "Zicheng Duan",
+          "Donny Y. Chen",
+          "Yuqing Yang",
+          "Bohan Zhuang"
+        ],
+        "published": "2026-06-08T17:59:54Z"
+      }
+    },
+    {
+      "id": "2603.06679",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2603.06679v2",
+      "old": {
+        "title": "MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines",
+        "authors": [
+          "Ryan Po",
+          "David Junhao Zhang",
+          "Amir Hertz",
+          "Gordon Wetzstein",
+          "Neal Wadhwa",
+          "Nataniel Ruiz"
+        ],
+        "first_public_date": "2026-03-06"
+      },
+      "new": {
+        "title": "MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines",
+        "authors": [
+          "Ryan Po",
+          "David Junhao Zhang",
+          "Amir Hertz",
+          "Gordon Wetzstein",
+          "Neal Wadhwa",
+          "Nataniel Ruiz"
+        ],
+        "published": "2026-03-03T18:58:17Z"
+      }
+    },
+    {
+      "id": "2607.26754",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2607.26754v1",
+      "old": {
+        "title": "StatePlay: State-Aware Game World Models for Mechanics-Consistent Generation",
+        "authors": [
+          "Zijun Lin",
+          "Zeqing Wang",
+          "Cheston Tan",
+          "Bihan Wen",
+          "Yeying Jin"
+        ],
+        "first_public_date": "2026-07-26"
+      },
+      "new": {
+        "title": "StatePlay: State-Aware Game World Models for Mechanics-Consistent Generation",
+        "authors": [
+          "Zijun Lin",
+          "Zeqing Wang",
+          "Cheston Tan",
+          "Bihan Wen",
+          "Yeying Jin"
+        ],
+        "published": "2026-07-29T10:49:30Z"
+      }
+    },
+    {
+      "id": "2607.27380",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2607.27380v2",
+      "old": {
+        "title": "VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System",
+        "authors": [
+          "Haodong Li",
+          "Tianfei Ren",
+          "Xiaoxiao Ma",
+          "Chunmei Qing",
+          "Zhen Fang",
+          "Sipeng He",
+          "Ziyu Guo",
+          "Haoyu Wu",
+          "Juanxi Tian",
+          "Yihang Zou",
+          "Ruichuan An",
+          "Dongzhi Jiang",
+          "Boxue Yang",
+          "Ji Xie",
+          "Xu Huang",
+          "Wenhao Yan",
+          "Jialv Zou",
+          "Zhengrong Yue",
+          "Yaxin Luo",
+          "Xiaotong Li",
+          "Yuzhu Wang",
+          "Junyan Ye",
+          "Jinjing Zhao",
+          "Zehui Chen",
+          "Lin Chen",
+          "Renye Yan",
+          "Feng Zhao",
+          "Pheng-Ann Heng"
+        ],
+        "first_public_date": "2026-07-27"
+      },
+      "new": {
+        "title": "VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System",
+        "authors": [
+          "Haodong Li",
+          "Tianfei Ren",
+          "Xiaoxiao Ma",
+          "Chunmei Qing",
+          "Zhen Fang",
+          "Sipeng He",
+          "Ziyu Guo",
+          "Haoyu Wu",
+          "Juanxi Tian",
+          "Yihang Zou",
+          "Ruichuan An",
+          "Dongzhi Jiang",
+          "Boxue Yang",
+          "Ji Xie",
+          "Xu Huang",
+          "Wenhao Yan",
+          "Jialv Zou",
+          "Zhengrong Yue",
+          "Yaxin Luo",
+          "Xiaotong Li",
+          "Yuzhu Wang",
+          "Junyan Ye",
+          "Jinjing Zhao",
+          "Zehui Chen",
+          "Lin Chen",
+          "Renye Yan",
+          "Feng Zhao",
+          "Pheng-Ann Heng"
+        ],
+        "published": "2026-07-29T18:38:23Z"
+      }
+    },
+    {
+      "id": "2611.26595",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2611.26595v2",
+      "old": {
+        "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+        "authors": [
+          "Yiyan Ji",
+          "Qixun Wang",
+          "Yang Shi",
+          "Zhuoran Zhang",
+          "Yifan Xu",
+          "Tengfei Liu",
+          "Yuqi Tang",
+          "Xiaohan Zhang",
+          "Shujie Li",
+          "Jiafu Tang",
+          "Xuanyu Zhu",
+          "Xinyu Liu",
+          "Yan He",
+          "Yushuo Guan",
+          "Zihao Wang",
+          "Xianghua Ying",
+          "Shixuan Liu",
+          "Haotian Wang",
+          "Wenjing Yang",
+          "Zhaoxiang Zhang",
+          "Yuanxing Zhang",
+          "Pengfei Wan",
+          "Jiaheng Liu"
+        ],
+        "first_public_date": "2026-11-20"
+      },
+      "new": {
+        "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
+        "authors": [
+          "Yiyan Ji",
+          "Qixun Wang",
+          "Yang Shi",
+          "Zhuoran Zhang",
+          "Yifan Xu",
+          "Tengfei Liu",
+          "Yuqi Tang",
+          "Xiaohan Zhang",
+          "Shujie Li",
+          "Jiafu Tang",
+          "Xuanyu Zhu",
+          "Xinyu Liu",
+          "Yan He",
+          "Yushuo Guan",
+          "Zihao Wang",
+          "Xianghua Ying",
+          "Shixuan Liu",
+          "Haotian Wang",
+          "Wenjing Yang",
+          "Zhaoxiang Zhang",
+          "Yuanxing Zhang",
+          "Pengfei Wan",
+          "Jiaheng Liu"
+        ],
+        "published": "2026-11-19T18:51:58Z"
+      }
+    },
+    {
+      "id": "2601.14674",
+      "flags": [
+        "authors",
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2601.14674v2",
+      "old": {
+        "title": "LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models",
+        "authors": [
+          "Mingyang Xie",
+          "Naeemullah Khan",
+          "Tianyi Wang",
+          "Nitesh Dhingra",
+          "Seonghyeon Nam",
+          "Hongyi Yang",
+          "Zhuo Hui",
+          "Christopher A. Metzler",
+          "Andrea Vedaldi",
+          "Hamed Pirsiavash"
+        ],
+        "first_public_date": "2026-01-15"
+      },
+      "new": {
+        "title": "LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models",
+        "authors": [
+          "Mingyang Xie",
+          "Numair Khan",
+          "Tianfu Wang",
+          "Naina Dhingra",
+          "Seonghyeon Nam",
+          "Haitao Yang",
+          "Zhuo Hui",
+          "Christopher Metzler",
+          "Andrea Vedaldi",
+          "Hamed Pirsiavash",
+          "Lei Luo"
+        ],
+        "published": "2026-01-21T05:46:03Z"
+      }
+    },
+    {
+      "id": "2511.01266",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2511.01266v5",
+      "old": {
+        "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+        "authors": [
+          "Joonghyuk Shin",
+          "Zhengqi Li",
+          "Richard Zhang",
+          "Jun-Yan Zhu",
+          "Jaesik Park",
+          "Eli Shechtman",
+          "Xun Huang"
+        ],
+        "first_public_date": "2026"
+      },
+      "new": {
+        "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+        "authors": [
+          "Joonghyuk Shin",
+          "Zhengqi Li",
+          "Richard Zhang",
+          "Jun-Yan Zhu",
+          "Jaesik Park",
+          "Eli Shechtman",
+          "Xun Huang"
+        ],
+        "published": "2025-11-03T06:37:53Z"
+      }
+    },
+    {
+      "id": "2412.02700",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2412.02700v2",
+      "old": {
+        "title": "Motion Prompting: Controlling Video Generation with Motion Trajectories",
+        "authors": [
+          "Daniel Geng",
+          "Charles Herrmann",
+          "Junhwa Hur",
+          "Forrester Cole",
+          "Serena Zhang",
+          "Tobias Pfaff",
+          "Tatiana Lopez-Guevara",
+          "Carl Doersch",
+          "Yusuf Aytar",
+          "Michael Rubinstein",
+          "Chen Sun",
+          "Oliver Wang",
+          "Andrew Owens",
+          "Deqing Sun"
+        ],
+        "first_public_date": "2025"
+      },
+      "new": {
+        "title": "Motion Prompting: Controlling Video Generation with Motion Trajectories",
+        "authors": [
+          "Daniel Geng",
+          "Charles Herrmann",
+          "Junhwa Hur",
+          "Forrester Cole",
+          "Serena Zhang",
+          "Tobias Pfaff",
+          "Tatiana Lopez-Guevara",
+          "Carl Doersch",
+          "Yusuf Aytar",
+          "Michael Rubinstein",
+          "Chen Sun",
+          "Oliver Wang",
+          "Andrew Owens",
+          "Deqing Sun"
+        ],
+        "published": "2024-12-03T18:59:56Z"
+      }
+    },
+    {
+      "id": "2610.25276",
+      "flags": [
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2610.25276v1",
+      "old": {
+        "title": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion",
+        "authors": [
+          "Yushi Lan",
+          "Zeren Jiang",
+          "Koichi Namekata",
+          "Xingang Pan",
+          "Chuanxia Zheng",
+          "Andrea Vedaldi"
+        ],
+        "first_public_date": "2026-10-22"
+      },
+      "new": {
+        "title": "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion",
+        "authors": [
+          "Yushi Lan",
+          "Zeren Jiang",
+          "Koichi Namekata",
+          "Xingang Pan",
+          "Chuanxia Zheng",
+          "Andrea Vedaldi"
+        ],
+        "published": "2026-10-18T13:47:01Z"
+      }
+    },
+    {
+      "id": "2510.02387",
+      "flags": [
+        "authors",
+        "date"
+      ],
+      "current_version": "https://arxiv.org/abs/2510.02387v1",
+      "old": {
+        "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+        "authors": [
+          "Meta FAIR CodeGen Team"
+        ],
+        "first_public_date": "2025-10-02"
+      },
+      "new": {
+        "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+        "authors": [
+          " FAIR CodeGen team",
+          "Jade Copet",
+          "Quentin Carbonneaux",
+          "Gal Cohen",
+          "Jonas Gehring",
+          "Jacob Kahn",
+          "Jannik Kossen",
+          "Felix Kreuk",
+          "Emily McMilin",
+          "Michel Meyer",
+          "Yuxiang Wei",
+          "David Zhang",
+          "Kunhao Zheng",
+          "Jordi Armengol-Estapé",
+          "Pedram Bashiri",
+          "Maximilian Beck",
+          "Pierre Chambon",
+          "Abhishek Charnalia",
+          "Chris Cummins",
+          "Juliette Decugis",
+          "Zacharias V. Fisches",
+          "François Fleuret",
+          "Fabian Gloeckle",
+          "Alex Gu",
+          "Michael Hassid",
+          "Daniel Haziza",
+          "Badr Youbi Idrissi",
+          "Christian Keller",
+          "Rahul Kindi",
+          "Hugh Leather",
+          "Gallil Maimon",
+          "Aram Markosyan",
+          "Francisco Massa",
+          "Pierre-Emmanuel Mazaré",
+          "Vegard Mella",
+          "Naila Murray",
+          "Keyur Muzumdar",
+          "Peter O'Hearn",
+          "Matteo Pagliardini",
+          "Dmitrii Pedchenko",
+          "Tal Remez",
+          "Volker Seeker",
+          "Marco Selvi",
+          "Oren Sultan",
+          "Sida Wang",
+          "Luca Wehrstedt",
+          "Ori Yoran",
+          "Lingming Zhang",
+          "Taco Cohen",
+          "Yossi Adi",
+          "Gabriel Synnaeve"
+        ],
+        "published": "2025-09-30T21:47:10Z"
+      }
+    }
+  ],
+  "other_ids": [
+    "mundo",
+    "genrender",
+    "deepmind2026genie4"
+  ]
+}

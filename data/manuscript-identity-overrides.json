@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-12-01",
+  "scope": "Reviewed exceptions only; expected input fields guard against stale aliases. Bibliographic metadata remains in papers.json.",
+  "overrides": {
+    "odyssey2026odyssey2": {
+      "id": "odyssey2",
+      "expected_fields": {
+        "title": "{Odyssey-2: Real-Time Interactive Video World Simulation}",
+        "author": "{Odyssey AI}",
+        "year": "2026",
+        "howpublished": "\\url{https://odyssey.systems}"
+      },
+      "evidence_url": "https://odyssey.systems/introducing-odyssey-2",
+      "note": "The manuscript gives only the company homepage and a paraphrased title/year. Verified against the 2025-10-27 Odyssey-2 announcement; do not silently substitute Odyssey-2 Max."
+    },
+    "worldlabs2025marble": {
+      "id": "marble",
+      "expected_fields": {
+        "title": "{Marble: Persistent 3D World Generation and Exportable Spatial Assets}",
+        "author": "{World Labs}",
+        "year": "2026",
+        "howpublished": "\\url{https://www.worldlabs.ai}"
+      },
+      "evidence_url": "https://worldlabs.ai/blog/marble-world-model",
+      "note": "The manuscript gives only the company homepage and a paraphrased title/year. Verified against the 2025-11-12 Marble announcement."
+    }
+  }
+}
