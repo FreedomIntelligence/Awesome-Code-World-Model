@@ -1,0 +1,94 @@
+/* ==========================================================================
+   03 · Modeling Method (In Progress) — Minimalist Subpage Styles
+   Zero magenta/rose accents. Uses --pwm-sand-* and shared monochrome tokens.
+   ========================================================================== */
+
+.wip-stage {
+  padding: 72px 0 64px;
+  border-bottom: 0.5px solid var(--border-soft);
+}
+
+.wip-card {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wip-title {
+  margin: 0;
+  font-size: clamp(30px, 4.1vw, 44px);
+  line-height: 1.12;
+  font-weight: 560;
+  letter-spacing: -0.032em;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+html.zh .wip-title {
+  letter-spacing: -0.02em;
+}
+
+.wip-sub {
+  margin: 16px 0 26px;
+  max-width: 600px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.wip-notice {
+  width: 100%;
+  text-align: left;
+  background: var(--pwm-sand-bg);
+  border: 0.5px solid var(--pwm-sand-border);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 26px;
+}
+
+.wip-notice__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.wip-sand-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 0.5px solid var(--pwm-sand-border);
+  color: var(--pwm-sand-ink);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.wip-notice__meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--pwm-sand-ink);
+}
+
+.wip-notice__body {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.wip-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}

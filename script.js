@@ -1,0 +1,384 @@
+/* ==========================================================================
+   Toward Programmable World Models — Homepage Interactions & Hero Field
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  const BIBTEX = `@article{toward_programmable_world_models_2026,
+  title   = {Toward Programmable World Models: State, Dynamics, and Rendering Beyond Video Generation},
+  year    = {2026},
+  url     = {https://github.com/FreedomIntelligence/Awesome-Code-World-Model}
+}`;
+
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => {
+      el.hidden = true;
+    }, 2400);
+  }
+
+  async function copyBibTeX() {
+    try {
+      await navigator.clipboard.writeText(BIBTEX);
+      showToast('BibTeX copied to clipboard');
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = BIBTEX;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      showToast('BibTeX copied to clipboard');
+    }
+  }
+
+  ['copyBibBtn', 'footerCopyBibBtn'].forEach((id) => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', copyBibTeX);
+  });
+
+  // Click-to-toggle illumination on institution logos
+  document.querySelectorAll('.affil-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const wasLit = btn.classList.contains('is-lit');
+      document.querySelectorAll('.affil-btn').forEach((b) => b.classList.remove('is-lit'));
+      if (!wasLit) btn.classList.add('is-lit');
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     1. Subtle Perspective World-State Lattice on Pure Black
+     ------------------------------------------------------------------------ */
+  const canvas = document.getElementById('heroField');
+  if (canvas && canvas.getContext) {
+    const ctx = canvas.getContext('2d');
+    const prefersReduced =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let w = 0;
+    let h = 0;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let mouseX = 0;
+    let mouseY = 0;
+    let targetX = 0;
+    let targetY = 0;
+
+    const nodes = Array.from({ length: 42 }, (_, i) => ({
+      x: ((i * 73) % 100) / 100,
+      y: ((i * 41 + 17) % 100) / 100,
+      r: i % 5 === 0 ? 1.9 : 1.15,
+      phase: i * 0.7,
+      speed: 0.25 + (i % 7) * 0.06,
+    }));
+
+    function resize() {
+      const rect = canvas.getBoundingClientRect();
+      w = Math.max(1, rect.width);
+      h = Math.max(1, rect.height);
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function draw(ts) {
+      const t = ts * 0.00042;
+      mouseX += (targetX - mouseX) * 0.04;
+      mouseY += (targetY - mouseY) * 0.04;
+
+      ctx.clearRect(0, 0, w, h);
+
+      const horizonY = h * 0.52 + mouseY * 14;
+      const vanishX = w * 0.5 + mouseX * 26;
+
+      ctx.save();
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.045)';
+      ctx.lineWidth = 1;
+
+      const cols = 14;
+      for (let i = -cols; i <= cols; i++) {
+        const spread = i / cols;
+        const bottomX = vanishX + spread * w * 1.35;
+        ctx.beginPath();
+        ctx.moveTo(vanishX + spread * 46, horizonY);
+        ctx.lineTo(bottomX, h + 40);
+        ctx.stroke();
+      }
+
+      const rows = 9;
+      for (let r = 1; r <= rows; r++) {
+        const p = Math.pow(r / rows, 2.05);
+        const y = horizonY + p * (h - horizonY + 30);
+        ctx.strokeStyle = `rgba(255, 255, 255, ${(0.016 + p * 0.038).toFixed(3)})`;
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(w, y);
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      const pts = nodes.map((n) => ({
+        x: n.x * w + Math.sin(t * n.speed + n.phase) * 14 + mouseX * 16,
+        y: n.y * h + Math.cos(t * n.speed + n.phase) * 10 + mouseY * 10,
+        r: n.r,
+        alpha: 0.14 + 0.14 * Math.sin(t * 1.3 + n.phase),
+      }));
+
+      ctx.lineWidth = 0.7;
+      for (let i = 0; i < pts.length; i++) {
+        for (let j = i + 1; j < pts.length; j++) {
+          const dist = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+          if (dist < 145) {
+            const a = (1 - dist / 145) * 0.075;
+            ctx.strokeStyle = `rgba(255, 255, 255, ${a.toFixed(3)})`;
+            ctx.beginPath();
+            ctx.moveTo(pts[i].x, pts[i].y);
+            ctx.lineTo(pts[j].x, pts[j].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      for (const p of pts) {
+        ctx.fillStyle = `rgba(255, 255, 255, ${p.alpha.toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      if (!prefersReduced) requestAnimationFrame(draw);
+    }
+
+    resize();
+    window.addEventListener('resize', resize);
+    window.addEventListener('pointermove', (e) => {
+      targetX = e.clientX / Math.max(1, window.innerWidth) - 0.5;
+      targetY = e.clientY / Math.max(1, window.innerHeight) - 0.5;
+    });
+
+    if (prefersReduced) draw(0);
+    else requestAnimationFrame(draw);
+  }
+
+  /* ------------------------------------------------------------------------
+     2. Interactive Survey Blueprint (Sec 2–9 from main.tex)
+     ------------------------------------------------------------------------ */
+  const SECTIONS = {
+    sec02: {
+      meta: 'SECTION 2 · 39 SOURCES',
+      title: 'How end-to-end video models, Code WMs, and native 3D/4D components complement each other.',
+      subsecs: ['2.1 Behavioral Probes', '2.2 Stage 1–3 Spectrum', '2.3 Two-Timescale Loop'],
+      systems: ['Genie 4', 'DreamDojo', 'CWM', 'PWM', 'PlayGen2'],
+      href: './survey/?part=02#library',
+      linkText: 'Explore Sec 2 in Survey Atlas →',
+    },
+    sec03: {
+      meta: 'SECTION 3 · 44 SOURCES',
+      title: 'What persists beyond the current camera view—from symbolic ledgers to 3D/4D spatial memory.',
+      subsecs: ['3.1 Symbolic Tables & Proxies', '3.2 Native 3D/4D Memory', '3.3 Off-Screen Persistence'],
+      systems: ['State World Models', 'WorldRuler', 'PlayGen2', 'Spatia', 'Aeon'],
+      href: './survey/?part=03#library',
+      linkText: 'Explore Sec 3 in Survey Atlas →',
+    },
+    sec04: {
+      meta: 'SECTION 4 · 51 SOURCES',
+      title: 'Who computes action consequences and resolves conflicts between rules, physics, and video.',
+      subsecs: ['4.1 Program & Engine Execution', '4.2 Learned 3D/4D Dynamics', '4.3 MLLM Controllers', '4.4 State Authority'],
+      systems: ['CWM', 'PWM', 'Matrix-Game 4.0', 'PointWorld', 'PRIO'],
+      href: './survey/?part=04#library',
+      linkText: 'Explore Sec 4 in Survey Atlas →',
+    },
+    sec05: {
+      meta: 'SECTION 5 · 53 SOURCES',
+      title: 'Projecting evolving state into streaming video while curbing revisit drift and proxy leakage.',
+      subsecs: ['5.1 Conditioning & Geometric Memory', '5.2 Sim-to-Real & Streaming', '5.3 Proxy Leakage'],
+      systems: ['CWM 2', 'EdenLive', 'MemoRenderer', 'ContextRenderer', 'WorldDraft'],
+      href: './survey/?part=05#library',
+      linkText: 'Explore Sec 5 in Survey Atlas →',
+    },
+    sec06: {
+      meta: 'SECTION 6 · 35 SOURCES',
+      title: 'Guarded observation writeback, localized runtime editing, save/load, and live semantic steering.',
+      subsecs: ['6.1 Writeback Gating', '6.2 World Editing & Save/Load', '6.3 Live Steering'],
+      systems: ['UniState', 'WorldEditing', 'BoxWorld', 'WorldRuler'],
+      href: './survey/?part=06#library',
+      linkText: 'Explore Sec 6 in Survey Atlas →',
+    },
+    sec07: {
+      meta: 'SECTION 7 · 52 SOURCES',
+      title: 'Evaluating beyond rendering quality: state fidelity, counterfactual compliance, and embodied utility.',
+      subsecs: ['7.1 B1–B4 Evaluation Hierarchy', '7.2 Evaluation Pitfalls & Gaps'],
+      systems: ['WorldState-Bench', 'WROP', 'WRBench', 'WorldProbe', 'GenToSim'],
+      href: './survey/?part=07#library',
+      linkText: 'Explore Sec 7 Benchmarks →',
+    },
+    sec08: {
+      meta: 'SECTIONS 8–9 · APPLICATIONS & FRONTIER',
+      title: 'Downstream deployment in robotics, driving, and interactive worlds—plus five open trade-offs.',
+      subsecs: ['8.1 Embodied Robotics', '8.2 Autonomous Driving', '8.3 Interactive Sandboxes', '9.2 Open Problems'],
+      systems: ['Real-to-Sim Twins', 'Adaptive Code–Neural Boundaries', 'Simulation-Supervised Learning'],
+      href: './survey/#library',
+      linkText: 'Browse Full 297-Source Atlas →',
+    },
+  };
+
+  const bpTabs = document.querySelectorAll('.bp-tab');
+  const bpMeta = document.getElementById('bpMeta');
+  const bpTitle = document.getElementById('bpTitle');
+  const bpSubsecs = document.getElementById('bpSubsecs');
+  const bpSystems = document.getElementById('bpSystems');
+  const bpLink = document.getElementById('bpLink');
+
+  bpTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const data = SECTIONS[tab.dataset.sec];
+      if (!data) return;
+
+      bpTabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', String(active));
+      });
+
+      if (bpMeta) bpMeta.textContent = data.meta;
+      if (bpTitle) bpTitle.textContent = data.title;
+      if (bpSubsecs) bpSubsecs.innerHTML = data.subsecs.map((s) => `<span>${s}</span>`).join('');
+      if (bpSystems) bpSystems.innerHTML = data.systems.map((s) => `<span>${s}</span>`).join('');
+      if (bpLink) {
+        bpLink.setAttribute('href', data.href);
+        bpLink.textContent = data.linkText;
+      }
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     3. Interactive Behavioral Probes (Case A & Case B)
+     ------------------------------------------------------------------------ */
+  const PROBES = {
+    caseA: {
+      file: 'case_a_rule_edit.py',
+      modes: [
+        {
+          btn: 'Switch to Edited Rule',
+          code: `def on_interact(state, action="use_key"):
+    if state.inventory.has("brass_key"):
+        state.door.locked = False
+        state.door.open = True`,
+          state: 'inventory = ["brass_key"] · door.open = true',
+          videoVerdict: 'Matches prior',
+          videoDesc: 'Standard rule matches visual statistics—both models open the door.',
+          pwmVerdict: 'Executes rule',
+          pwmDesc: 'State updates deterministically before passing open-door geometry to the renderer.',
+        },
+        {
+          btn: 'Restore Standard Rule',
+          code: `def on_interact(state, action="use_key"):
+    # Edited rule: key now jams the lock
+    if state.inventory.has("brass_key"):
+        state.door.locked = True
+        state.alarm.triggered = True`,
+          state: 'inventory = ["brass_key"] · door.locked = true · alarm = true',
+          videoVerdict: 'Collapses to prior (32%)',
+          videoDesc: 'Identical frames collapse back to opening the door, ignoring the edited rule.',
+          pwmVerdict: 'Enforces edit (92%)',
+          pwmDesc: 'Edited transition runs first: the door stays locked and the alarm propagates.',
+        },
+      ],
+    },
+    caseB: {
+      file: 'case_b_offscreen.py',
+      modes: [
+        {
+          btn: 'Pan Away 38 Ticks',
+          code: `# Tick t = 04 · Camera on workbench
+state.objects["red_cube"].pos = (1.2, 0.8, 0.0)
+state.objects["lamp"].powered = False`,
+          state: 'camera = "bench" · red_cube = (1.2, 0.8) · lamp = off',
+          videoVerdict: 'Locally coherent',
+          videoDesc: 'Inside the active frame window, both models preserve cube placement and lighting.',
+          pwmVerdict: 'Committed to state',
+          pwmDesc: 'Coordinates and lamp state persist outside the frame buffer.',
+        },
+        {
+          btn: 'Reset Camera',
+          code: `# Tick t = 42 · Return after 38 off-screen ticks
+camera.pan_to("hallway", ticks=38)
+camera.pan_to("bench")
+assert state.objects["red_cube"].pos == (1.2, 0.8, 0.0)`,
+          state: 'ticks_occluded = 38 · red_cube = intact · lamp = off',
+          videoVerdict: 'Revisit drift',
+          videoDesc: 'Once frames leave context, object placement and lighting drift on revisit.',
+          pwmVerdict: 'Zero drift',
+          pwmDesc: 'Re-projecting persistent state restores exact geometry and earlier edits.',
+        },
+      ],
+    },
+  };
+
+  let activeProbe = 'caseA';
+  let probeVariant = 0;
+
+  const probeTabs = document.querySelectorAll('.probe-tab');
+  const probeCodeTitle = document.getElementById('probeCodeTitle');
+  const probeToggleBtn = document.getElementById('probeToggleBtn');
+  const probeCode = document.getElementById('probeCode');
+  const probeStateLine = document.getElementById('probeStateLine');
+  const probeVideoVerdict = document.getElementById('probeVideoVerdict');
+  const probeVideoDesc = document.getElementById('probeVideoDesc');
+  const probePwmVerdict = document.getElementById('probePwmVerdict');
+  const probePwmDesc = document.getElementById('probePwmDesc');
+
+  function renderProbe() {
+    const p = PROBES[activeProbe];
+    if (!p) return;
+    const m = p.modes[probeVariant];
+    if (probeCodeTitle) probeCodeTitle.textContent = p.file;
+    if (probeToggleBtn) probeToggleBtn.textContent = m.btn;
+    if (probeCode) probeCode.textContent = m.code;
+    if (probeStateLine) probeStateLine.textContent = m.state;
+    if (probeVideoVerdict) probeVideoVerdict.textContent = m.videoVerdict;
+    if (probeVideoDesc) probeVideoDesc.textContent = m.videoDesc;
+    if (probePwmVerdict) probePwmVerdict.textContent = m.pwmVerdict;
+    if (probePwmDesc) probePwmDesc.textContent = m.pwmDesc;
+  }
+
+  probeTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      activeProbe = tab.dataset.probe;
+      probeVariant = 0;
+      probeTabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', String(active));
+      });
+      renderProbe();
+    });
+  });
+
+  if (probeToggleBtn) {
+    probeToggleBtn.addEventListener('click', () => {
+      probeVariant = probeVariant === 0 ? 1 : 0;
+      renderProbe();
+    });
+  }
+
+  renderProbe();
+
+  // Render real LaTeX math equations with KaTeX once loaded
+  function renderMath() {
+    if (!window.katex) return;
+    document.querySelectorAll('[data-tex]').forEach((el) => {
+      try {
+        window.katex.render(el.dataset.tex, el, { throwOnError: false, displayMode: false });
+      } catch {}
+    });
+  }
+  if (document.readyState === 'complete') renderMath();
+  else window.addEventListener('load', renderMath);
+})();

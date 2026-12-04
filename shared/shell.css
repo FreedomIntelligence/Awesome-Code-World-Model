@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Toward Programmable World Models — Minimal Borderless Corner Navigation
+   Pure #000000 gallery ground, Geist + Geist Mono, no top bar.
+   ========================================================================== */
+
+:root {
+  --pwm-bg: #000000;
+  --pwm-surface: #0a0a0c;
+  --pwm-surface-2: #121216;
+  --pwm-ink: #f5f5f5;
+  --pwm-ink-2: #9ca3af;
+  --pwm-ink-3: #646a73;
+  --pwm-line: rgba(255, 255, 255, 0.09);
+  --pwm-line-strong: rgba(255, 255, 255, 0.18);
+  --pwm-accent: #e2e8f0;
+  --pwm-live: #6ee7b7;
+  --pwm-font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --pwm-font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --pwm-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 10px 16px;
+  background: var(--pwm-ink);
+  color: var(--pwm-bg);
+  font-size: 13px;
+  font-weight: 500;
+  z-index: 9999;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+.pwm-corner-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px clamp(24px, 4.5vw, 56px);
+  pointer-events: none;
+  background: transparent;
+  border: none;
+}
+
+.pwm-corner-nav__brand,
+.pwm-corner-nav__links {
+  pointer-events: auto;
+}
+
+.pwm-corner-nav__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--pwm-ink);
+  text-decoration: none;
+  font-family: var(--pwm-font-mono);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.78;
+  transition: opacity 0.2s ease;
+}
+
+.pwm-corner-nav__brand:hover {
+  opacity: 1;
+}
+
+.pwm-corner-nav__mark {
+  display: inline-grid;
+  grid-template-columns: repeat(2, 5px);
+  gap: 2.5px;
+}
+
+.pwm-corner-nav__mark span {
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  background: currentColor;
+  display: block;
+}
+
+.pwm-corner-nav__mark span:nth-child(3) {
+  opacity: 0.32;
+}
+
+.pwm-corner-nav__links {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 2.6vw, 34px);
+}
+
+.pwm-corner-nav__link {
+  color: var(--pwm-ink-2);
+  text-decoration: none;
+  font-family: var(--pwm-font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.pwm-corner-nav__link:hover,
+.pwm-corner-nav__link.is-active {
+  color: #ffffff;
+}
+
+.pwm-corner-nav__link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.pwm-corner-nav__ext {
+  opacity: 0.5;
+  margin-left: 2px;
+  font-size: 11px;
+}
+
+@media (max-width: 680px) {
+  .pwm-corner-nav {
+    padding: 20px;
+  }
+  .pwm-corner-nav__links {
+    gap: 16px;
+  }
+  .pwm-corner-nav__link {
+    font-size: 13px;
+  }
+}
