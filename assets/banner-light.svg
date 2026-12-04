@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180" fill="none"><g transform="translate(118,45.5)"><path d="M0 0 H26 V14 H14 V74 H26 V88 H0 Z" fill="#111111"/><rect x="34" y="24" width="40" height="40" fill="#111111"/><path d="M108 0 H82 V14 H94 V74 H82 V88 H108 Z" fill="#111111"/></g><text x="258" y="97" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Code World Models</text><text x="262" y="131" fill="#6B6B6B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500">Survey  /  Benchmarks  /  Open Models</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 240" fill="none">
+  <defs>
+    <radialGradient id="pwmWhiteGlow" cx="50%" cy="44%" r="62%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#fafafa"/>
+      <stop offset="100%" stop-color="#f4f4f5"/>
+    </radialGradient>
+    <clipPath id="bannerClipLight">
+      <rect width="1120" height="240" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClipLight)">
+    <rect width="1120" height="240" fill="url(#pwmWhiteGlow)"/>
+
+    <!-- Subtle Perspective State Lattice -->
+    <g stroke="#000000" stroke-opacity="0.05" stroke-width="1">
+      <line x1="560" y1="116" x2="40" y2="240"/>
+      <line x1="560" y1="116" x2="210" y2="240"/>
+      <line x1="560" y1="116" x2="385" y2="240"/>
+      <line x1="560" y1="116" x2="560" y2="240"/>
+      <line x1="560" y1="116" x2="735" y2="240"/>
+      <line x1="560" y1="116" x2="910" y2="240"/>
+      <line x1="560" y1="116" x2="1080" y2="240"/>
+      <line x1="0" y1="150" x2="1120" y2="150" stroke-opacity="0.03"/>
+      <line x1="0" y1="188" x2="1120" y2="188" stroke-opacity="0.04"/>
+      <line x1="0" y1="224" x2="1120" y2="224" stroke-opacity="0.05"/>
+    </g>
+
+    <!-- Minimal PWM Mark -->
+    <g transform="translate(40, 32)" opacity="0.88">
+      <rect x="0" y="0" width="6" height="6" rx="1.2" fill="#09090b"/>
+      <rect x="9" y="0" width="6" height="6" rx="1.2" fill="#09090b"/>
+      <rect x="0" y="9" width="6" height="6" rx="1.2" fill="#09090b" opacity="0.3"/>
+      <rect x="9" y="9" width="6" height="6" rx="1.2" fill="#09090b"/>
+      <text x="26" y="12.5" fill="#09090b" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="2.2">PWM</text>
+    </g>
+
+    <!-- Option A: Upright Newsreader Editorial Serif + DM Sans -->
+    <text x="560" y="128" text-anchor="middle" fill="#09090b" font-family="'Newsreader', Georgia, 'Times New Roman', serif" font-size="56" font-weight="400" letter-spacing="-1.6">Toward Programmable World Models</text>
+
+    <text x="560" y="168" text-anchor="middle" fill="#3f3f46" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="300" letter-spacing="-0.2">State, Dynamics, and Rendering Beyond Video Generation</text>
+
+    <rect x="0.5" y="0.5" width="1119" height="239" rx="13.5" stroke="#000000" stroke-opacity="0.09"/>
+  </g>
+</svg>

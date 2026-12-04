@@ -5,23 +5,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Code World Models — Survey · Benchmarks · Open Models" src="assets/banner-light.svg" width="100%">
+    <img alt="Toward Programmable World Models — State, Dynamics, and Rendering Beyond Video Generation" src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
 <p>
-  An open research hub for <strong>Code World Models</strong> · <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
-</p>
-
-<p>
-  <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/"><img src="https://img.shields.io/badge/01_Survey_%26_Atlas-Live_Hub-444444?style=for-the-badge&labelColor=111111" alt="01 Survey &amp; Atlas — Live Hub"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/02_Benchmarks-In_Progress-9e9e9e?style=for-the-badge&labelColor=111111" alt="02 Benchmarks — In Progress"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/03_Open_Models-In_Progress-9e9e9e?style=for-the-badge&labelColor=111111" alt="03 Open Models — In Progress"></a>
+  <strong>Toward Programmable World Models</strong> · <a href="https://michaelcao0.github.io/program-world-models.github.io/">Project Page ↗</a> · <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/">Interactive Atlas ↗</a> · <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-297-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -32,7 +26,7 @@
 <a id="upcoming-releases"></a>
 ## Our Series of Work
 
-As coding agents become increasingly capable of writing, executing, and refining complex programs, **code** is emerging as a principled substrate for world modeling—providing **explicit dynamics, persistent state, and programmable interaction** beyond pixel prediction.
+Coherent video frames alone do not guarantee that off-screen changes persist or constrain future actions. **Programmable world models** make selected state variables and transition mechanisms explicit so running worlds can be inspected, queried, and modified—while generative neural renderers synthesize visual appearance and fine-scale motion. Within this space, **Code World Models** (Stage 2) form our primary focus alongside end-to-end video models (Stage 1) and native 3D/4D spatial–neural designs (Stage 3).
 
 > [!NOTE]
 > **Our Mission** — Despite rapid progress, code world modeling remains fragmented, with ad-hoc interfaces across coding agents, executable state engines, and renderers that rarely adapt cleanly across settings. Through this series of open works, we aim to establish a coherent research foundation with **unified, adaptive interfaces and principled standards** for the field.

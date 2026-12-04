@@ -252,7 +252,7 @@ def annotated_catalogue(data):
             lines.append(f"| {display_date(p)} | [{label}]({p['source_url']}) | {md(p['summary'])} | {p['scope']} | {DEPTHS[p['review_depth']]} |")
     return '\n'.join(lines) + '\n'
 
-def badge(label, value, color='#6c8ba8', left_color='#4a5568'):
+def badge(label, value, color='#18181b', left_color='#000000'):
     left = max(42, len(label) * 7 + 16)
     right = max(36, len(value) * 7 + 16) if value else 0
     title = escape(f'{label}: {value}' if value else label)
@@ -260,7 +260,7 @@ def badge(label, value, color='#6c8ba8', left_color='#4a5568'):
   <title>{title}</title>
   <rect width="{left + right}" height="20" fill="{color}"/>
   <rect width="{left}" height="20" fill="{left_color if value else color}"/>
-  <g fill="#fff" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11">
+  <g fill="#f5f5f5" text-anchor="middle" font-family="'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">
     <text x="{left / 2:g}" y="14">{escape(label)}</text>
     <text x="{left + right / 2:g}" y="14">{escape(value)}</text>
   </g>
@@ -271,31 +271,32 @@ def badges(data, survey_links):
     specs = {'sources': ('Sources', str(len(data['papers']))), 'topics': ('Reading parts', str(len(json.loads((ROOT / 'data/reading-view.json').read_text())['paper_sections']))),
              'cutoff': ('Literature', data['literature_cutoff']), 'contributions': ('Contributions', 'welcome'),
              'arxiv': ('arXiv', ''), 'paper': ('Paper', ''), 'project': ('Project', '')}
-    colors = {'arxiv': '#b47b7b', 'paper': '#7b8a97', 'project': '#7b9a8d'}
-    output = {ROOT / f'assets/badges/{name}.svg': badge(label, value, colors.get(name, '#6c8ba8'))
+    colors = {'arxiv': '#18181b', 'paper': '#18181b', 'project': '#18181b'}
+    output = {ROOT / f'assets/badges/{name}.svg': badge(label, value, colors.get(name, '#27272a'))
               for name, (label, value) in specs.items()}
-    output[ROOT / 'assets/badges/survey-arxiv.svg'] = badge('arXiv', 'Paper' if survey_links['arxiv_url'] else '—', '#8c96a0', '#4a5568')
-    output[ROOT / 'assets/badges/survey-citations.svg'] = badge('Semantic Scholar Citations', '—', '#8c96a0', '#4a5568')
+    output[ROOT / 'assets/badges/survey-arxiv.svg'] = badge('arXiv', 'Paper' if survey_links['arxiv_url'] else '—', '#27272a', '#000000')
+    output[ROOT / 'assets/badges/survey-citations.svg'] = badge('Semantic Scholar Citations', '—', '#27272a', '#000000')
     return output
 
 def badge_row(data, survey_links):
     repo = 'https://github.com/FreedomIntelligence/Awesome-Code-World-Model'
     survey_badge = (
-        ('https://img.shields.io/badge/Survey-PDF-b47b7b?style=flat-square&labelColor=4a5568',
+        ('https://img.shields.io/badge/Survey-PDF-18181b?style=flat-square&labelColor=000000',
          'Survey PDF', survey_links['arxiv_url'])
         if survey_links['arxiv_url'] else
-        ('https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568',
+        ('https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000',
          'Survey PDF coming soon', '#research-series')
     )
     items = [
-        (f"https://img.shields.io/badge/Papers-{len(data['papers'])}-6c8ba8?style=flat-square&labelColor=4a5568", 'Papers', '#paper-collection'),
+        ('https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000', 'Project Page', 'https://michaelcao0.github.io/program-world-models.github.io/'),
+        ('https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000', 'Interactive Atlas', 'https://michaelcao0.github.io/program-world-models.github.io/survey/'),
         survey_badge,
-        ('https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d', 'GitHub stars', f'{repo}/stargazers'),
-        ('https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568', 'PRs welcome', 'CONTRIBUTING.md'),
+        ('https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a', 'GitHub stars', f'{repo}/stargazers'),
+        ('https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000', 'PRs welcome', 'CONTRIBUTING.md'),
     ]
     if survey_links['semantic_scholar_url']:
         scholar_badge = (survey_links['semantic_scholar_citations_badge_url'] or
-                         'https://img.shields.io/badge/Semantic%20Scholar-citations-6c8ba8?style=flat-square&logo=semanticscholar&logoColor=white&labelColor=4a5568')
+                         'https://img.shields.io/badge/Semantic%20Scholar-citations-18181b?style=flat-square&logo=semanticscholar&logoColor=white&labelColor=000000')
         items.append((scholar_badge, 'Survey Semantic Scholar citations', survey_links['semantic_scholar_url']))
     return ' '.join(f'[![{alt}]({source})]({target})' for source, alt, target in items)
 

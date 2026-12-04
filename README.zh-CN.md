@@ -5,23 +5,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Code World Models — 综述 · 评测基准 · 开源模型" src="assets/banner-light.svg" width="100%">
+    <img alt="Toward Programmable World Models — State, Dynamics, and Rendering Beyond Video Generation" src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
 <p>
-  <strong>代码世界模型</strong>开放研究主页 · <a href="README.md">English</a> · <strong>简体中文</strong>
-</p>
-
-<p>
-  <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/"><img src="https://img.shields.io/badge/01_%E7%BB%BC%E8%BF%B0%E4%B8%8E%E5%9B%BE%E8%B0%B1-%E5%9C%A8%E7%BA%BF%E4%B8%BB%E9%A1%B5-444444?style=for-the-badge&labelColor=111111" alt="01 综述与图谱 — 在线主页"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/02_%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86-%E6%8E%A8%E8%BF%9B%E4%B8%AD-9e9e9e?style=for-the-badge&labelColor=111111" alt="02 评测基准 — 推进中"></a>
-  <a href="#research-series"><img src="https://img.shields.io/badge/03_%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B-%E6%8E%A8%E8%BF%9B%E4%B8%AD-9e9e9e?style=for-the-badge&labelColor=111111" alt="03 开源模型 — 推进中"></a>
+  <strong>Toward Programmable World Models</strong> · <a href="https://michaelcao0.github.io/program-world-models.github.io/">项目主页 ↗</a> · <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/">交互图谱 ↗</a> · <a href="README.md">English</a> · <strong>简体中文</strong>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Papers](https://img.shields.io/badge/Papers-297-6c8ba8?style=flat-square&labelColor=4a5568)](#paper-collection) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-coming%20soon-b47b7b?style=flat-square&labelColor=4a5568)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=4a5568&color=7b9a8d)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-8c82a3?style=flat-square&labelColor=4a5568)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -32,7 +26,7 @@
 <a id="upcoming-releases"></a>
 ## 系列工作
 
-随着编码智能体在生成、执行与迭代修正复杂程序方面的能力不断提升，**代码**正成为世界建模的一种严谨表示基底——在像素预测之外提供**显式动力学、持久状态与可编程交互**。
+仅靠局部连贯的视频帧并不能保证视野外的状态持续留存或约束后续动作。**可编程世界模型（Programmable World Models）**将关键状态变量与状态转移机制显式化，使运行中的世界可检查、可查询、可编辑，同时由生成式神经渲染器合成逼真的视觉外观与精细动态。在这一谱系中，**代码世界模型（Stage 2）**是我们的核心聚焦，并与端到端视频世界模型（Stage 1）及原生 3D/4D 空间神经协同方案（Stage 3）形成互补。
 
 > [!NOTE]
 > **我们的目标** — 尽管代码世界模型发展迅速，但当前领域仍较为碎片化，从编码智能体、可执行状态引擎到渲染器之间缺乏统一且可自适应的工作接口。我们希望通过这一系列开源工作，为该领域建立清晰的研究脉络，并推动形成**统一、自适应的接口规范与评测标准**。
