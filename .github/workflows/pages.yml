@@ -1,4 +1,4 @@
-name: Verify Catalogue Integrity
+name: Verify Catalogue & Sync Frontend Data
 
 on:
   push:
@@ -8,7 +8,11 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: "catalogue-sync"
+  cancel-in-progress: true
 
 jobs:
   verify:
@@ -24,3 +28,41 @@ jobs:
 
       - name: Verify catalogue integrity
         run: python3 scripts/build_catalog.py --check
+
+  sync-gh-pages:
+    if: github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main (data & scripts)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main-repo
+
+      - name: Checkout gh-pages (live frontend)
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: gh-pages-repo
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync papers.json into gh-pages survey/data.js
+        run: python3 main-repo/scripts/sync_survey_data.py --out gh-pages-repo/survey/data.js
+
+      - name: Commit and push updated survey data to gh-pages
+        working-directory: gh-pages-repo
+        run: |
+          if git diff --quiet survey/data.js; then
+            echo "survey/data.js is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add survey/data.js
+          git commit -m "chore(survey): auto-sync survey/data.js from main (${GITHUB_SHA::7})"
+          git push origin gh-pages
