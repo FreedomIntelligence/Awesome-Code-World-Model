@@ -1,27 +1,20 @@
-name: Verify Catalogue & Deploy Project Pages
+name: Verify Catalogue Integrity
 
 on:
   push:
-    branches: ["main", "gh-pages"]
+    branches: ["main"]
   pull_request:
     branches: ["main"]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: "pages"
-  cancel-in-progress: true
 
 jobs:
   verify:
-    if: github.ref != 'refs/heads/gh-pages'
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout main repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -31,32 +24,3 @@ jobs:
 
       - name: Verify catalogue integrity
         run: python3 scripts/build_catalog.py --check
-
-  deploy-pages:
-    if: github.event_name != 'pull_request' && !failure() && !cancelled()
-    needs: verify
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout gh-pages site
-        uses: actions/checkout@v4
-        with:
-          ref: gh-pages
-          path: _site
-
-      - name: Remove git metadata from artifact
-        run: rm -rf _site/.git
-
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: "_site"
-
-      - name: Deploy site
-        id: deployment
-        uses: actions/deploy-pages@v4
