@@ -1,7 +1,7 @@
 <a id="code-world-models"></a>
 <div align="center">
 
-<a href="https://michaelcao0.github.io/program-world-models.github.io/">
+<a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
@@ -10,12 +10,12 @@
 </a>
 
 <p>
-  <strong>Toward Programmable World Models</strong> · <a href="https://michaelcao0.github.io/program-world-models.github.io/">项目主页 ↗</a> · <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/">交互图谱 ↗</a> · <a href="README.md">English</a> · <strong>简体中文</strong>
+  <strong>Toward Programmable World Models</strong> · <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">项目主页 ↗</a> · <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/">交互图谱 ↗</a> · <a href="README.md">English</a> · <strong>简体中文</strong>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -33,7 +33,7 @@
 
 | 工作 | 核心内容 | 状态 |
 |---|---|---|
-| **01&nbsp;·&nbsp;综述与图谱** | 三阶段演化；状态、动力学、渲染与闭环机制；评测与共享文献库。 | [交互主页&nbsp;↗](https://michaelcao0.github.io/program-world-models.github.io/survey/)<br>综述&nbsp;PDF&nbsp;*（即将发布）* |
+| **01&nbsp;·&nbsp;综述与图谱** | 三阶段演化；状态、动力学、渲染与闭环机制；评测与共享文献库。 | [交互主页&nbsp;↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/)<br>综述&nbsp;PDF&nbsp;*（即将发布）* |
 | **02&nbsp;·&nbsp;评测基准** | 面向可执行动力学、状态保真度与可渲染世界仿真的标准化评测套件。 | `推进中` |
 | **03&nbsp;·&nbsp;开源模型** | 开源建模方法、后训练配方与代码世界模型权重。 | `推进中` |
 

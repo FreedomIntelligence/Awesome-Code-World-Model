@@ -288,8 +288,8 @@ def badge_row(data, survey_links):
          'Survey PDF coming soon', '#research-series')
     )
     items = [
-        ('https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000', 'Project Page', 'https://michaelcao0.github.io/program-world-models.github.io/'),
-        ('https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000', 'Interactive Atlas', 'https://michaelcao0.github.io/program-world-models.github.io/survey/'),
+        ('https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000', 'Project Page', 'https://freedomintelligence.github.io/Awesome-Code-World-Model/'),
+        ('https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000', 'Interactive Atlas', 'https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/'),
         survey_badge,
         ('https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a', 'GitHub stars', f'{repo}/stargazers'),
         ('https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000', 'PRs welcome', 'CONTRIBUTING.md'),

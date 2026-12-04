@@ -1,9 +1,10 @@
-name: Verify Catalogue & Redirect Legacy Pages URL
+name: Verify Catalogue & Deploy Project Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "gh-pages"]
   pull_request:
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -17,9 +18,10 @@ concurrency:
 
 jobs:
   verify:
+    if: github.ref != 'refs/heads/gh-pages'
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout main repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -30,34 +32,22 @@ jobs:
       - name: Verify catalogue integrity
         run: python3 scripts/build_catalog.py --check
 
-  redirect-legacy-pages:
-    if: github.event_name != 'pull_request'
+  deploy-pages:
+    if: github.event_name != 'pull_request' && !failure() && !cancelled()
     needs: verify
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Write portal redirect page
-        run: |
-          mkdir -p _site
-          cat <<'EOF' > _site/index.html
-          <!doctype html>
-          <html lang="en">
-            <head>
-              <meta charset="utf-8" />
-              <title>Redirecting to Program World Model Portal</title>
-              <meta http-equiv="refresh" content="0; url=https://michaelcao0.github.io/program-world-models.github.io/survey/" />
-              <link rel="canonical" href="https://michaelcao0.github.io/program-world-models.github.io/survey/" />
-              <script>
-                window.location.replace("https://michaelcao0.github.io/program-world-models.github.io/survey/" + window.location.search + window.location.hash);
-              </script>
-            </head>
-            <body style="font-family:system-ui,-apple-system,sans-serif;padding:40px;color:#111;">
-              <p>Moved to <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/">Program World Model — Survey &amp; Atlas</a>.</p>
-            </body>
-          </html>
-          EOF
+      - name: Checkout gh-pages site
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: _site
+
+      - name: Remove git metadata from artifact
+        run: rm -rf _site/.git
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -67,6 +57,6 @@ jobs:
         with:
           path: "_site"
 
-      - name: Deploy redirect
+      - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v4

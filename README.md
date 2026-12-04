@@ -1,7 +1,7 @@
 <a id="code-world-models"></a>
 <div align="center">
 
-<a href="https://michaelcao0.github.io/program-world-models.github.io/">
+<a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
@@ -10,12 +10,12 @@
 </a>
 
 <p>
-  <strong>Toward Programmable World Models</strong> · <a href="https://michaelcao0.github.io/program-world-models.github.io/">Project Page ↗</a> · <a href="https://michaelcao0.github.io/program-world-models.github.io/survey/">Interactive Atlas ↗</a> · <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
+  <strong>Toward Programmable World Models</strong> · <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">Project Page ↗</a> · <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/">Interactive Atlas ↗</a> · <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <!-- BADGES:BEGIN -->
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000)](https://michaelcao0.github.io/program-world-models.github.io/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -33,7 +33,7 @@ Coherent video frames alone do not guarantee that off-screen changes persist or 
 
 | Work | Focus | Status |
 |---|---|---|
-| **01&nbsp;·&nbsp;Survey** | Three-stage evolution; state, dynamics, rendering, and closed-loop mechanisms; evaluation and shared literature. | [Interactive&nbsp;Hub&nbsp;↗](https://michaelcao0.github.io/program-world-models.github.io/survey/)<br>Survey&nbsp;PDF&nbsp;*(coming&nbsp;soon)* |
+| **01&nbsp;·&nbsp;Survey** | Three-stage evolution; state, dynamics, rendering, and closed-loop mechanisms; evaluation and shared literature. | [Interactive&nbsp;Hub&nbsp;↗](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/)<br>Survey&nbsp;PDF&nbsp;*(coming&nbsp;soon)* |
 | **02&nbsp;·&nbsp;Benchmarks** | Standardized evaluation for executable dynamics, state fidelity, and renderable world simulation. | `In Progress` |
 | **03&nbsp;·&nbsp;Open&nbsp;Models** | Open modeling methods, post-training recipes, and executable world model checkpoints. | `In Progress` |
 
