@@ -1030,6 +1030,20 @@ python3 scripts/build_catalog.py --check
 
 我们致力于贡献一系列开放研究成果，涵盖综述、评测基准与新的建模方法，欢迎与更广泛的研究社区开展讨论与合作。
 
+<a id="citation"></a>
+## 引用
+
+如果本综述或文献库对你的研究有所帮助，欢迎引用：
+
+```bibtex
+@article{freedomai2026programmable,
+  title   = {Toward Programmable World Models: State, Dynamics, and Rendering Beyond Video Generation},
+  author  = {FreedomAI Team},
+  year    = {2026},
+  url     = {https://freedomintelligence.github.io/Awesome-Code-World-Model/}
+}
+```
+
 <a id="acknowledgements"></a>
 ## 致谢
 

@@ -1030,6 +1030,20 @@ This repository is part of an ongoing research initiative on Code World Models, 
 
 We aim to contribute a series of open research efforts, including surveys, benchmarks, and new modeling approaches, and welcome discussions and collaborations with the broader research community.
 
+<a id="citation"></a>
+## Citation
+
+If you find this survey or literature collection useful in your research, please consider citing:
+
+```bibtex
+@article{freedomai2026programmable,
+  title   = {Toward Programmable World Models: State, Dynamics, and Rendering Beyond Video Generation},
+  author  = {FreedomAI Team},
+  year    = {2026},
+  url     = {https://freedomintelligence.github.io/Awesome-Code-World-Model/}
+}
+```
+
 <a id="acknowledgements"></a>
 ## Acknowledgements
 
