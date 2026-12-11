@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-11",
   "status": "discussion-draft",
   "scope": "One of three public family assignments per classified record, split by how much of the world code carries: WorldCoder-type (state and rules only), Code-as-World-type (whitebox/proxy world plus generative rendering), or VibeWorlding-type (full 3D world in code, static scenes included). Every other record carries an unassigned_group: \"gui\" (Other · GUI world models), \"benchmark\" (Other · Benchmarks, with benchmark_target naming what it evaluates), or \"survey\" (related surveys, shown at the top of the README).",
   "families": {
@@ -3804,6 +3804,1922 @@
       ],
       "evidence_depth": "abstract",
       "annotated_on": "2026-11-30"
+    },
+    {
+      "id": "2603.24621",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.24621"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "worldcoder"
+    },
+    {
+      "id": "2506.09985",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2506.09985"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "balaban2025physicsgraphics",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1016/j.tics.2025.05.003"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2606.03159",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.03159"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2512.16670",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2512.16670"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2406.03877",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2406.03877"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2605.15960",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2605.15960"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2607.14180",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2607.14180"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2609.09828",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.09828"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2407.01392",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2407.01392"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2506.18088",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2506.18088"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.36729",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.36729"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2607.04434",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2607.04434"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2612.08422",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.08422"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2607.06401",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2607.06401"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "Broad definition and roadmap across general world models; our survey focuses on programmable and code world models where explicit state, rules, and neural rendering share authority.",
+      "comparison_zh": "面向广义世界模型的定义与路线图；本综述聚焦显式状态、可执行规则与神经渲染协同分工的可编程世界模型。"
+    },
+    {
+      "id": "2603.18532",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.18532"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.23226",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.23226"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2606.00115",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.00115"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2607.20653",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2607.20653"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2608.24044",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2608.24044"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.25660",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.25660"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.23855",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.23855"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.26994",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.26994"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.35375",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.35375"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.36206",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.36206"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2611.36808",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.36808"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.38268",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.38268"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.38427",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.38427"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.38660",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.38660"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "code_as_world"
+    },
+    {
+      "id": "2611.38697",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.38697"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.40749",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.40749"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.41277",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.41277"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.41729",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.41729"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.01144",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.01144"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.02018",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.02018"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "code_as_world"
+    },
+    {
+      "id": "2612.02942",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.02942"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.04759",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.04759"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.05396",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.05396"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2612.06486",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.06486"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.06631",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.06631"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.07009",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.07009"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.11702",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.11702"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2406.15349",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2406.15349"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "deepmind2025alphaevolve",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "deepmind2025sima2",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2612.05581",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.05581"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2504.00983",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2504.00983"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2603.07145",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.07145"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.40351",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.40351"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2612.15307",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.15307"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2511.07399",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2511.07399"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2603.06408",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.06408"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2606.01057",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.01057"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "gao2026dreamdojo",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://proceedings.mlr.press/v306/gao26q.html"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "google2026astraverse",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2501.03847",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2501.03847"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.31098",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.31098"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "hafner2019planet",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://proceedings.mlr.press/v97/hafner19a.html"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2609.06758",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.06758"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "Covers agentic visual creation broadly; our survey focuses on persistent interactive world state, runtime execution, and closed-loop simulation.",
+      "comparison_zh": "涵盖广义智能体视觉生成；本综述聚焦持久交互世界状态、运行时规则执行与闭环仿真。"
+    },
+    {
+      "id": "2510.03198",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2510.03198"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "huang2026pointworld",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_PointWorld_Scaling_3D_World_Models_for_In-The-Wild_Robotic_Manipulation_CVPR_2026_paper.pdf"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2609.02886",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.02886"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2412.01718",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2412.01718"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "jiang2025phystwin",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2606.19271",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.19271"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.00859",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.00859"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "kaelbling1998pomdp",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1016/S0004-3702(98)00023-X"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2411.02385",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2411.02385"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2605.20576",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2605.20576"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2308.04079",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2308.04079"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2509.07996",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2509.07996"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "Centers on 3D/4D spatial representations and generative geometry; our survey integrates 3D/4D substrates into executable dynamics, rendering contracts, and closed-loop writeback.",
+      "comparison_zh": "侧重 3D/4D 空间表示与几何生成；本综述将 3D/4D 状态载体纳入可执行动力学、渲染契约与闭环写回的统一框架。"
+    },
+    {
+      "id": "2606.01538",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.01538"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2506.06725",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2506.06725"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2405.05941",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2405.05941"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2505.18151",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2505.18151"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2609.24563",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.24563"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "li2026ctfdebugging",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://mingxuan.me/assets/papers/ctf_debugging.pdf"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2612.01249",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.01249"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "Complementary survey focused on code world model architectures and capabilities; our survey formalizes the non-circular two-timescale operational contract, writeback gating, and layer-level fault attribution.",
+      "comparison_zh": "聚焦代码世界模型架构与能力梳理；本综述进一步形式化无循环双时间尺度操作契约、回写门控与层间故障归因协议。"
+    },
+    {
+      "id": "2610.12468",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.12468"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "li2026dworldeval",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://proceedings.mlr.press/v306/li26hi.html"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2501.18590",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2501.18590"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2605.27724",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2605.27724"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.30136",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.30136"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.15470",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.15470"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2612.04049",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.04049"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2604.01985",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2604.01985"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2606.11767",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.11767"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2603.13215",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2603.13215"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2310.17596",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2310.17596"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2609.03673",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.03673"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "moerland2023mbrl",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1561/2200000086"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "Classical MBRL survey centered on latent/tabular planning; our survey addresses interactive visual and programmable world simulators.",
+      "comparison_zh": "经典 MBRL 综述，聚焦潜空间/表格规划；本综述聚焦交互式视觉与可编程世界仿真器。"
+    },
+    {
+      "id": "2506.04218",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2506.04218"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2503.14492",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2503.14492"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.06627",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.06627"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "odyssey2026agora2",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://agora-2.odyssey.systems/agora-2.pdf"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "odyssey2026prowl2",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://prowl.odyssey.ml/PROWL-2.pdf"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "parkerholder2025genie3",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2501.09038",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2501.09038"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2608.29910",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2608.29910"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2506.00613",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2506.00613"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "roblox2026hybrid",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://about.roblox.com/newsroom/2026/04/roblox-reality-hybrid-architecture-democratizing-photorealistic-multiplayer-gaming"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2604.19092",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2604.19092"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "schrittwieser2020muzero",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41586-020-03051-4"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.17288",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.17288"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2610.03715",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.03715"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2606.20781",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.20781"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "Focuses on unified world-action policy models; our survey analyzes modular state substrates, executable dynamics, and rendering interfaces.",
+      "comparison_zh": "聚焦世界—动作联合策略模型；本综述重点剖析模块化状态载体、可执行动力学与生成式渲染接口。"
+    },
+    {
+      "id": "2601.05808",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2601.05808"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2512.14614",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2512.14614"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "sutton1991dyna",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1145/122344.122377"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2601.21282",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2601.21282"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2311.17982",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2311.17982"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2503.21755",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2503.21755"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2406.03520",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2406.03520"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2503.06800",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2503.06800"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "wakabayashi2026epitaxy",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41467-026-76533-0"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2507.05198",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2507.05198"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2607.07459",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2607.07459"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.36088",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.36088"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2601.17067",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2601.17067"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "Examines implicit state inside video generators; our survey contrasts implicit backbones with explicit programmatic state and gated writeback.",
+      "comparison_zh": "剖析视频生成器内部的隐式状态机制；本综述将隐式主干与显式可编程状态及门控写回进行系统对照。"
+    },
+    {
+      "id": "2609.35052",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.35052"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "weng2026editingreality",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1145/3800645.3813087"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2605.26087",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2605.26087"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "worldcoder"
+    },
+    {
+      "id": "2602.08971",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2602.08971"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "worldlabs2025rtfm",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://worldlabs.ai/blog/rtfm"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "worldlabs2026atlas",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://worldlabs.ai/blog/atlas"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "worldlabs2026taxonomy",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://worldlabs.ai/blog/taxonomy-of-world-models"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "survey",
+      "comparison": "High-level functional taxonomy from World Labs; our survey adds formal read/write contracts, Code WM mechanisms, and cross-stage evaluation diagnostics.",
+      "comparison_zh": "World Labs 提出的功能级世界模型分类；本综述补充了形式化读写契约、Code WM 机制与跨阶段评测诊断。"
+    },
+    {
+      "id": "2210.05861",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2210.05861"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2608.07408",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2608.07408"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.31668",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.31668"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2610.17434",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.17434"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2606.15319",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2606.15319"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2605.08279",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2605.08279"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2311.12198",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2311.12198"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "yang2025elastoplastic",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://doi.org/10.1177/02783649251334661"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2509.22622",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2509.22622"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2602.15922",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2602.15922"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2412.07772",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2412.07772"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2601.11109",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2601.11109"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2602.02204",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2602.02204"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2611.01543",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.01543"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2511.07317",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2511.07317"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2302.05543",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2302.05543"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2505.22954",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2505.22954"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "zhang2025physdreamer",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-031-72627-9_22"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2611.32473",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.32473"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2612.05429",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.05429"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11"
+    },
+    {
+      "id": "2609.28654",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_11",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.28654"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-11",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
     }
   ]
 }

@@ -1,0 +1,2358 @@
+{
+  "checked_on": "2026-12-11",
+  "scope": "Manuscript-aligned incremental ingestion (147 newly cited sources from overleaf-collab commit 4fca400).",
+  "records": [
+    {
+      "id": "2603.24621",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2603.24621",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2506.09985",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2506.09985",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "balaban2025physicsgraphics",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1016/j.tics.2025.05.003",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.03159",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.03159",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2512.16670",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2512.16670",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2406.03877",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2406.03877",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2605.15960",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.15960",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2607.14180",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.14180",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2609.09828",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.09828",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2407.01392",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2407.01392",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2506.18088",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2506.18088",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.36729",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.36729",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2607.04434",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.04434",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.08422",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.08422",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2607.06401",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.06401",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2603.18532",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2603.18532",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.23226",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.23226",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.00115",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.00115",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2607.20653",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.20653",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2608.24044",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.24044",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.25660",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.25660",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.23855",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.23855",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.26994",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.26994",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.35375",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.35375",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.36206",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.36206",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.36808",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.36808",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.38268",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.38268",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.38427",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.38427",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.38660",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.38660",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.38697",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.38697",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.40749",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.40749",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.41277",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.41277",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.41729",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.41729",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.01144",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.01144",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.02018",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.02018",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.02942",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.02942",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.04759",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.04759",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.05396",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.05396",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.06486",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.06486",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.06631",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.06631",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.07009",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.07009",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.11702",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.11702",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2406.15349",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2406.15349",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "deepmind2025alphaevolve",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "deepmind2025sima2",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.05581",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.05581",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2504.00983",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2504.00983",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2603.07145",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2603.07145",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.40351",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.40351",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.15307",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.15307",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2511.07399",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2511.07399",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2603.06408",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2603.06408",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.01057",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.01057",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "gao2026dreamdojo",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://proceedings.mlr.press/v306/gao26q.html",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "google2026astraverse",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2501.03847",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2501.03847",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.31098",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.31098",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "hafner2019planet",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://proceedings.mlr.press/v97/hafner19a.html",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2609.06758",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.06758",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2510.03198",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2510.03198",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "huang2026pointworld",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_PointWorld_Scaling_3D_World_Models_for_In-The-Wild_Robotic_Manipulation_CVPR_2026_paper.pdf",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2609.02886",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.02886",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2412.01718",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2412.01718",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "jiang2025phystwin",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.19271",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.19271",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.00859",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.00859",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "kaelbling1998pomdp",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1016/S0004-3702(98)00023-X",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2411.02385",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2411.02385",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2605.20576",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.20576",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2308.04079",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2308.04079",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2509.07996",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2509.07996",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.01538",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.01538",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2506.06725",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2506.06725",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2405.05941",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2405.05941",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2505.18151",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2505.18151",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2609.24563",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.24563",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "li2026ctfdebugging",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://mingxuan.me/assets/papers/ctf_debugging.pdf",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.01249",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.01249",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.12468",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.12468",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "li2026dworldeval",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://proceedings.mlr.press/v306/li26hi.html",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2501.18590",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2501.18590",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2605.27724",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.27724",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.30136",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.30136",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.15470",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.15470",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.04049",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.04049",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2604.01985",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2604.01985",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.11767",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.11767",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2603.13215",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2603.13215",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2310.17596",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2310.17596",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2609.03673",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.03673",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "moerland2023mbrl",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1561/2200000086",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2506.04218",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2506.04218",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2503.14492",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.14492",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.06627",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.06627",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "odyssey2026agora2",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://agora-2.odyssey.systems/agora-2.pdf",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "odyssey2026prowl2",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://prowl.odyssey.ml/PROWL-2.pdf",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "parkerholder2025genie3",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2501.09038",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2501.09038",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2608.29910",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.29910",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2506.00613",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2506.00613",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "roblox2026hybrid",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://about.roblox.com/newsroom/2026/04/roblox-reality-hybrid-architecture-democratizing-photorealistic-multiplayer-gaming",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2604.19092",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2604.19092",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "schrittwieser2020muzero",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1038/s41586-020-03051-4",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.17288",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.17288",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.03715",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.03715",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.20781",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.20781",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2601.05808",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.05808",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2512.14614",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2512.14614",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "sutton1991dyna",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1145/122344.122377",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2601.21282",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.21282",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2311.17982",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2311.17982",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2503.21755",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.21755",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2406.03520",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2406.03520",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2503.06800",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.06800",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "wakabayashi2026epitaxy",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1038/s41467-026-76533-0",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2507.05198",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2507.05198",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2607.07459",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2607.07459",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.36088",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.36088",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2601.17067",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.17067",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2609.35052",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.35052",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "weng2026editingreality",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1145/3800645.3813087",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2605.26087",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.26087",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2602.08971",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.08971",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "worldlabs2025rtfm",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://worldlabs.ai/blog/rtfm",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "worldlabs2026atlas",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://worldlabs.ai/blog/atlas",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "worldlabs2026taxonomy",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://worldlabs.ai/blog/taxonomy-of-world-models",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2210.05861",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2210.05861",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2608.07408",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2608.07408",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.31668",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.31668",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2610.17434",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2610.17434",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2606.15319",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.15319",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2605.08279",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.08279",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2311.12198",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2311.12198",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "yang2025elastoplastic",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1177/02783649251334661",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2509.22622",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2509.22622",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2602.15922",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.15922",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2412.07772",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2412.07772",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2601.11109",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2601.11109",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2602.02204",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.02204",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.01543",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.01543",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2511.07317",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2511.07317",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2302.05543",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2302.05543",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2505.22954",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2505.22954",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "zhang2025physdreamer",
+      "identity_check": "primary_source_matched",
+      "content_check": "official_project_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-72627-9_22",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.32473",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.32473",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2612.05429",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.05429",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2609.28654",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2609.28654",
+          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-01",
-  "literature_cutoff": "2026-12-01",
+  "updated_on": "2026-12-11",
+  "literature_cutoff": "2026-12-11",
   "description": "Curated source records for a code world model survey. Source counts are bibliographic records, not unique-method counts. Review depth refers to citation and mechanism checking, not experiment reproduction.",
   "sections": [
     {
@@ -10600,6 +10600,4516 @@
       "summary": "Agent-native 3D foundation stack (MeshAxiom-Base trained on 600K Unreal Engine assets <20K faces) that generates explicit low-polygon meshes with controllable face budgets so coding agents can inspect, repair, rig, refine materials, and reuse assets in assembly and animated scene programs.",
       "alias": "MeshAxiom",
       "evidence_notes": "Alaya Lab companion stack for programmable worlds; evaluated on 500 objects (2K/4K/8K faces), export/rigging/assembly agent efficiency, skill-level RSI pilot, and 123 assets, 19 assemblies, and 12 animated scenes."
+    },
+    {
+      "id": "2603.24621",
+      "citation_key": "cwm_2603_24621",
+      "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+      "authors": [
+        "ARC Prize Foundation"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-03",
+      "source_url": "https://arxiv.org/abs/2603.24621",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Interactive frontier agentic benchmark evaluating exploration and unseen environment rule discovery.",
+      "alias": "ARC-AGI-3",
+      "arxiv_id": "2603.24621"
+    },
+    {
+      "id": "2506.09985",
+      "citation_key": "cwm_2506_09985",
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "authors": [
+        "Mahmoud Assran",
+        "Adrien Bardes",
+        "David Fan",
+        "Quentin Garrido",
+        "Russell Howes",
+        "Mojtaba Komeili",
+        "Matthew Muckley",
+        "Ammar Rizvi",
+        "Claire Roberts",
+        "Koustuv Sinha",
+        "Artem Zholus",
+        "Sergio Arnaud",
+        "Abha Gejji",
+        "Ada Martin",
+        "Francois Robert Hogan",
+        "Daniel Dugas",
+        "Piotr Bojanowski",
+        "Vasil Khalidov",
+        "Patrick Labatut",
+        "Francisco Massa",
+        "Marc Szafraniec",
+        "Kapil Krishnakumar",
+        "Yong Li",
+        "Xiaodong Ma",
+        "Sarath Chandar",
+        "Franziska Meier",
+        "Yann LeCun",
+        "Michael Rabbat",
+        "Nicolas Ballas"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-06",
+      "source_url": "https://arxiv.org/abs/2506.09985",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (07-evaluation): V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning.",
+      "alias": "V-JEPA 2",
+      "arxiv_id": "2506.09985"
+    },
+    {
+      "id": "balaban2025physicsgraphics",
+      "citation_key": "cwm_balaban2025physicsgraphics",
+      "title": "Physics versus graphics as an organizing dichotomy in cognition",
+      "authors": [
+        "Halely Balaban",
+        "Tomer D. Ullman"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-05",
+      "source_url": "https://doi.org/10.1016/j.tics.2025.05.003",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (02-foundations): Physics versus graphics as an organizing dichotomy in cognition.",
+      "doi": "10.1016/j.tics.2025.05.003"
+    },
+    {
+      "id": "2606.03159",
+      "citation_key": "cwm_2606_03159",
+      "title": "NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation",
+      "authors": [
+        "Aarti Basant",
+        "Amlan Kar",
+        "Despoina Paschalidou",
+        "Fangyin Wei",
+        "Francesco Ferroni",
+        "Guillermo Garcia Cobo",
+        "Haithem Turki",
+        "Huan Ling",
+        "Jaewoo Seo",
+        "James Lucas",
+        "Jay Zhangjie Wu",
+        "Jialiang Wang",
+        "Jonathan Lorraine",
+        "Jun Gao",
+        "Kai He",
+        "Katarina Tothova",
+        "Kevin Xie",
+        "Michał Tyszkiewicz",
+        "Qi Wu",
+        "Riccardo de Lutio",
+        "Ruilong Li",
+        "Sanja Fidler",
+        "Seung Wook Kim",
+        "Tianchang Shen",
+        "Tianshi Cao",
+        "Tobias Pfaff",
+        "William Lew",
+        "Xindi Wu",
+        "Xuanchi Ren",
+        "Yifan Lu",
+        "Yuxuan Zhang",
+        "Zan Gojcic",
+        "Zian Wang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.03159",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation.",
+      "alias": "NVIDIA OmniDreams",
+      "arxiv_id": "2606.03159"
+    },
+    {
+      "id": "2512.16670",
+      "citation_key": "cwm_2512_16670",
+      "title": "FrameDiffuser: G-Buffer-Conditioned Diffusion for Neural Forward Frame Rendering",
+      "authors": [
+        "Ole Beisswenger",
+        "Jan-Niklas Dihlmann",
+        "Hendrik P. A. Lensch"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-12",
+      "source_url": "https://arxiv.org/abs/2512.16670",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "G-buffer-conditioned diffusion renderer translating deterministic engine passes into neural forward frames.",
+      "alias": "FrameDiffuser",
+      "arxiv_id": "2512.16670"
+    },
+    {
+      "id": "2406.03877",
+      "citation_key": "cwm_2406_03877",
+      "title": "Bench2Drive: Towards Multi-Ability Benchmarking of Closed-Loop End-To-End Autonomous Driving",
+      "authors": [
+        "Xiaosong Jia",
+        "Zhenjie Yang",
+        "Qifeng Li",
+        "Zhiyuan Zhang",
+        "Junchi Yan"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-06",
+      "source_url": "https://arxiv.org/abs/2406.03877",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Closed-loop autonomous driving benchmark across 220 interactive CARLA routes.",
+      "alias": "Bench2Drive",
+      "arxiv_id": "2406.03877"
+    },
+    {
+      "id": "2605.15960",
+      "citation_key": "cwm_2605_15960",
+      "title": "Imperfect World Models are Exploitable",
+      "authors": [
+        "Logan Mondal Bhamidipaty",
+        "Esmeralda S. Whitammer",
+        "David Abel",
+        "Mykel J. Kochenderfer",
+        "Subramanian Ramamoorthy"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-05",
+      "source_url": "https://arxiv.org/abs/2605.15960",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Imperfect World Models are Exploitable.",
+      "arxiv_id": "2605.15960"
+    },
+    {
+      "id": "2607.14180",
+      "citation_key": "cwm_2607_14180",
+      "title": "RENEW: Towards Learning World Models and Repairing Model Exploitation from Preferences",
+      "authors": [
+        "Logan Mondal Bhamidipaty",
+        "Mykel J. Kochenderfer",
+        "Subramanian Ramamoorthy"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07",
+      "source_url": "https://arxiv.org/abs/2607.14180",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): RENEW: Towards Learning World Models and Repairing Model Exploitation from Preferences.",
+      "alias": "RENEW",
+      "arxiv_id": "2607.14180"
+    },
+    {
+      "id": "2609.09828",
+      "citation_key": "cwm_2609_09828",
+      "title": "RealSimLoop: Online Real-to-Sim Adaptation via Differentiable Reduced-Order Simulation with Vision Feedback",
+      "authors": [
+        "Zhihao Cen",
+        "Chuhua Xian",
+        "Hailin Sun",
+        "Yuliang Liufu",
+        "Zhen Zhang",
+        "Xiangyu Chu",
+        "Hongmin Cai",
+        "Yunbo Zhang",
+        "Guoxin Fang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://arxiv.org/abs/2609.09828",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Online real-to-sim adaptation that backpropagates vision feedback into differentiable reduced-order simulators.",
+      "alias": "RealSimLoop",
+      "arxiv_id": "2609.09828"
+    },
+    {
+      "id": "2407.01392",
+      "citation_key": "cwm_2407_01392",
+      "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
+      "authors": [
+        "Boyuan Chen",
+        "Diego Martí Monsó",
+        "Yilun Du",
+        "Max Simchowitz",
+        "Russ Tedrake",
+        "Vincent Sitzmann"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-07",
+      "source_url": "https://arxiv.org/abs/2407.01392",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "enabling",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Unifies next-token autoregressive prediction with full-sequence diffusion via per-frame noise levels.",
+      "alias": "Diffusion Forcing",
+      "arxiv_id": "2407.01392"
+    },
+    {
+      "id": "2506.18088",
+      "citation_key": "cwm_2506_18088",
+      "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+      "authors": [
+        "Tianxing Chen",
+        "Zanxin Chen",
+        "Baijun Chen",
+        "Zijian Cai",
+        "Yibin Liu",
+        "Zixuan Li"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-06",
+      "source_url": "https://arxiv.org/abs/2506.18088",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation.",
+      "alias": "RoboTwin 2.0",
+      "arxiv_id": "2506.18088"
+    },
+    {
+      "id": "2610.36729",
+      "citation_key": "cwm_2610_36729",
+      "title": "Hy-Nomas: Towards Free-form Interactive World Generation",
+      "authors": [
+        "Qiaoling Chen",
+        "Jiaxiang Cheng",
+        "Xueqing Deng",
+        "Tiankai Hang",
+        "Ji Hou",
+        "Jiaqi Li",
+        "Yifan Liu",
+        "Tao Lu",
+        "Junshu Tang",
+        "Yu Tang",
+        "Yao Teng",
+        "Yu Tian",
+        "Heng Wang",
+        "Weizhi Wang",
+        "Xiyao Wang",
+        "Xilun Wu",
+        "Mingyu Yang",
+        "Yangbin Yu",
+        "Rui Zhao",
+        "Longjun Cao",
+        "Linghao Chen",
+        "Haoyi Duan",
+        "Jiaming Han",
+        "Mingji Han",
+        "Enhua Jiang",
+        "Shunkai Li",
+        "Yanzhe Liang",
+        "Qinwei Ma",
+        "Cong Wang",
+        "Lei Wang",
+        "Bing Wu",
+        "Ke Xing",
+        "Ray Ying",
+        "Zhentao Yu",
+        "Key Zhang",
+        "Yuan Zhou",
+        "Zhengguang Zhou",
+        "Kai Zou"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.36729",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Free-form interactive world generation system compared on live steering and closed-loop editing contracts.",
+      "alias": "Hy-Nomas",
+      "arxiv_id": "2610.36729"
+    },
+    {
+      "id": "2607.04434",
+      "citation_key": "cwm_2607_04434",
+      "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+      "authors": [
+        "Tianxing Chen",
+        "Yue Chen",
+        "Zixuan Li",
+        "Junyuan Tang",
+        "Kailun Su",
+        "Haoran Lu",
+        "Weijie Wan",
+        "Baijun Chen",
+        "Songling Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07",
+      "source_url": "https://arxiv.org/abs/2607.04434",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Unified sim-and-real benchmark pairing parallel simulation with standardized real-robot manipulation evaluation.",
+      "alias": "RoboDojo",
+      "arxiv_id": "2607.04434"
+    },
+    {
+      "id": "2612.08422",
+      "citation_key": "cwm_2612_08422",
+      "title": "A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models",
+      "authors": [
+        "Chen Chen",
+        "Chaonan Ji",
+        "Hanzhuo Huang",
+        "Xiaoqiang Liu",
+        "Guoxin Zhang",
+        "Pengfei Wan"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.08422",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models.",
+      "arxiv_id": "2612.08422"
+    },
+    {
+      "id": "2607.06401",
+      "citation_key": "cwm_2607_06401",
+      "title": "A Definition and Roadmap for World Models",
+      "authors": [
+        "Xinyuan Chen",
+        "Yaohui Wang",
+        "Yali Wang",
+        "Yu Qiao"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07",
+      "source_url": "https://arxiv.org/abs/2607.06401",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Defines world models and proposes a research roadmap spanning representation, simulation, and planning.",
+      "arxiv_id": "2607.06401"
+    },
+    {
+      "id": "2603.18532",
+      "citation_key": "cwm_2603_18532",
+      "title": "Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds",
+      "authors": [
+        "Andrew Choi",
+        "Xinjie Wang",
+        "Zhizhong Su",
+        "Wei Xu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-03",
+      "source_url": "https://arxiv.org/abs/2603.18532",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds.",
+      "arxiv_id": "2603.18532"
+    },
+    {
+      "id": "2611.23226",
+      "citation_key": "cwm_2611_23226",
+      "title": "FastFrames: Video Generation at Interactive Latency",
+      "authors": [
+        "Gene Chou",
+        "Guandao Yang",
+        "Fujun Luan",
+        "Lars Mescheder",
+        "Wei Dong",
+        "Stephan Richter"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.23226",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): FastFrames: Video Generation at Interactive Latency.",
+      "alias": "FastFrames",
+      "arxiv_id": "2611.23226"
+    },
+    {
+      "id": "2606.00115",
+      "citation_key": "cwm_2606_00115",
+      "title": "Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions",
+      "authors": [
+        "Yuanyuan Wang",
+        "Wenjie Wang",
+        "Kun Zhang",
+        "Mingming Gong"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.00115",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (02-foundations, 09-challenges): Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions.",
+      "alias": "Physics from Video",
+      "arxiv_id": "2606.00115"
+    },
+    {
+      "id": "2607.20653",
+      "citation_key": "cwm_2607_20653",
+      "title": "PhysCoRe: Physics-Corrected Residual World Models for Material-Aware Deformable Dynamics",
+      "authors": [
+        "Haocheng Yin",
+        "Shuohan Tao",
+        "Yongsheng Chen",
+        "Lu Gan"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07",
+      "source_url": "https://arxiv.org/abs/2607.20653",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Physics-corrected residual world models combining analytical solvers with learned residuals for deformable dynamics.",
+      "alias": "PhysCoRe",
+      "arxiv_id": "2607.20653"
+    },
+    {
+      "id": "2608.24044",
+      "citation_key": "cwm_2608_24044",
+      "title": "JEPA-x: Cross-Predictive Physics Grounding for Forecastable Latent Dynamics",
+      "authors": [
+        "Kehan Wen",
+        "Ziming Li",
+        "Siyuan Luo",
+        "Fan Shi"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-08",
+      "source_url": "https://arxiv.org/abs/2608.24044",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (01-introduction, 02-foundations, 09-challenges): JEPA-x: Cross-Predictive Physics Grounding for Forecastable Latent Dynamics.",
+      "alias": "JEPA-x",
+      "arxiv_id": "2608.24044"
+    },
+    {
+      "id": "2610.25660",
+      "citation_key": "cwm_2610_25660",
+      "title": "FluidGen: Physics-Aware Fluid Video Generation via Motion-Guided Post-Training",
+      "authors": [
+        "Yang Zheng",
+        "Zizhang Li",
+        "Boyang Deng",
+        "Jan Ackermann",
+        "Lei Shu",
+        "Yinghao Xu",
+        "Jiajun Wu",
+        "Gordon Wetzstein",
+        "Leonidas Guibas"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.25660",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): FluidGen: Physics-Aware Fluid Video Generation via Motion-Guided Post-Training.",
+      "alias": "FluidGen",
+      "arxiv_id": "2610.25660"
+    },
+    {
+      "id": "2611.23855",
+      "citation_key": "cwm_2611_23855",
+      "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
+      "authors": [
+        "Ghadi Nehme",
+        "Dahyun Nam",
+        "Akshay Govind Srinivasan",
+        "Faez Ahmed"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.23855",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications, 09-challenges): RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop.",
+      "alias": "RoboBuilder",
+      "arxiv_id": "2611.23855"
+    },
+    {
+      "id": "2611.26994",
+      "citation_key": "cwm_2611_26994",
+      "title": "SceneRuler: Measuring Physical Quantities in Video via Minimal Sufficient Reconstruction",
+      "authors": [
+        "Yumeng He",
+        "Gezheng Kang",
+        "Fanlian Zeng",
+        "Yin Yang",
+        "Chenfanfu Jiang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.26994",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (01-introduction, 09-challenges): SceneRuler: Measuring Physical Quantities in Video via Minimal Sufficient Reconstruction.",
+      "alias": "SceneRuler",
+      "arxiv_id": "2611.26994"
+    },
+    {
+      "id": "2611.35375",
+      "citation_key": "cwm_2611_35375",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "authors": [
+        "Shoubin Yu",
+        "Daeun Lee",
+        "Zun Wang",
+        "Han Lin",
+        "Yue Zhang",
+        "Mohit Bansal"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.35375",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Reconstructs executable Blender skeletons to analyze when explicit world states improve video reasoning and counterfactual generation.",
+      "alias": "VideoCoS",
+      "arxiv_id": "2611.35375"
+    },
+    {
+      "id": "2611.36206",
+      "citation_key": "cwm_2611_36206",
+      "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+      "authors": [
+        "Ruibing Wang",
+        "Congyue Zhou",
+        "Zhen Fang",
+        "Xinge Peng",
+        "Yongxuan Lv",
+        "Haodong Li",
+        "Guohui Zhang",
+        "Xiaoxiao Ma",
+        "Lin Chen",
+        "Jie Huang",
+        "Feng Zhao"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.36206",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Evaluates code-based reconstruction and editing of realistic 3D scenes for structural and physical validity.",
+      "alias": "ReWorldBench",
+      "arxiv_id": "2611.36206"
+    },
+    {
+      "id": "2611.36808",
+      "citation_key": "cwm_2611_36808",
+      "title": "Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents",
+      "authors": [
+        "Ge Wang",
+        "Zhixin Mai",
+        "Zheng Sun",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Zhen Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.36808",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Writes an executable world program before predicting transitions for robot code agents.",
+      "alias": "Predictive Code Worlds",
+      "arxiv_id": "2611.36808"
+    },
+    {
+      "id": "2611.38268",
+      "citation_key": "cwm_2611_38268",
+      "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
+      "authors": [
+        "PAN Team",
+        "Jiuhai Chen",
+        "Mingkai Deng",
+        "Zeyu Feng",
+        "Yi Gu",
+        "Matt Gwilliam",
+        "Guangyi Liu",
+        "Hongyi Xu",
+        "Zhiyang Xu",
+        "Ben Caffee",
+        "Xin Gao",
+        "Yingqing Guo",
+        "Ligong Han",
+        "Guowei He",
+        "Yiyan Hu",
+        "Mingjia Huo",
+        "Jeff Lai",
+        "Xuezhi Liang",
+        "Tingting Liao",
+        "William Lin",
+        "Zihan Liu",
+        "Kartik Patwari",
+        "Phu Pham",
+        "Mohammad Areeb Qazi",
+        "Junda Su",
+        "Prateksha Udhayanan",
+        "Dequan Yang",
+        "Tianle Yu",
+        "Yuheng Zha",
+        "Zhengzhong Liu",
+        "Eric P. Xing"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.38268",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Joint conceptual and perceptual world model integrating multimodal reasoning with sensory simulation.",
+      "alias": "PAN 2",
+      "arxiv_id": "2611.38268"
+    },
+    {
+      "id": "2611.38427",
+      "citation_key": "cwm_2611_38427",
+      "title": "Temporally Abstract Bisimulation in Learned World Models",
+      "authors": [
+        "William Huang",
+        "Benjamin Freed",
+        "Howie Choset"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.38427",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (02-foundations): Temporally Abstract Bisimulation in Learned World Models.",
+      "arxiv_id": "2611.38427"
+    },
+    {
+      "id": "2611.38660",
+      "citation_key": "cwm_2611_38660",
+      "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+      "authors": [
+        "Haoyu Yao",
+        "Chenguo Lin",
+        "Yike Xiang",
+        "Ruize Du",
+        "Fengyuan Ran",
+        "Qingmiao Hu",
+        "Xuesong Duan",
+        "Yadong Mu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.38660",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks coding agents on programmatic video editing and non-target regression checks.",
+      "alias": "VEDIT-Bench",
+      "arxiv_id": "2611.38660"
+    },
+    {
+      "id": "2611.38697",
+      "citation_key": "cwm_2611_38697",
+      "title": "PaletteSim: Fast Multi-Engine Neural Simulation",
+      "authors": [
+        "Dongwon Son",
+        "Minseok Lee",
+        "Hojin Jung",
+        "Beomjoon Kim"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.38697",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Fast multi-engine neural simulation bridging heterogeneous physics backends for interactive dynamics.",
+      "alias": "PaletteSim",
+      "arxiv_id": "2611.38697"
+    },
+    {
+      "id": "2611.40749",
+      "citation_key": "cwm_2611_40749",
+      "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+      "authors": [
+        "Jingyu Hu",
+        "Haoxuan Cao",
+        "Zeyu Zhang",
+        "Mingju Gao",
+        "Hao Tang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.40749",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Pursues recursive self-improvement for real-to-sim Code World Models using closed-loop execution feedback.",
+      "alias": "Code2RSI",
+      "arxiv_id": "2611.40749"
+    },
+    {
+      "id": "2611.41277",
+      "citation_key": "cwm_2611_41277",
+      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+      "authors": [
+        "Anbang Wang",
+        "Jiahao Lu",
+        "Yongsen Mao",
+        "Hongli Xu",
+        "Weilong Yan",
+        "Chunyu Zou",
+        "Siyu Hong",
+        "Zhiyuan Zhang",
+        "Jingwei Huang",
+        "Yuan Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.41277",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Moves beyond plain geometric proxies to appearance-aware conditional neural rendering for video worlds.",
+      "alias": "Ref-Renderer",
+      "arxiv_id": "2611.41277"
+    },
+    {
+      "id": "2611.41729",
+      "citation_key": "cwm_2611_41729",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "authors": [
+        "Hongjin Chen",
+        "Liangwei Qin",
+        "Weicheng Feng",
+        "Shaojie Ren",
+        "Jingwen Sun",
+        "Zezhi Liu",
+        "Liang Xu",
+        "Tonghua Su",
+        "Chen Gao",
+        "Yong Li",
+        "Zhibo Chen"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.41729",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Decouples semantic path planning in executable code from conditional visual rendering for interactive navigation.",
+      "alias": "Navigation CWM",
+      "arxiv_id": "2611.41729"
+    },
+    {
+      "id": "2612.01144",
+      "citation_key": "cwm_2612_01144",
+      "title": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
+      "authors": [
+        "Hao Wu",
+        "Fan Zhang",
+        "Yuqi Li",
+        "Yizhou Zhao",
+        "Yingli Tian",
+        "Linsey Pang",
+        "Prakhar Mehrotra",
+        "Qingsong Wen",
+        "Ming-Hsuan Yang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.01144",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Streaming Code World Model that distills render-feedback repairs to enable restart-free live steering at chunk boundaries.",
+      "alias": "FastCWM",
+      "arxiv_id": "2612.01144"
+    },
+    {
+      "id": "2612.02018",
+      "citation_key": "cwm_2612_02018",
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "authors": [
+        "Chenxing Jiang",
+        "Zihao Yang",
+        "Zhaohai Li",
+        "Xinyu Fang",
+        "Shifeng Liu",
+        "Songtao Jiang",
+        "Shuming Liu",
+        "Xin Zhou",
+        "Zongchuang Zhao",
+        "Zichao Nie",
+        "Sibo Song",
+        "Sirui Zhao",
+        "Bang Zhang",
+        "Yawen Zeng",
+        "Shaofeng Zhang",
+        "Dayiheng Liu",
+        "Fei Huang",
+        "Yu Cheng",
+        "Bo Zheng",
+        "Xiaoyong Zhu",
+        "Houwen Peng",
+        "Zhibo Yang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.02018",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks agentic video creation via multi-level 3D previsualization and layout adherence.",
+      "alias": "PrevisWorld",
+      "arxiv_id": "2612.02018"
+    },
+    {
+      "id": "2612.02942",
+      "citation_key": "cwm_2612_02942",
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "authors": [
+        "Xiyao Deng",
+        "Zhiyang Deng",
+        "Xingyi Yang",
+        "Yeying Jin"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.02942",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Real-time endless parkour world generation backed by 3D visibility-guided spatial memory.",
+      "alias": "UnboundRun",
+      "arxiv_id": "2612.02942"
+    },
+    {
+      "id": "2612.04759",
+      "citation_key": "cwm_2612_04759",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "authors": [
+        "Guoxi Huang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.04759",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Targets long-horizon place permanence in interactive world generation via geometric memory anchoring.",
+      "alias": "Nostos",
+      "arxiv_id": "2612.04759"
+    },
+    {
+      "id": "2612.05396",
+      "citation_key": "cwm_2612_05396",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "authors": [
+        "Kaining Ying",
+        "Hengrui Hu",
+        "Siyu Ren",
+        "Fengjiao Chen",
+        "Xuezhi Cao",
+        "Henghui Ding"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.05396",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks interactive world models over minute-to-hour horizons, exposing sharp consistency decay from 2 min to 10 min.",
+      "alias": "WBench-Long",
+      "arxiv_id": "2612.05396"
+    },
+    {
+      "id": "2612.06486",
+      "citation_key": "cwm_2612_06486",
+      "title": "MemCWM: Memory for Revisits in Code World Models",
+      "authors": [
+        "Duy Le Dinh Anh",
+        "Tingting Liao",
+        "Dequan Yang",
+        "Xuezhi Liang",
+        "Guangyi Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.06486",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Adds persistent revisit memory tailored to Code World Models to preserve visual consistency across repeated camera views.",
+      "alias": "MemCWM",
+      "arxiv_id": "2612.06486"
+    },
+    {
+      "id": "2612.06631",
+      "citation_key": "cwm_2612_06631",
+      "title": "Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds",
+      "authors": [
+        "Yingwei Song",
+        "Kelly Peng",
+        "Yuan Gao",
+        "James Koppel",
+        "Justin Krenz",
+        "Li Fuxin",
+        "Huanrui Yang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.06631",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Geometry-aware 3D memory architecture preserving appearance and layout when revisiting generated worlds.",
+      "alias": "Ithaca",
+      "arxiv_id": "2612.06631"
+    },
+    {
+      "id": "2612.07009",
+      "citation_key": "cwm_2612_07009",
+      "title": "Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds",
+      "authors": [
+        "Yi-Hua Huang",
+        "Peter Hedman",
+        "Tuotuo Li",
+        "Ziyi Yang",
+        "Jan-Michael Frahm",
+        "Johannes Kopf",
+        "Xiaojuan Qi"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.07009",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Builds persistent video worlds anchored on explicit geometric scaffolds prior to pixel synthesis.",
+      "alias": "Being Before Seeing",
+      "arxiv_id": "2612.07009"
+    },
+    {
+      "id": "2612.11702",
+      "citation_key": "cwm_2612_11702",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "authors": [
+        "Chaofan Luo",
+        "Zihao Yang",
+        "Wangbo Yu",
+        "Wenbo Hu",
+        "Xiao-Lei Li",
+        "Yiran Wang",
+        "Zhihang Zhong",
+        "Shaofeng Zhang",
+        "Ying Shan",
+        "Yanyong Zhang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.11702",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Multi-modal, multi-fidelity dataset specifically built for proxy-conditioned world-model rendering and geometry memory.",
+      "alias": "WorldRender",
+      "arxiv_id": "2612.11702"
+    },
+    {
+      "id": "2406.15349",
+      "citation_key": "cwm_2406_15349",
+      "title": "NAVSIM: Data-Driven Non-Reactive Autonomous Vehicle Simulation and Benchmarking",
+      "authors": [
+        "Daniel Dauner",
+        "Marcel Hallgarten",
+        "Tianyu Li",
+        "Xinshuo Weng",
+        "Zhiyu Huang",
+        "Zetong Yang",
+        "Hongyang Li",
+        "Igor Gilitschenski",
+        "Boris Ivanovic",
+        "Marco Pavone",
+        "Andreas Geiger",
+        "Kashyap Chitta"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-06",
+      "source_url": "https://arxiv.org/abs/2406.15349",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Data-driven non-reactive autonomous driving benchmark for open-loop planning evaluation.",
+      "alias": "NAVSIM",
+      "arxiv_id": "2406.15349"
+    },
+    {
+      "id": "deepmind2025alphaevolve",
+      "citation_key": "cwm_deepmind2025alphaevolve",
+      "title": "AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms",
+      "authors": [
+        "Google DeepMind"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-05",
+      "source_url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms.",
+      "alias": "AlphaEvolve"
+    },
+    {
+      "id": "deepmind2025sima2",
+      "citation_key": "cwm_deepmind2025sima2",
+      "title": "SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds",
+      "authors": [
+        "Google DeepMind"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-11",
+      "source_url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications, 09-challenges): SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds.",
+      "alias": "SIMA 2"
+    },
+    {
+      "id": "2612.05581",
+      "citation_key": "cwm_2612_05581",
+      "title": "EditableWorlds: Editing Infinite Diffusion Worlds Without Retraining",
+      "authors": [
+        "Vardhan Dongre",
+        "Chirag Jitendra Chandnani",
+        "Songwen Chen",
+        "Ryan A. Rossi",
+        "John Reid",
+        "Dilek Hakkani-Tür"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.05581",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Enables reproducible editing of infinite diffusion worlds without retraining via structured edit histories.",
+      "alias": "EditableWorlds",
+      "arxiv_id": "2612.05581"
+    },
+    {
+      "id": "2504.00983",
+      "citation_key": "cwm_2504_00983",
+      "title": "WorldScore: A Unified Evaluation Benchmark for World Generation",
+      "authors": [
+        "Haoyi Duan",
+        "Hong-Xing Yu",
+        "Sirui Chen",
+        "Fei-Fei Li",
+        "Jiajun Wu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-04",
+      "source_url": "https://arxiv.org/abs/2504.00983",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Unified evaluation benchmark measuring controllability, camera reprojection, and consistency in world generation.",
+      "alias": "WorldScore",
+      "arxiv_id": "2504.00983"
+    },
+    {
+      "id": "2603.07145",
+      "citation_key": "cwm_2603_07145",
+      "title": "LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models",
+      "authors": [
+        "Zicheng Duan",
+        "Jiatong Xia",
+        "Zeyu Zhang",
+        "Wenbo Zhang",
+        "Gengze Zhou",
+        "Chenhui Gou",
+        "Yefei He",
+        "Feng Chen",
+        "Xinyu Zhang",
+        "Lingqiao Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-03",
+      "source_url": "https://arxiv.org/abs/2603.07145",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Simulates out-of-sight dynamics inside generative video world models.",
+      "alias": "LiveWorld",
+      "arxiv_id": "2603.07145"
+    },
+    {
+      "id": "2611.40351",
+      "citation_key": "cwm_2611_40351",
+      "title": "Swerve, Don't Wait: In-Flight Action Response for Interactive World Models",
+      "authors": [
+        "Moxu Duan",
+        "Mengfei Gu",
+        "Jingwen Fu",
+        "Yuwang Wang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.40351",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Swerve, Don't Wait: In-Flight Action Response for Interactive World Models.",
+      "alias": "Swerve, Don't Wait",
+      "arxiv_id": "2611.40351"
+    },
+    {
+      "id": "2612.15307",
+      "citation_key": "cwm_2612_15307",
+      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "authors": [
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Peizhi Tang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Ziyou Wang",
+        "Liangwei Qin",
+        "Lizhi Sun",
+        "Rongze Tang",
+        "Yuhao Shi",
+        "Jiacheng Xu",
+        "Xuyuan Liu",
+        "Honglin Zhang",
+        "Hongjin Chen",
+        "Haisheng Su",
+        "Chen Gao",
+        "Xinlei Chen",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.15307",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Reality-grounded agentic world model supporting open-ended interaction and grounded state evolution.",
+      "alias": "WorldScape 3.0",
+      "arxiv_id": "2612.15307"
+    },
+    {
+      "id": "2511.07399",
+      "citation_key": "cwm_2511_07399",
+      "title": "StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation",
+      "authors": [
+        "Tianrui Feng",
+        "Zhi Li",
+        "Shuo Yang",
+        "Haocheng Xi",
+        "Muyang Li",
+        "Xiuyu Li"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-11",
+      "source_url": "https://arxiv.org/abs/2511.07399",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation.",
+      "alias": "StreamDiffusionV2",
+      "arxiv_id": "2511.07399"
+    },
+    {
+      "id": "2603.06408",
+      "citation_key": "cwm_2603_06408",
+      "title": "Physical Simulator In-the-Loop Video Generation",
+      "authors": [
+        "Lin Geng Foo",
+        "Mark He Huang",
+        "Alexandros Lattas",
+        "Stylianos Moschoglou",
+        "Thabo Beeler",
+        "Christian Theobalt"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-03",
+      "source_url": "https://arxiv.org/abs/2603.06408",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Physical simulator in-the-loop video generation coupling physics stepping directly with neural rendering.",
+      "alias": "PSIVG",
+      "arxiv_id": "2603.06408"
+    },
+    {
+      "id": "2606.01057",
+      "citation_key": "cwm_2606_01057",
+      "title": "3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code",
+      "authors": [
+        "Yipeng Gao",
+        "Lei Shu",
+        "Genzhi Ye",
+        "Xi Xiong",
+        "Ameesh Makadia",
+        "Meiqi Guo"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.01057",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks agentic procedural 3D modeling via executable code and geometric validity checks.",
+      "alias": "3DCodeBench",
+      "arxiv_id": "2606.01057"
+    },
+    {
+      "id": "gao2026dreamdojo",
+      "citation_key": "cwm_gao2026dreamdojo",
+      "title": "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos",
+      "authors": [
+        "Shenyuan Gao",
+        "William Liang",
+        "Kaiyuan Zheng",
+        "Ayaan Naveed Malik",
+        "Seonghyeon Ye",
+        "Sihyun Yu",
+        "Wei-Cheng Tseng",
+        "Yuzhu Dong",
+        "Kaichun Mo",
+        "Chen-Hsuan Lin",
+        "Jiannan Xiang",
+        "Yuqi Xie",
+        "Ruijie Zheng",
+        "Dantong Niu",
+        "Pooya Jannaty",
+        "Jinwei Gu",
+        "Jun Zhang",
+        "Jitendra Malik",
+        "Pieter Abbeel",
+        "Ming-Yu Liu",
+        "Yuke Zhu",
+        "Joel Jang",
+        "Linxi Fan"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07",
+      "source_url": "https://proceedings.mlr.press/v306/gao26q.html",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Generalist robot world model pretrained on large-scale human videos with distilled streaming inference.",
+      "alias": "DreamDojo"
+    },
+    {
+      "id": "google2026astraverse",
+      "citation_key": "cwm_google2026astraverse",
+      "title": "Astraverse: Programming Worlds",
+      "authors": [
+        "Lei Shu",
+        "Meiqi Guo",
+        "Yipeng Gao"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Programmable world demonstration combining structured code interfaces with interactive generative simulation.",
+      "alias": "Astraverse"
+    },
+    {
+      "id": "2501.03847",
+      "citation_key": "cwm_2501_03847",
+      "title": "Diffusion as Shader: 3D-aware Video Diffusion for Versatile Video Generation Control",
+      "authors": [
+        "Zekai Gu",
+        "Rui Yan",
+        "Jiahao Lu",
+        "Peng Li",
+        "Zhiyang Dou",
+        "Chenyang Si",
+        "Zhen Dong",
+        "Qifeng Liu",
+        "Cheng Lin",
+        "Ziwei Liu",
+        "Wenping Wang",
+        "Yuan Liu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-01",
+      "source_url": "https://arxiv.org/abs/2501.03847",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "3D-aware video diffusion treating 3D tracking buffers as controllable neural shading signals.",
+      "alias": "Diffusion as Shader",
+      "arxiv_id": "2501.03847"
+    },
+    {
+      "id": "2611.31098",
+      "citation_key": "cwm_2611_31098",
+      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+      "authors": [
+        "Jinzhong Gu",
+        "Jiakai Chen",
+        "Xinyi Cao",
+        "Yan Shen",
+        "Hangke Sui",
+        "Shutian Zheng"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.31098",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications, 09-challenges): Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation.",
+      "alias": "Real2Worlds2Real",
+      "arxiv_id": "2611.31098"
+    },
+    {
+      "id": "hafner2019planet",
+      "citation_key": "cwm_hafner2019planet",
+      "title": "Learning Latent Dynamics for Planning from Pixels",
+      "authors": [
+        "Danijar Hafner",
+        "Timothy Lillicrap",
+        "Ian Fischer",
+        "Ruben Villegas",
+        "David Ha",
+        "Honglak Lee",
+        "James Davidson"
+      ],
+      "year": 2019,
+      "first_public_date": "2019-06",
+      "source_url": "https://proceedings.mlr.press/v97/hafner19a.html",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "historical",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Foundational latent-dynamics world model planning directly in compact recurrent state spaces from pixels.",
+      "alias": "PlaNet"
+    },
+    {
+      "id": "2609.06758",
+      "citation_key": "cwm_2609_06758",
+      "title": "Agentic Visual Generation: From Generative Models to Agentic Control",
+      "authors": [
+        "Yinming Huang",
+        "Shuyuan Tu",
+        "Xi Yan",
+        "Jiahao Zhan",
+        "Zihan Yang",
+        "Zhen Xing",
+        "Hui Zhang",
+        "Tiehua Zhang",
+        "Yu-Gang Jiang",
+        "Zuxuan Wu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://arxiv.org/abs/2609.06758",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Surveys agentic visual generation pipelines where LLM/MLLM agents orchestrate generative models.",
+      "arxiv_id": "2609.06758"
+    },
+    {
+      "id": "2510.03198",
+      "citation_key": "cwm_2510_03198",
+      "title": "Memory Forcing: Spatio-Temporal Memory for Long-Horizon Interactive Video Generation",
+      "authors": [
+        "Junchao Huang",
+        "Xinting Hu",
+        "Boyao Han",
+        "Shaoshuai Shi",
+        "Zhuotao Tian",
+        "Tianyu He",
+        "Li Jiang"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-10",
+      "source_url": "https://arxiv.org/abs/2510.03198",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Spatio-temporal memory forcing objective mitigating long-horizon drift in interactive video world models.",
+      "alias": "Memory Forcing",
+      "arxiv_id": "2510.03198"
+    },
+    {
+      "id": "huang2026pointworld",
+      "citation_key": "cwm_huang2026pointworld",
+      "title": "PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation",
+      "authors": [
+        "Wenlong Huang",
+        "Yu-Wei Chao",
+        "Arsalan Mousavian",
+        "Ming-Yu Liu",
+        "Dieter Fox",
+        "Kaichun Mo",
+        "Fei-Fei Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_PointWorld_Scaling_3D_World_Models_for_In-The-Wild_Robotic_Manipulation_CVPR_2026_paper.pdf",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Scales 3D point-based world models for in-the-wild robotic manipulation dynamics.",
+      "alias": "PointWorld"
+    },
+    {
+      "id": "2609.02886",
+      "citation_key": "cwm_2609_02886",
+      "title": "SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models",
+      "authors": [
+        "Junchao Huang",
+        "Guian Fang",
+        "Shengju Qian",
+        "Xianghao Kong",
+        "Zhuoran Zhao",
+        "Wei Huang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://arxiv.org/abs/2609.02886",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models.",
+      "alias": "SolarWM",
+      "arxiv_id": "2609.02886"
+    },
+    {
+      "id": "2412.01718",
+      "citation_key": "cwm_2412_01718",
+      "title": "HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving",
+      "authors": [
+        "Hongyu Zhou",
+        "Longzhong Lin",
+        "Jiabao Wang",
+        "Yichong Lu",
+        "Dongfeng Bai",
+        "Bingbing Liu",
+        "Yue Wang",
+        "Andreas Geiger",
+        "Yiyi Liao"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-12",
+      "source_url": "https://arxiv.org/abs/2412.01718",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving.",
+      "alias": "HUGSIM",
+      "arxiv_id": "2412.01718"
+    },
+    {
+      "id": "jiang2025phystwin",
+      "citation_key": "cwm_jiang2025phystwin",
+      "title": "PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos",
+      "authors": [
+        "Hanxiao Jiang",
+        "Hao-Yu Hsu",
+        "Kaifeng Zhang",
+        "Hsin-Ni Yu",
+        "Shenlong Wang",
+        "Yunzhu Li"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-10",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos.",
+      "alias": "PhysTwin",
+      "doi": "10.1109/ICCV51701.2025.00678"
+    },
+    {
+      "id": "2606.19271",
+      "citation_key": "cwm_2606_19271",
+      "title": "TurboServe: Serving Streaming Video Generation Efficiently and Economically",
+      "authors": [
+        "Youhe Jiang",
+        "Haoxu Wang",
+        "Haotong Bao",
+        "Kai Jiang",
+        "Jianfei Chen",
+        "Jun Zhu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.19271",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): TurboServe: Serving Streaming Video Generation Efficiently and Economically.",
+      "alias": "TurboServe",
+      "arxiv_id": "2606.19271"
+    },
+    {
+      "id": "2611.00859",
+      "citation_key": "cwm_2611_00859",
+      "title": "Wave Forcing: Towards Speed-of-Light Streaming Video Generation",
+      "authors": [
+        "Yijie Jin",
+        "Yuxuan Liu",
+        "Jiajun Xu",
+        "Ye Huang",
+        "Chuzhi Wang",
+        "Jiayang Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.00859",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Wave Forcing: Towards Speed-of-Light Streaming Video Generation.",
+      "alias": "Wave Forcing",
+      "arxiv_id": "2611.00859"
+    },
+    {
+      "id": "kaelbling1998pomdp",
+      "citation_key": "cwm_kaelbling1998pomdp",
+      "title": "Planning and Acting in Partially Observable Stochastic Domains",
+      "authors": [
+        "Leslie Pack Kaelbling",
+        "Michael L. Littman",
+        "Anthony R. Cassandra"
+      ],
+      "year": 1998,
+      "first_public_date": "1998-05",
+      "source_url": "https://doi.org/10.1016/S0004-3702(98)00023-X",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "historical",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Foundational formulation of belief-state planning under partial observability.",
+      "alias": "POMDP",
+      "doi": "10.1016/S0004-3702(98)00023-X"
+    },
+    {
+      "id": "2411.02385",
+      "citation_key": "cwm_2411_02385",
+      "title": "How Far is Video Generation from World Model: A Physical Law Perspective",
+      "authors": [
+        "Bingyi Kang",
+        "Yang Yue",
+        "Rui Lu",
+        "Zhijie Lin",
+        "Yang Zhao",
+        "Kaixin Wang",
+        "Gao Huang",
+        "Jiashi Feng"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-11",
+      "source_url": "https://arxiv.org/abs/2411.02385",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (01-introduction): How Far is Video Generation from World Model: A Physical Law Perspective.",
+      "arxiv_id": "2411.02385"
+    },
+    {
+      "id": "2605.20576",
+      "citation_key": "cwm_2605_20576",
+      "title": "Δynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos",
+      "authors": [
+        "Chia-Hsiang Kao",
+        "Cong Phuoc Huynh",
+        "Chien-Yi Wang",
+        "Noranart Vesdapunt",
+        "Stefan Stojanov",
+        "Bharath Hariharan"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-05",
+      "source_url": "https://arxiv.org/abs/2605.20576",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Δynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos.",
+      "alias": "Δynamics",
+      "arxiv_id": "2605.20576"
+    },
+    {
+      "id": "2308.04079",
+      "citation_key": "cwm_2308_04079",
+      "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+      "authors": [
+        "Bernhard Kerbl",
+        "Georgios Kopanas",
+        "Thomas Leimkühler",
+        "George Drettakis"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-08",
+      "source_url": "https://arxiv.org/abs/2308.04079",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (05-observation): 3D Gaussian Splatting for Real-Time Radiance Field Rendering.",
+      "arxiv_id": "2308.04079",
+      "doi": "10.1145/3592433"
+    },
+    {
+      "id": "2509.07996",
+      "citation_key": "cwm_2509_07996",
+      "title": "3D and 4D World Modeling: A Survey",
+      "authors": [
+        "Lingdong Kong",
+        "Wesley Yang",
+        "Jianbiao Mei",
+        "Youquan Liu",
+        "Ao Liang",
+        "Dekai Zhu",
+        "Dongyue Lu",
+        "Wei Yin",
+        "Xiaotao Hu",
+        "Mingkai Jia",
+        "Junyuan Deng",
+        "Kaiwen Zhang",
+        "Yang Wu",
+        "Tianyi Yan",
+        "Shenyuan Gao",
+        "Song Wang",
+        "Linfeng Li",
+        "Liang Pan",
+        "Yong Liu",
+        "Jianke Zhu",
+        "Wei Tsang Ooi",
+        "Steven C. H. Hoi",
+        "Ziwei Liu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-09",
+      "source_url": "https://arxiv.org/abs/2509.07996",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Surveys 3D and 4D world modeling representations, spatial geometry, and dynamic scene generation.",
+      "arxiv_id": "2509.07996"
+    },
+    {
+      "id": "2606.01538",
+      "citation_key": "cwm_2606_01538",
+      "title": "MPMWorlds: Material-Point-Method Simulations for Inferring and Extrapolating Physical Dynamics",
+      "authors": [
+        "\\vZiga Kovačič",
+        "Kevin Ellis"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.01538",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): MPMWorlds: Material-Point-Method Simulations for Inferring and Extrapolating Physical Dynamics.",
+      "alias": "MPMWorlds",
+      "arxiv_id": "2606.01538"
+    },
+    {
+      "id": "2506.06725",
+      "citation_key": "cwm_2506_06725",
+      "title": "WorldLLM: Improving LLMs' World Modeling Using Curiosity-Driven Theory-Making",
+      "authors": [
+        "Guillaume Levy",
+        "Cedric Colas",
+        "Pierre-Yves Oudeyer",
+        "Thomas Carta",
+        "Clement Romac"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-06",
+      "source_url": "https://arxiv.org/abs/2506.06725",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (04-representation-execution, 09-challenges): WorldLLM: Improving LLMs' World Modeling Using Curiosity-Driven Theory-Making.",
+      "alias": "WorldLLM",
+      "arxiv_id": "2506.06725"
+    },
+    {
+      "id": "2405.05941",
+      "citation_key": "cwm_2405_05941",
+      "title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+      "authors": [
+        "Xuanlin Li",
+        "Kyle Hsu",
+        "Jiayuan Gu",
+        "Karl Pertsch",
+        "Oier Mees",
+        "Homer Rich Walke",
+        "Chuyuan Fu",
+        "Ishikaa Lunawat",
+        "Isabel Sieh",
+        "Sean Kirmani",
+        "Sergey Levine",
+        "Jiajun Wu",
+        "Chelsea Finn",
+        "Hao Su",
+        "Quan Vuong",
+        "Ted Xiao"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-05",
+      "source_url": "https://arxiv.org/abs/2405.05941",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Calibrated explicit-simulator benchmark matching real-robot manipulation policy rankings (Pearson r and MMRV).",
+      "alias": "SIMPLER",
+      "arxiv_id": "2405.05941"
+    },
+    {
+      "id": "2505.18151",
+      "citation_key": "cwm_2505_18151",
+      "title": "WonderPlay: Dynamic 3D Scene Generation from a Single Image and Actions",
+      "authors": [
+        "Zizhang Li",
+        "Hong-Xing Yu",
+        "Wei Liu",
+        "Yin Yang",
+        "Charles Herrmann",
+        "Gordon Wetzstein",
+        "Jiajun Wu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-05",
+      "source_url": "https://arxiv.org/abs/2505.18151",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "vibeworlding",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Generates dynamic 3D scenes from a single image and actions by pairing physics simulation with video priors.",
+      "alias": "WonderPlay",
+      "arxiv_id": "2505.18151"
+    },
+    {
+      "id": "2609.24563",
+      "citation_key": "cwm_2609_24563",
+      "title": "ARSTAG: An Agentic Real2Sim2Real System for Task-Specific Robot Data Generation",
+      "authors": [
+        "Bowei Li",
+        "Yuner Zhang",
+        "Changliu Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://arxiv.org/abs/2609.24563",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): ARSTAG: An Agentic Real2Sim2Real System for Task-Specific Robot Data Generation.",
+      "alias": "ARSTAG",
+      "arxiv_id": "2609.24563"
+    },
+    {
+      "id": "li2026ctfdebugging",
+      "citation_key": "cwm_li2026ctfdebugging",
+      "title": "Counterfactual Debugging the World Model Transfer Gap",
+      "authors": [
+        "Mingxuan Li",
+        "Kai-Zhan Lee",
+        "Michael Dennis",
+        "Elias Bareinboim"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://mingxuan.me/assets/papers/ctf_debugging.pdf",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (07-evaluation): Counterfactual Debugging the World Model Transfer Gap."
+    },
+    {
+      "id": "2612.01249",
+      "citation_key": "cwm_2612_01249",
+      "title": "Code World Models: Architectures, Capabilities, and Evaluation",
+      "authors": [
+        "Yuqi Li",
+        "Zike Wu",
+        "Junming Liu",
+        "Huiran Duan",
+        "Jizhong Xiao",
+        "Renjie Liao",
+        "Yingli Tian",
+        "Hao Wu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.01249",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Survey reviewing Code World Model architectures, capabilities, and evaluation protocols.",
+      "arxiv_id": "2612.01249"
+    },
+    {
+      "id": "2610.12468",
+      "citation_key": "cwm_2610_12468",
+      "title": "DreamTrue: Action-Faithful Robot World Model with Counterfactual Post-Training",
+      "authors": [
+        "Junyan Li",
+        "Ruizhi Li",
+        "Yu Liu",
+        "Xiangshuo Liu",
+        "Mingchao Sun",
+        "Hongyu Pan"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.12468",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): DreamTrue: Action-Faithful Robot World Model with Counterfactual Post-Training.",
+      "alias": "DreamTrue",
+      "arxiv_id": "2610.12468"
+    },
+    {
+      "id": "li2026dworldeval",
+      "citation_key": "cwm_li2026dworldeval",
+      "title": "Scaling Robot Policy Evaluation via Discrete Diffusion World Model",
+      "authors": [
+        "Yaxuan Li",
+        "Junjie Wen",
+        "Zhongyi Zhou",
+        "Yefei Chen",
+        "Chaomin Shen",
+        "Yaxin Peng",
+        "Yichen Zhu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07",
+      "source_url": "https://proceedings.mlr.press/v306/li26hi.html",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Robot policy evaluation via discrete diffusion world models jointly predicting frames and task progress.",
+      "alias": "dWorldEval"
+    },
+    {
+      "id": "2501.18590",
+      "citation_key": "cwm_2501_18590",
+      "title": "DiffusionRenderer: Neural Inverse and Forward Rendering with Video Diffusion Models",
+      "authors": [
+        "Ruofan Liang",
+        "Zan Gojcic",
+        "Huan Ling",
+        "Jacob Munkberg",
+        "Jon Hasselgren",
+        "Zhi-Hao Lin",
+        "Jun Gao",
+        "Alexander Keller",
+        "Nandita Vijaykumar",
+        "Sanja Fidler",
+        "Zian Wang"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-01",
+      "source_url": "https://arxiv.org/abs/2501.18590",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Unified video diffusion framework for neural inverse and forward rendering from scene buffers.",
+      "alias": "DiffusionRenderer",
+      "arxiv_id": "2501.18590"
+    },
+    {
+      "id": "2605.27724",
+      "citation_key": "cwm_2605_27724",
+      "title": "HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning",
+      "authors": [
+        "Kevin Lin",
+        "Ajay Mandlekar",
+        "Caelan Reed Garrett",
+        "Nikita Chernyadev",
+        "Yu Fang",
+        "Runyu Ding"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-05",
+      "source_url": "https://arxiv.org/abs/2605.27724",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning.",
+      "alias": "HumanoidMimicGen",
+      "arxiv_id": "2605.27724"
+    },
+    {
+      "id": "2610.30136",
+      "citation_key": "cwm_2610_30136",
+      "title": "Agentic World Action Models",
+      "authors": [
+        "Zhuoyang Liu",
+        "Dantong Niu",
+        "Botong Zhang",
+        "Boning Shao",
+        "Jing Wang",
+        "Ruijie Zheng",
+        "Yuvan Sharma",
+        "Runyu Lu",
+        "Jiaming Liu",
+        "Renrui Zhang",
+        "Roei Herzig",
+        "Yutong Bai",
+        "Ken Goldberg",
+        "Danfei Xu",
+        "Yuke Zhu",
+        "Guanzhi Wang",
+        "Linxi Fan",
+        "Trevor Darrell"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.30136",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (02-foundations): Agentic World Action Models.",
+      "arxiv_id": "2610.30136"
+    },
+    {
+      "id": "2612.15470",
+      "citation_key": "cwm_2612_15470",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Rongze Tang",
+        "Wentao Jiang",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Xinchang Zhang",
+        "Zekai Chen",
+        "Lihong Wang",
+        "Liangwei Qin",
+        "Yiping Ma",
+        "Shuohang Zhang",
+        "Haisheng Su",
+        "Fengli Xu",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.15470",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Physical coding model trained via reinforcement learning for generalizable, native robot-use code generation.",
+      "alias": "Phycoder",
+      "arxiv_id": "2612.15470"
+    },
+    {
+      "id": "2612.04049",
+      "citation_key": "cwm_2612_04049",
+      "title": "PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos",
+      "authors": [
+        "Changjing Liu",
+        "Yiming Huang",
+        "Beilei Cui",
+        "Liangjing Shao",
+        "Animesh Garg",
+        "Hongliang Ren"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.04049",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "vibeworlding",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Deformable simulation-ready 4D world modeling reconstructed from monocular video.",
+      "alias": "PhysVerse",
+      "arxiv_id": "2612.04049"
+    },
+    {
+      "id": "2604.01985",
+      "citation_key": "cwm_2604_01985",
+      "title": "World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry",
+      "authors": [
+        "Yuejiang Liu",
+        "Fan Feng",
+        "Lingjing Kong",
+        "Weifeng Lu",
+        "Jinzhou Tang",
+        "Kun Zhang",
+        "Kevin Murphy",
+        "Chelsea Finn",
+        "Yilun Du"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-04",
+      "source_url": "https://arxiv.org/abs/2604.01985",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Separates visual state plausibility from action reachability via forward-inverse asymmetry.",
+      "alias": "World Action Verifier",
+      "arxiv_id": "2604.01985"
+    },
+    {
+      "id": "2606.11767",
+      "citation_key": "cwm_2606_11767",
+      "title": "Blind Dexterous Grasping via Real2Sim2Real Tactile Policy Learning",
+      "authors": [
+        "Shengcheng Luo",
+        "Xiyan Huang",
+        "Zhe Xu",
+        "Wanlin Li",
+        "Ziyuan Jiao",
+        "Chenxi Xiao"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.11767",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): Blind Dexterous Grasping via Real2Sim2Real Tactile Policy Learning.",
+      "arxiv_id": "2606.11767"
+    },
+    {
+      "id": "2603.13215",
+      "citation_key": "cwm_2603_13215",
+      "title": "Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models",
+      "authors": [
+        "Ziqi Ma",
+        "Mengzhan Liufu",
+        "Georgia Gkioxari"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-03",
+      "source_url": "https://arxiv.org/abs/2603.13215",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Evaluates off-screen state evolution and hidden-dynamics tracking in video world models.",
+      "alias": "StEvo-Bench",
+      "arxiv_id": "2603.13215"
+    },
+    {
+      "id": "2310.17596",
+      "citation_key": "cwm_2310_17596",
+      "title": "MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations",
+      "authors": [
+        "Ajay Mandlekar",
+        "Soroush Nasiriany",
+        "Bowen Wen",
+        "Iretiayo Akinola",
+        "Yashraj Narang",
+        "Linxi Fan",
+        "Yuke Zhu",
+        "Dieter Fox"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-10",
+      "source_url": "https://arxiv.org/abs/2310.17596",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations.",
+      "alias": "MimicGen",
+      "arxiv_id": "2310.17596"
+    },
+    {
+      "id": "2609.03673",
+      "citation_key": "cwm_2609_03673",
+      "title": "Do Video Generators Track the World Across Segments? A Benchmark and Method for World-State Reasoning in Video Continuation",
+      "authors": [
+        "Yingmao Miao",
+        "Pengfei Zhang",
+        "Chaoran Xu",
+        "Meng Yu",
+        "Jing Tang",
+        "Xiangxiang Chu",
+        "Chao Shen",
+        "Chenhao Lin"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://arxiv.org/abs/2609.03673",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks multi-segment world-state tracking and reasoning in video continuation.",
+      "alias": "StateBench",
+      "arxiv_id": "2609.03673"
+    },
+    {
+      "id": "moerland2023mbrl",
+      "citation_key": "cwm_moerland2023mbrl",
+      "title": "Model-based Reinforcement Learning: A Survey",
+      "authors": [
+        "Thomas M. Moerland",
+        "Joost Broekens",
+        "Aske Plaat",
+        "Catholijn M. Jonker"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-02",
+      "source_url": "https://doi.org/10.1561/2200000086",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Comprehensive survey of model-based reinforcement learning, dynamics learning, and planning.",
+      "doi": "10.1561/2200000086"
+    },
+    {
+      "id": "2506.04218",
+      "citation_key": "cwm_2506_04218",
+      "title": "Pseudo-Simulation for Autonomous Driving",
+      "authors": [
+        "Wei Cao",
+        "Marcel Hallgarten",
+        "Tianyu Li",
+        "Daniel Dauner",
+        "Xunjiang Gu",
+        "Caojun Wang",
+        "Yakov Miron",
+        "Marco Aiello",
+        "Hongyang Li",
+        "Igor Gilitschenski",
+        "Boris Ivanovic",
+        "Marco Pavone",
+        "Andreas Geiger",
+        "Kashyap Chitta"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-06",
+      "source_url": "https://arxiv.org/abs/2506.04218",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Pseudo-simulation autonomous driving benchmark bridging open-loop datasets and reactive closed-loop evaluation.",
+      "alias": "NAVSIM v2",
+      "arxiv_id": "2506.04218"
+    },
+    {
+      "id": "2503.14492",
+      "citation_key": "cwm_2503_14492",
+      "title": "Cosmos-Transfer1: Conditional World Generation with Adaptive Multimodal Control",
+      "authors": [
+        "NVIDIA",
+        "Hassan Abu Alhaija",
+        "Jose Alvarez",
+        "Maciej Bala",
+        "Tiffany Cai",
+        "Tianshi Cao",
+        "Liz Cha",
+        "Joshua Chen",
+        "Mike Chen",
+        "Francesco Ferroni",
+        "Sanja Fidler",
+        "Dieter Fox",
+        "Yunhao Ge",
+        "Jinwei Gu",
+        "Ali Hassani",
+        "Michael Isaev",
+        "Pooya Jannaty",
+        "Shiyi Lan",
+        "Tobias Lasser",
+        "Huan Ling",
+        "Ming-Yu Liu",
+        "Xian Liu",
+        "Yifan Lu",
+        "Alice Luo",
+        "Qianli Ma",
+        "Hanzi Mao",
+        "Fabio Ramos",
+        "Xuanchi Ren",
+        "Tianchang Shen",
+        "Shitao Tang",
+        "Ting-Chun Wang",
+        "Jay Wu",
+        "Jiashu Xu",
+        "Stella Xu",
+        "Kevin Xie",
+        "Yuchong Ye",
+        "Xiaodong Yang",
+        "Xiaohui Zeng",
+        "Yu Zeng"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-03",
+      "source_url": "https://arxiv.org/abs/2503.14492",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Adaptive multimodal conditional world generator translating structural control maps into photorealistic video.",
+      "alias": "Cosmos-Transfer1",
+      "arxiv_id": "2503.14492"
+    },
+    {
+      "id": "2611.06627",
+      "citation_key": "cwm_2611_06627",
+      "title": "Interactive World Simulation with Cosmos for Physical AI",
+      "authors": [
+        "NVIDIA",
+        "Anis Ahmad",
+        "Jon Allen",
+        "Malik Aqeel Anwar",
+        "Jesse Archer",
+        "Maciej Bala",
+        "Piotr Barejko",
+        "Aarti Basant"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.06627",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): Interactive World Simulation with Cosmos for Physical AI.",
+      "arxiv_id": "2611.06627"
+    },
+    {
+      "id": "odyssey2026agora2",
+      "citation_key": "cwm_odyssey2026agora2",
+      "title": "Agora-2: An Action-Conditioned World Model for Real-Time Multiplayer Environments",
+      "authors": [
+        "James Grieve",
+        "Vinh-Dieu Lam",
+        "Ali Abbas Panju",
+        "Kaiwen Guo",
+        "Aravind Kaimal",
+        "Jeffrey Hawke",
+        "Ahmet Hamdi Güzel",
+        "Jenny Seidenschwartz",
+        "Oliver Cameron",
+        "Ahmad Nazeri",
+        "Robin Tweedie"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://agora-2.odyssey.systems/agora-2.pdf",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Action-conditioned multiplayer world model maintaining authoritative shared state across simultaneous players.",
+      "alias": "Agora-2"
+    },
+    {
+      "id": "odyssey2026prowl2",
+      "citation_key": "cwm_odyssey2026prowl2",
+      "title": "PROWL-2: Fidelity-Gated Exploration for Multi-Agent World-Model Dual Curricula",
+      "authors": [
+        "Ahmet H. Güzel",
+        "Jenny Seidenschwarz",
+        "Jeffrey Hawke",
+        "Ilija Bogunovic"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://prowl.odyssey.ml/PROWL-2.pdf",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): PROWL-2: Fidelity-Gated Exploration for Multi-Agent World-Model Dual Curricula.",
+      "alias": "PROWL-2"
+    },
+    {
+      "id": "parkerholder2025genie3",
+      "citation_key": "cwm_parkerholder2025genie3",
+      "title": "Genie 3: A new frontier for world models",
+      "authors": [
+        "Jack Parker-Holder",
+        "Shlomi Fruchter"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-08",
+      "source_url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Interactive general-purpose video world model sustaining multi-minute real-time navigation and prompting.",
+      "alias": "Genie 3"
+    },
+    {
+      "id": "2501.09038",
+      "citation_key": "cwm_2501_09038",
+      "title": "Do generative video models understand physical principles?",
+      "authors": [
+        "Saman Motamed",
+        "Laura Culp",
+        "Kevin Swersky",
+        "Priyank Jaini",
+        "Robert Geirhos"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-01",
+      "source_url": "https://arxiv.org/abs/2501.09038",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Compares generated video continuations against 396 real multi-camera physical recordings.",
+      "alias": "Physics-IQ",
+      "arxiv_id": "2501.09038"
+    },
+    {
+      "id": "2608.29910",
+      "citation_key": "cwm_2608_29910",
+      "title": "Matrix-Game 3.5: Enhancing Real-Time Streaming Interactive World Models with Patch Memory",
+      "authors": [
+        "Runjia Qian",
+        "Zile Wang",
+        "Jihai Zhang",
+        "Kai Zou",
+        "Wei Yu",
+        "Jiaxing Li",
+        "Zexiang Liu",
+        "Yaokun Li",
+        "Fei Kang",
+        "Kaichen Huang",
+        "Mengyin An",
+        "Haobo Zhang",
+        "Biao Jiang",
+        "Jiahua Wang",
+        "Haofeng Sun",
+        "Yang Liu",
+        "Yangguang Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-08",
+      "source_url": "https://arxiv.org/abs/2608.29910",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Real-time streaming interactive video world model augmented with patch-level memory.",
+      "alias": "Matrix-Game 3.5",
+      "arxiv_id": "2608.29910"
+    },
+    {
+      "id": "2506.00613",
+      "citation_key": "cwm_2506_00613",
+      "title": "WorldGym: World Model as An Environment for Policy Evaluation",
+      "authors": [
+        "Julian Quevedo",
+        "Ansh Kumar Sharma",
+        "Yixiang Sun",
+        "Varad Suryavanshi",
+        "Percy Liang",
+        "Sherry Yang"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-06",
+      "source_url": "https://arxiv.org/abs/2506.00613",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Evaluates closed-loop robot policies inside action-conditioned video world models with real-eval correlation.",
+      "alias": "WorldGym",
+      "arxiv_id": "2506.00613"
+    },
+    {
+      "id": "roblox2026hybrid",
+      "citation_key": "cwm_roblox2026hybrid",
+      "title": "Roblox Reality Hybrid Architecture: Democratizing Photorealistic Multiplayer Gaming",
+      "authors": [
+        "Roblox"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-04",
+      "source_url": "https://about.roblox.com/newsroom/2026/04/roblox-reality-hybrid-architecture-democratizing-photorealistic-multiplayer-gaming",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Industrial hybrid multiplayer architecture pairing an authoritative game engine with photorealistic neural rendering.",
+      "alias": "Roblox Hybrid"
+    },
+    {
+      "id": "2604.19092",
+      "citation_key": "cwm_2604_19092",
+      "title": "RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation",
+      "authors": [
+        "Feng Jiang",
+        "Yang Chen",
+        "Kyle Xu",
+        "Yuchen Liu",
+        "Haifeng Wang",
+        "Zhenhao Shen",
+        "Jasper Lu",
+        "Shengze Huang",
+        "Yuanfei Wang",
+        "Chen Xie",
+        "Ruihai Wu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-04",
+      "source_url": "https://arxiv.org/abs/2604.19092",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks robotic manipulation world models against simulated execution outcomes.",
+      "alias": "RoboWM-Bench",
+      "arxiv_id": "2604.19092"
+    },
+    {
+      "id": "schrittwieser2020muzero",
+      "citation_key": "cwm_schrittwieser2020muzero",
+      "title": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+      "authors": [
+        "Julian Schrittwieser",
+        "Ioannis Antonoglou",
+        "Thomas Hubert",
+        "Karen Simonyan",
+        "Laurent Sifre",
+        "Simon Schmitt",
+        "Arthur Guez",
+        "Edward Lockhart",
+        "Demis Hassabis",
+        "Thore Graepel",
+        "Timothy Lillicrap",
+        "David Silver"
+      ],
+      "year": 2020,
+      "first_public_date": "2020-12",
+      "source_url": "https://doi.org/10.1038/s41586-020-03051-4",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "historical",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Value-equivalent latent world model planning without pixel observation decoding.",
+      "alias": "MuZero",
+      "doi": "10.1038/s41586-020-03051-4"
+    },
+    {
+      "id": "2610.17288",
+      "citation_key": "cwm_2610_17288",
+      "title": "PhysCodeGym: Benchmarking Coding Agents for Physically Verifiable 4D Reconstruction",
+      "authors": [
+        "Shuai Shao",
+        "Jinchen He",
+        "Cunxin Fan",
+        "Zihan Guo",
+        "Shijian Wang",
+        "Qihan Ren"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.17288",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks coding agents on physically verifiable 4D reconstruction under deformation and support tests.",
+      "alias": "PhysCodeGym",
+      "arxiv_id": "2610.17288"
+    },
+    {
+      "id": "2610.03715",
+      "citation_key": "cwm_2610_03715",
+      "title": "4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes",
+      "authors": [
+        "Ruihong Shen",
+        "\\vZiga Kovačič",
+        "Peter Kulits",
+        "Xingrui Wang",
+        "Zizhang Li",
+        "Joshua B. Tenenbaum"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.03715",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks coding agents on inverse graphics and executable 4D dynamic scene synthesis.",
+      "alias": "4DCodeBench",
+      "arxiv_id": "2610.03715"
+    },
+    {
+      "id": "2606.20781",
+      "citation_key": "cwm_2606_20781",
+      "title": "World Action Models: A Survey",
+      "authors": [
+        "Qiuhong Shen",
+        "Shihua Zhang",
+        "Yue Liao",
+        "Qi Li",
+        "Zhenxiong Tan",
+        "Shizun Wang",
+        "Shuicheng Yan",
+        "Xinchao Wang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.20781",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Surveys World Action Models combining action-conditioned prediction with policy execution.",
+      "arxiv_id": "2606.20781"
+    },
+    {
+      "id": "2601.05808",
+      "citation_key": "cwm_2601_05808",
+      "title": "EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis",
+      "authors": [
+        "Xiaoshuai Song",
+        "Haofei Chang",
+        "Guanting Dong",
+        "Yutao Zhu",
+        "Ji-Rong Wen",
+        "Zhicheng Dou"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-01",
+      "source_url": "https://arxiv.org/abs/2601.05808",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications, 09-challenges): EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis.",
+      "alias": "EnvScaler",
+      "arxiv_id": "2601.05808"
+    },
+    {
+      "id": "2512.14614",
+      "citation_key": "cwm_2512_14614",
+      "title": "WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling",
+      "authors": [
+        "Wenqiang Sun",
+        "Haiyu Zhang",
+        "Haoyuan Wang",
+        "Junta Wu",
+        "Zehan Wang",
+        "Zhenwei Wang",
+        "Yunhong Wang",
+        "Jun Zhang",
+        "Tengfei Wang",
+        "Chunchao Guo"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-12",
+      "source_url": "https://arxiv.org/abs/2512.14614",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Real-time interactive world model enforcing long-term geometric consistency across causal rollouts.",
+      "alias": "WorldPlay",
+      "arxiv_id": "2512.14614"
+    },
+    {
+      "id": "sutton1991dyna",
+      "citation_key": "cwm_sutton1991dyna",
+      "title": "Dyna, an Integrated Architecture for Learning, Planning, and Reacting",
+      "authors": [
+        "Richard S. Sutton"
+      ],
+      "year": 1991,
+      "first_public_date": "1991-07",
+      "source_url": "https://doi.org/10.1145/122344.122377",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "historical",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Classic architecture uniting direct real-world interaction with internal model-based simulated planning.",
+      "alias": "Dyna",
+      "doi": "10.1145/122344.122377"
+    },
+    {
+      "id": "2601.21282",
+      "citation_key": "cwm_2601_21282",
+      "title": "WorldBench: Benchmarking Physical Understanding of World Models by Isolating Physics Concepts",
+      "authors": [
+        "Rishi Upadhyay",
+        "Howard Zhang",
+        "Jim Solomon",
+        "Ayush Agrawal",
+        "Yunhao Ba",
+        "Alex Wong",
+        "Achuta Kadambi"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-01",
+      "source_url": "https://arxiv.org/abs/2601.21282",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Isolates individual physical concepts across 469 clips to benchmark physical understanding of world models.",
+      "alias": "WorldBench (Phys.)",
+      "arxiv_id": "2601.21282"
+    },
+    {
+      "id": "2311.17982",
+      "citation_key": "cwm_2311_17982",
+      "title": "VBench: Comprehensive Benchmark Suite for Video Generative Models",
+      "authors": [
+        "Ziqi Huang",
+        "Yinan He",
+        "Jiashuo Yu",
+        "Fan Zhang",
+        "Chenyang Si",
+        "Yuming Jiang",
+        "Yuanhan Zhang",
+        "Tianxing Wu",
+        "Qingyang Jin",
+        "Nattapol Chanpaisit",
+        "Yaohui Wang",
+        "Xinyuan Chen",
+        "Limin Wang",
+        "Dahua Lin",
+        "Yu Qiao",
+        "Ziwei Liu"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-11",
+      "source_url": "https://arxiv.org/abs/2311.17982",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Comprehensive 16-dimension evaluation suite for video generative model quality and consistency.",
+      "alias": "VBench",
+      "arxiv_id": "2311.17982"
+    },
+    {
+      "id": "2503.21755",
+      "citation_key": "cwm_2503_21755",
+      "title": "VBench-2.0: Advancing Video Generation Benchmark Suite for Intrinsic Faithfulness",
+      "authors": [
+        "Dian Zheng",
+        "Ziqi Huang",
+        "Hongbo Liu",
+        "Kai Zou",
+        "Yinan He",
+        "Fan Zhang",
+        "Lulu Gu",
+        "Yuanhan Zhang",
+        "Jingwen He",
+        "Wei-Shi Zheng",
+        "Yu Qiao",
+        "Ziwei Liu"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-03",
+      "source_url": "https://arxiv.org/abs/2503.21755",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Extends VBench with 18 intrinsic faithfulness dimensions spanning physics, commonsense, and controllability.",
+      "alias": "VBench-2.0",
+      "arxiv_id": "2503.21755"
+    },
+    {
+      "id": "2406.03520",
+      "citation_key": "cwm_2406_03520",
+      "title": "VideoPhy: Evaluating Physical Commonsense for Video Generation",
+      "authors": [
+        "Hritik Bansal",
+        "Zongyu Lin",
+        "Tianyi Xie",
+        "Zeshun Zong",
+        "Michal Yarom",
+        "Yonatan Bitton",
+        "Chenfanfu Jiang",
+        "Yizhou Sun",
+        "Kai-Wei Chang",
+        "Aditya Grover"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-06",
+      "source_url": "https://arxiv.org/abs/2406.03520",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Evaluates physical commonsense and semantic adherence in text-to-video generation.",
+      "alias": "VideoPhy",
+      "arxiv_id": "2406.03520"
+    },
+    {
+      "id": "2503.06800",
+      "citation_key": "cwm_2503_06800",
+      "title": "VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation",
+      "authors": [
+        "Hritik Bansal",
+        "Clark Peng",
+        "Yonatan Bitton",
+        "Roman Goldenberg",
+        "Aditya Grover",
+        "Kai-Wei Chang"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-03",
+      "source_url": "https://arxiv.org/abs/2503.06800",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Action-centric physical commonsense benchmark probing hard dynamic physical interactions in video generators.",
+      "alias": "VideoPhy-2",
+      "arxiv_id": "2503.06800"
+    },
+    {
+      "id": "wakabayashi2026epitaxy",
+      "citation_key": "cwm_wakabayashi2026epitaxy",
+      "title": "Interpretable Self-Driving Sputtering Epitaxy Reveals Human-Usable Growth Rules for β-Ga2O3 Films",
+      "authors": [
+        "Yuki K. Wakabayashi",
+        "Yui Ogawa",
+        "Franz Benedict Romero",
+        "Coleman Wagner",
+        "Takuma Otsuka"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://doi.org/10.1038/s41467-026-76533-0",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): Interpretable Self-Driving Sputtering Epitaxy Reveals Human-Usable Growth Rules for β-Ga2O3 Films.",
+      "doi": "10.1038/s41467-026-76533-0"
+    },
+    {
+      "id": "2507.05198",
+      "citation_key": "cwm_2507_05198",
+      "title": "EmbodieDreamer: Advancing Real2Sim2Real Transfer for Policy Training via Embodied World Modeling",
+      "authors": [
+        "Boyuan Wang",
+        "Xinpan Meng",
+        "Xiaofeng Wang",
+        "Zheng Zhu",
+        "Angen Ye",
+        "Yang Wang",
+        "Zhiqin Yang",
+        "Chaojun Ni",
+        "Guan Huang",
+        "Xingang Wang"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-07",
+      "source_url": "https://arxiv.org/abs/2507.05198",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): EmbodieDreamer: Advancing Real2Sim2Real Transfer for Policy Training via Embodied World Modeling.",
+      "alias": "EmbodieDreamer",
+      "arxiv_id": "2507.05198"
+    },
+    {
+      "id": "2607.07459",
+      "citation_key": "cwm_2607_07459",
+      "title": "EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI",
+      "authors": [
+        "Xinjie Wang",
+        "Liu Liu",
+        "Taojun Ding",
+        "Andrew Choi",
+        "Chaodong Huang",
+        "Mengao Zhao",
+        "Ziang Li",
+        "Jackson Jiang",
+        "Chunlei Yu",
+        "Shengxiang Liu",
+        "Wei Xu",
+        "Zhizhong Su"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-07",
+      "source_url": "https://arxiv.org/abs/2607.07459",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "vibeworlding",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI.",
+      "alias": "EmbodiedGen V2",
+      "arxiv_id": "2607.07459"
+    },
+    {
+      "id": "2611.36088",
+      "citation_key": "cwm_2611_36088",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "authors": [
+        "Jiaming Wang",
+        "Yufei Chen",
+        "Jiangtao Wu",
+        "Zhiqi Bai",
+        "Ziming Pan",
+        "Yanghai Wang",
+        "Fangqi Zhu",
+        "Chengting Yu",
+        "Liangyu Yuan",
+        "Qinghe Wang",
+        "Jiaxin Xie",
+        "Wenbo Su",
+        "Zhaoxiang Zhang",
+        "Jiaheng Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.36088",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks persistent and navigable world generation over long-horizon interactive trajectories.",
+      "alias": "LongWM-Bench",
+      "arxiv_id": "2611.36088"
+    },
+    {
+      "id": "2601.17067",
+      "citation_key": "cwm_2601_17067",
+      "title": "A Mechanistic View on Video Generation as World Models: State and Dynamics",
+      "authors": [
+        "Luozhou Wang",
+        "Zhifei Chen",
+        "Yihua Du",
+        "Dongyu Yan",
+        "Wenhang Ge",
+        "Guibao Shen",
+        "Xinli Xu",
+        "Leyi Wu",
+        "Man Chen",
+        "Tianshuo Xu",
+        "Peiran Ren",
+        "Xin Tao",
+        "Pengfei Wan",
+        "Ying-Cong Chen"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-01",
+      "source_url": "https://arxiv.org/abs/2601.17067",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Analyzes video generation models as world models from a mechanistic perspective of state and dynamics.",
+      "arxiv_id": "2601.17067"
+    },
+    {
+      "id": "2609.35052",
+      "citation_key": "cwm_2609_35052",
+      "title": "OPIS: An Input-Grounded Benchmark for Multi-Object Memory in Video World Models",
+      "authors": [
+        "Hao Wang",
+        "Tao Yu",
+        "Liuzhou Zhang",
+        "HeXin Wang",
+        "Haopeng Jin",
+        "Yuxuan Zhou",
+        "Xinming Wang",
+        "Hongzhu Yi",
+        "Xinye Li",
+        "Yuanlei Wang",
+        "Ping Nie",
+        "Yan Huang",
+        "Yuxuan Zhang",
+        "Pengfei Zhou",
+        "Yanyan Zou",
+        "Wei Yang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://arxiv.org/abs/2609.35052",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Input-grounded benchmark evaluating multi-object memory and permanence in video world models.",
+      "alias": "OPIS",
+      "arxiv_id": "2609.35052"
+    },
+    {
+      "id": "weng2026editingreality",
+      "citation_key": "cwm_weng2026editingreality",
+      "title": "Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality",
+      "authors": [
+        "Suibi Che-Chuan Weng",
+        "Shih-Yu Ma",
+        "Sawyer Reinig",
+        "Pritalee Kadam",
+        "Ada Yi Zhao"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://doi.org/10.1145/3800645.3813087",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): Editing Reality: Designing In-Situ Co-Creation with Generative AI in Mixed Reality.",
+      "alias": "Editing Reality",
+      "doi": "10.1145/3800645.3813087"
+    },
+    {
+      "id": "2605.26087",
+      "citation_key": "cwm_2605_26087",
+      "title": "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking",
+      "authors": [
+        "Matt L. Wiemann",
+        "Lindsay M. Smith",
+        "Peter Melchior",
+        "Siddharth Mishra-Sharma",
+        "Andrew Gordon Wilson",
+        "Pavel Izmailov"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-05",
+      "source_url": "https://arxiv.org/abs/2605.26087",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Benchmarks LLMs on out-of-the-box physical law discovery and scientific hypothesis testing.",
+      "alias": "DiscoverPhysics",
+      "arxiv_id": "2605.26087"
+    },
+    {
+      "id": "2602.08971",
+      "citation_key": "cwm_2602_08971",
+      "title": "WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models",
+      "authors": [
+        "Yu Shang",
+        "Zhuohang Li",
+        "Yiding Ma",
+        "Weikang Su",
+        "Xin Jin",
+        "Ziyou Wang",
+        "Lei Jin",
+        "Xin Zhang",
+        "Yinzhou Tang",
+        "Haisheng Su",
+        "Chen Gao",
+        "Wei Wu",
+        "Xihui Liu",
+        "Dhruv Shah",
+        "Zhaoxiang Zhang",
+        "Zhibo Chen",
+        "Jun Zhu",
+        "Yonghong Tian",
+        "Tat-Seng Chua",
+        "Wenwu Zhu",
+        "Yong Li"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-02",
+      "source_url": "https://arxiv.org/abs/2602.08971",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Unified benchmark scoring embodied world models jointly across video generation, simulation, and policy roles.",
+      "alias": "WorldArena",
+      "arxiv_id": "2602.08971"
+    },
+    {
+      "id": "worldlabs2025rtfm",
+      "citation_key": "cwm_worldlabs2025rtfm",
+      "title": "RTFM: A Real-Time Frame Model",
+      "authors": [
+        "World Labs"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-10",
+      "source_url": "https://worldlabs.ai/blog/rtfm",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Real-time frame model indexing posed historical frames for view-consistent interactive rendering.",
+      "alias": "RTFM"
+    },
+    {
+      "id": "worldlabs2026atlas",
+      "citation_key": "cwm_worldlabs2026atlas",
+      "title": "Atlas: A World Model for Spatial Intelligence",
+      "authors": [
+        "World Labs team"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://worldlabs.ai/blog/atlas",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Spatial-intelligence world model unifying persistent 3D structure with interactive visual generation.",
+      "alias": "Atlas"
+    },
+    {
+      "id": "worldlabs2026taxonomy",
+      "citation_key": "cwm_worldlabs2026taxonomy",
+      "title": "A Functional Taxonomy of World Models",
+      "authors": [
+        "World Labs team"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://worldlabs.ai/blog/taxonomy-of-world-models",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [],
+      "tags": [
+        "survey",
+        "world-model"
+      ],
+      "summary": "Proposes a functional taxonomy of world models across spatial memory, interactivity, and simulation capabilities."
+    },
+    {
+      "id": "2210.05861",
+      "citation_key": "cwm_2210_05861",
+      "title": "SlotFormer: Unsupervised Visual Dynamics Simulation with Object-Centric Models",
+      "authors": [
+        "Ziyi Wu",
+        "Nikita Dvornik",
+        "Klaus Greff",
+        "Thomas Kipf",
+        "Animesh Garg"
+      ],
+      "year": 2022,
+      "first_public_date": "2022-10",
+      "source_url": "https://arxiv.org/abs/2210.05861",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "historical",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Object-centric latent transformer baseline for unsupervised visual dynamics simulation.",
+      "alias": "SlotFormer",
+      "arxiv_id": "2210.05861"
+    },
+    {
+      "id": "2608.07408",
+      "citation_key": "cwm_2608_07408",
+      "title": "Addressable Memory for Video World Models",
+      "authors": [
+        "Xindi Wu",
+        "Sven Elflein",
+        "James Lucas",
+        "Olga Russakovsky",
+        "Laura Leal-Taixé",
+        "Despoina Paschalidou"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-08",
+      "source_url": "https://arxiv.org/abs/2608.07408",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Addressable Memory for Video World Models.",
+      "arxiv_id": "2608.07408"
+    },
+    {
+      "id": "2610.31668",
+      "citation_key": "cwm_2610_31668",
+      "title": "Reading, Writing, Sharing, and Interacting with the World through Video",
+      "authors": [
+        "Shengqiong Wu",
+        "Meng Luo",
+        "Bobo Li",
+        "Ziwei Liu",
+        "Shuicheng Yan",
+        "Ming-Hsuan Yang",
+        "Philip Torr",
+        "Hao Fei"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.31668",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (01-introduction, 02-foundations): Reading, Writing, Sharing, and Interacting with the World through Video.",
+      "arxiv_id": "2610.31668"
+    },
+    {
+      "id": "2610.17434",
+      "citation_key": "cwm_2610_17434",
+      "title": "World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models",
+      "authors": [
+        "Junyi Wu",
+        "Zekun Li",
+        "Chenhongyi Yang",
+        "Chen Guo",
+        "Lingchen Yang",
+        "Yongan Zhang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-10",
+      "source_url": "https://arxiv.org/abs/2610.17434",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models.",
+      "alias": "World-T3",
+      "arxiv_id": "2610.17434"
+    },
+    {
+      "id": "2606.15319",
+      "citation_key": "cwm_2606_15319",
+      "title": "Adaptive Resource Management and Quality Control for Streaming Video Generation",
+      "authors": [
+        "Yifei Xia",
+        "Hao Yuan",
+        "Suhan Ling",
+        "Haoran Sun",
+        "Hanke Zhang",
+        "Xupeng Miao"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-06",
+      "source_url": "https://arxiv.org/abs/2606.15319",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Adaptive Resource Management and Quality Control for Streaming Video Generation.",
+      "arxiv_id": "2606.15319"
+    },
+    {
+      "id": "2605.08279",
+      "citation_key": "cwm_2605_08279",
+      "title": "LaWM: Learning Physics from Real Video with Least Action World Models for Long-Horizon Consistency",
+      "authors": [
+        "Qixin Xiao",
+        "Maani Ghaffari"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-05",
+      "source_url": "https://arxiv.org/abs/2605.08279",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Least-action world model learning physical consistency directly from real video.",
+      "alias": "LaWM",
+      "arxiv_id": "2605.08279"
+    },
+    {
+      "id": "2311.12198",
+      "citation_key": "cwm_2311_12198",
+      "title": "PhysGaussian: Physics-Integrated 3D Gaussians for Generative Dynamics",
+      "authors": [
+        "Tianyi Xie",
+        "Zeshun Zong",
+        "Yuxing Qiu",
+        "Xuan Li",
+        "Yutao Feng",
+        "Yin Yang",
+        "Chenfanfu Jiang"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-11",
+      "source_url": "https://arxiv.org/abs/2311.12198",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "vibeworlding",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Integrates continuum-mechanics MPM physics directly into 3D Gaussian Splatting substrates.",
+      "alias": "PhysGaussian",
+      "arxiv_id": "2311.12198",
+      "doi": "10.1109/CVPR52733.2024.00420"
+    },
+    {
+      "id": "yang2025elastoplastic",
+      "citation_key": "cwm_yang2025elastoplastic",
+      "title": "Differentiable Physics-Based System Identification for Robotic Manipulation of Elastoplastic Materials",
+      "authors": [
+        "Xintong Yang",
+        "Ze Ji",
+        "Yu-Kun Lai"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-06",
+      "source_url": "https://doi.org/10.1177/02783649251334661",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): Differentiable Physics-Based System Identification for Robotic Manipulation of Elastoplastic Materials.",
+      "doi": "10.1177/02783649251334661"
+    },
+    {
+      "id": "2509.22622",
+      "citation_key": "cwm_2509_22622",
+      "title": "LongLive: Real-time Interactive Long Video Generation",
+      "authors": [
+        "Shuai Yang",
+        "Wei Huang",
+        "Ruihang Chu",
+        "Yicheng Xiao",
+        "Yuyang Zhao",
+        "Xianbang Wang"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-09",
+      "source_url": "https://arxiv.org/abs/2509.22622",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): LongLive: Real-time Interactive Long Video Generation.",
+      "alias": "LongLive",
+      "arxiv_id": "2509.22622"
+    },
+    {
+      "id": "2602.15922",
+      "citation_key": "cwm_2602_15922",
+      "title": "World Action Models are Zero-shot Policies",
+      "authors": [
+        "Seonghyeon Ye",
+        "Yunhao Ge",
+        "Kaiyuan Zheng",
+        "Shenyuan Gao",
+        "Sihyun Yu",
+        "George Kurian"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-02",
+      "source_url": "https://arxiv.org/abs/2602.15922",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications): World Action Models are Zero-shot Policies.",
+      "arxiv_id": "2602.15922"
+    },
+    {
+      "id": "2412.07772",
+      "citation_key": "cwm_2412_07772",
+      "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models",
+      "authors": [
+        "Tianwei Yin",
+        "Qiang Zhang",
+        "Richard Zhang",
+        "William T. Freeman",
+        "Fredo Durand",
+        "Eli Shechtman",
+        "Xun Huang"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-12",
+      "source_url": "https://arxiv.org/abs/2412.07772",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "enabling",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Distills bidirectional video diffusion teachers into fast causal autoregressive streaming generators.",
+      "alias": "CausVid",
+      "arxiv_id": "2412.07772"
+    },
+    {
+      "id": "2601.11109",
+      "citation_key": "cwm_2601_11109",
+      "title": "Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning",
+      "authors": [
+        "Shaofeng Yin",
+        "Jiaxin Ge",
+        "Zora Zhiruo Wang",
+        "Chenyang Wang",
+        "Xiuyu Li",
+        "Michael J. Black"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-01",
+      "source_url": "https://arxiv.org/abs/2601.11109",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning.",
+      "arxiv_id": "2601.11109"
+    },
+    {
+      "id": "2602.02204",
+      "citation_key": "cwm_2602_02204",
+      "title": "vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models",
+      "authors": [
+        "Peiqi Yin",
+        "Jiangyun Zhu",
+        "Han Gao",
+        "Chenguang Zheng",
+        "Yongxiang Huang",
+        "Taichang Zhou"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-02",
+      "source_url": "https://arxiv.org/abs/2602.02204",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models.",
+      "alias": "vLLM-Omni",
+      "arxiv_id": "2602.02204"
+    },
+    {
+      "id": "2611.01543",
+      "citation_key": "cwm_2611_01543",
+      "title": "GSExplorer: Interactive World Generation with a Persistent 3DGS World State",
+      "authors": [
+        "Sicheng Yu",
+        "Liu Liu",
+        "Xinjie Wang",
+        "Xinjiang Wang",
+        "Taojun Ding",
+        "Wenhao Hu",
+        "Beizhen Zhao",
+        "Puxin Yan",
+        "Zhizhong Su",
+        "Hao Wang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.01543",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "vibeworlding",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Interactive world generation backed by a persistent 3D Gaussian Splatting world state.",
+      "alias": "GSExplorer",
+      "arxiv_id": "2611.01543"
+    },
+    {
+      "id": "2511.07317",
+      "citation_key": "cwm_2511_07317",
+      "title": "RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments",
+      "authors": [
+        "Zhiyuan Zeng",
+        "Hamish Ivison",
+        "Yiping Wang",
+        "Lifan Yuan",
+        "Shuyue Stella Li",
+        "Zhuorui Ye"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-11",
+      "source_url": "https://arxiv.org/abs/2511.07317",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (08-applications, 09-challenges): RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments.",
+      "alias": "RLVE",
+      "arxiv_id": "2511.07317"
+    },
+    {
+      "id": "2302.05543",
+      "citation_key": "cwm_2302_05543",
+      "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "authors": [
+        "Lvmin Zhang",
+        "Anyi Rao",
+        "Maneesh Agrawala"
+      ],
+      "year": 2023,
+      "first_public_date": "2023-02",
+      "source_url": "https://arxiv.org/abs/2302.05543",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (05-observation): Adding Conditional Control to Text-to-Image Diffusion Models.",
+      "arxiv_id": "2302.05543"
+    },
+    {
+      "id": "2505.22954",
+      "citation_key": "cwm_2505_22954",
+      "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+      "authors": [
+        "Jenny Zhang",
+        "Shengran Hu",
+        "Cong Lu",
+        "Robert Lange",
+        "Jeff Clune"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-05",
+      "source_url": "https://arxiv.org/abs/2505.22954",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "manuscript-2026"
+      ],
+      "summary": "Cited in survey (09-challenges): Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents.",
+      "alias": "Darwin Gödel Machine",
+      "arxiv_id": "2505.22954"
+    },
+    {
+      "id": "zhang2025physdreamer",
+      "citation_key": "cwm_zhang2025physdreamer",
+      "title": "PhysDreamer: Physics-Based Interaction with 3D Objects via Video Generation",
+      "authors": [
+        "Tianyuan Zhang",
+        "Hong-Xing Yu",
+        "Rundi Wu",
+        "Brandon Y. Feng",
+        "Changxi Zheng",
+        "Noah Snavely",
+        "Jiajun Wu",
+        "William T. Freeman"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-01",
+      "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-72627-9_22",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "vibeworlding",
+      "scope": "enabling",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Distills physical material properties into 3D Gaussians from video priors for interactive object dynamics.",
+      "alias": "PhysDreamer",
+      "doi": "10.1007/978-3-031-72627-9_22"
+    },
+    {
+      "id": "2611.32473",
+      "citation_key": "cwm_2611_32473",
+      "title": "OmniPersist: Persistent Dynamic World Modeling via Coupled Panoramic Evolution",
+      "authors": [
+        "Zhilu Zhang",
+        "Xiaoyu Liu",
+        "Wenxi Liu",
+        "Shengfeng He"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.32473",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "comparator"
+      ],
+      "summary": "Coupled panoramic world modeling targeting persistent off-screen scene evolution.",
+      "alias": "OmniPersist",
+      "arxiv_id": "2611.32473"
+    },
+    {
+      "id": "2612.05429",
+      "citation_key": "cwm_2612_05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "authors": [
+        "Jintao Zhang",
+        "Kai Jiang",
+        "Jintao Chen",
+        "Deyuan Liu",
+        "Yaole Wang",
+        "Xu Wang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.05429",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "world-model",
+        "code-world-model"
+      ],
+      "summary": "Real-time interactive world model uniting live video generation, editing, and code-driven gaming.",
+      "alias": "Vidu S3",
+      "arxiv_id": "2612.05429"
+    },
+    {
+      "id": "2609.28654",
+      "citation_key": "cwm_2609_28654",
+      "title": "Training Object Permanence in World Models",
+      "authors": [
+        "Haotian Zhang",
+        "Fengyuan Yu",
+        "Dezhi Luo",
+        "Haoran Sun",
+        "Zehong Zhao",
+        "Qingying Gao",
+        "Yihan Li",
+        "Siyuan An",
+        "Huayi Qin",
+        "Yilan Zhang",
+        "Zhengze Jiang",
+        "Pinyuan Feng",
+        "Renrui Zhang",
+        "Ziyu Guo",
+        "Letian Wang",
+        "Mengyue Yang",
+        "Kangfu Mei",
+        "Maijunxian Wang",
+        "Ran Ji",
+        "Vikash Kumar",
+        "Freda Shi",
+        "Chandra Sripada",
+        "Vincent C. Müller",
+        "Philip Torr",
+        "Alan L. Yuille",
+        "Nikolaus Kriegeskorte",
+        "Felix Juefei-Xu",
+        "Lvmin Zhang",
+        "Jieneng Chen",
+        "Yilun Du",
+        "Hokin Deng"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-09",
+      "source_url": "https://arxiv.org/abs/2609.28654",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-11",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "evaluation"
+      ],
+      "summary": "Evaluates and trains object permanence and occluded-entity retention in interactive world models.",
+      "alias": "WROP",
+      "arxiv_id": "2609.28654"
     }
   ]
 }
