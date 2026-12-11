@@ -26,7 +26,7 @@
 <a id="upcoming-releases"></a>
 ## Our Series of Work
 
-Coherent video frames alone do not guarantee that off-screen changes persist or constrain future actions. **Programmable world models** make selected state variables and transition mechanisms explicit so running worlds can be inspected, queried, and modified—while generative neural renderers synthesize visual appearance and fine-scale motion. Within this space, **Code World Models** (Stage 2) form our primary focus alongside end-to-end video models (Stage 1) and native 3D/4D spatial–neural designs (Stage 3).
+Coherent video frames alone do not guarantee that off-screen changes persist or constrain future actions. **Programmable world models** externalize selected state variables and transition rules into executable programs, physics solvers, or native 3D/4D spatial substrates while retaining neural generators for visual synthesis. Through a two-timescale operational contract, we organize the field across **Stage 1** implicit neural/video models, **Stage 2** **Code World Models** (our primary focus), and the forward-looking **Stage 3** horizon of learnable, reality-calibrated programmable worlds.
 
 > [!NOTE]
 > **Our Mission** — Despite rapid progress, code world modeling remains fragmented, with ad-hoc interfaces across coding agents, executable state engines, and renderers that rarely adapt cleanly across settings. Through this series of open works, we aim to establish a coherent research foundation with **unified, adaptive interfaces and principled standards** for the field.
@@ -42,6 +42,14 @@ Coherent video frames alone do not guarantee that off-screen changes persist or 
 <a id="contents"></a>
 <a id="taxonomy"></a>
 ## Taxonomy & Navigation
+
+<p align="center">
+  <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">
+    <img src="assets/taxonomy-overview.png" alt="Survey Taxonomy of Programmable and Code World Models across State Substrates (§3), Dynamics &amp; Control (§4), Generative Rendering (§5), Closing the Loop (§6), and Downstream Applications (§8)" width="96%">
+  </a>
+  <br>
+  <em>Representative systems and components grouped by their primary interface (§3–§6) and downstream deployment (§8) in the survey. Explore all 10 paper figures and the interactive atlas on the <a href="https://freedomintelligence.github.io/Awesome-Code-World-Model/">Project Page ↗</a>.</em>
+</p>
 
 <!-- NAVIGATION:BEGIN -->
 
@@ -61,26 +69,26 @@ The agreed Sec 2–7 outline is retained. Repository entries are organized by th
 <!-- NAVIGATION:END -->
 
 <details>
-<summary><strong>Survey Framework: Three-Stage Evolution &amp; Four Technical Sections</strong></summary>
+<summary><strong>Survey Framework: Three-Stage Responsibility Allocation, Two-Timescale Contract &amp; Evaluation</strong></summary>
 
-Sec 2 provides the evolution narrative; Sec 3–6 compare state, dynamics, rendering, and runtime closure. A component’s contribution is recorded at the layer it addresses.
+Sec 2 formalizes the two-timescale operational contract (`s̃_{t+1} ~ F_{k(t)}(s_t, a_t)` → `c_{t+1} = Π(s̃_{t+1}, v_{t+1})` → `o_{t+1} = R_θ(c_{t+1}, h_t, r_t)` → `s_{t+1} = Γ(s̃_{t+1}, Φ(o_{t+1}); F_{k(t)})`, with slow rule revision `M`); Sec 3–6 compare state, dynamics, rendering, and runtime closure.
 
-| Stage | Role in the survey | Organizing question |
+| Stage | State &amp; Dynamics Allocation | Primary Bottleneck |
 |---|---|---|
-| **Stage 1** | End-to-end video world models: background and comparisons | What can observation history preserve and predict? |
-| **Stage 2** | **Code World Models: primary focus** | How do executable state and rules connect to generative rendering? |
-| **Stage 3** | Target design, maturing components, and early prototypes | How can native 3D/4D state, dynamics, neural rendering, and semantic control cooperate? |
+| **Stage 1 · Implicit Neural** | Frame history / latents; implicit backbone transitions | Off-screen evolution &amp; non-editable entity state |
+| **Stage 2 · Code WMs (Focus)** | Executable code / proxies; deterministic program or engine rules | Automated authoring brittleness &amp; proxy appearance leakage |
+| **Stage 3 · Learnable (Outlook)** | Shared explicit 3D/4D or entity state; learned dynamics + online calibration | Unified closed-loop state authority across open worlds |
 
-Stage 3 is a design direction and a set of component contributions; inclusion here does not establish that a complete system satisfies that design.
+Stage 3 frames a forward-looking architectural horizon rather than a single completed open-world system; individual prototypes demonstrate specific pillars.
 
-| Technical section | Code WM comparisons |
+| Technical section | Key interfaces &amp; comparisons |
 |---|---|
-| Sec 3 · World State Substrates | Ledgers, entities, geometry, rule facts, commitment granularity, off-screen persistence |
-| Sec 4 · World Dynamics and Control | Program acquisition, engine reuse, execution, hierarchical control, state authority |
-| Sec 5 · Generative Neural Rendering | Conditioning interfaces, geometric memory, training, streaming, proxy fidelity |
-| Sec 6 · Closing the Loop | Feedback channels, writeback gating, world edits, save/load, live steering |
+| Sec 3 · World State Substrates | Explicit schemas &amp; proxies, native 3D/4D spatial substrates, commitment granularity, off-screen persistence |
+| Sec 4 · World Dynamics and Control | Program/engine execution, learned 3D/4D dynamics, MLLM controllers, authoritative state ownership |
+| Sec 5 · Generative Neural Rendering | Conditioning interfaces `Π`, 3D appearance memory `r_t`, causal streaming routes, proxy leakage invariance |
+| Sec 6 · Closing the Loop | Observation writeback gating `Γ`, localized editing &amp; save/load consistency, live two-timescale steering `M` |
 
-Sec 7 groups evaluations into: **B1** Executable 3D/code construction and editing · **B2** Structure-to-video fidelity · **B3** Persistence, revisit consistency, and causal dynamics · **B4** Downstream embodied utility.
+Sec 7 audits benchmarks across **three evidence channels**—**Channel 1** Observation Frames (`o_t`), **Channel 2** Runtime / Edit / Writeback Checks (`s_t, F_k, Γ, M`), and **Channel 3** Closed-Loop Policy &amp; External Trials (`π`)—paired with a **fault-attribution rule** and a **6-item minimal cross-stage reporting checklist** (catalogued below under facets **B1–B4**).
 
 Detailed comparisons: [Code WM mechanism matrix](docs/literature/code-wm-matrix.md). Coverage and pending updates: [repository review](docs/literature/repo-check.md).
 

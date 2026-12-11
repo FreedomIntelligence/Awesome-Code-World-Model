@@ -225,24 +225,24 @@ def render_readme(catalogue, view, by_id, classification, template, localized=No
     navigation += ['', tr('The agreed Sec 2–7 outline is retained. Repository entries are organized by their actual contributions; comparisons are labeled separately. Counts are unique within each part and include its comparisons.',
                          '保留已确认的 Sec 2–7 标题与四个技术主体；repo 条目按实际贡献组织，对照来源单列。各 part 内按来源去重，数量包含其对照文献。')]
     framework = [
-        '<details>', '<summary><strong>' + tr('Survey Framework: Three-Stage Evolution &amp; Four Technical Sections', '综述核心框架：三阶段演化与四个技术主体') + '</strong></summary>', '',
-        tr('Sec 2 provides the evolution narrative; Sec 3–6 compare state, dynamics, rendering, and runtime closure. A component’s contribution is recorded at the layer it addresses.',
-           'Sec 2 提供演化叙事；Sec 3–6 分别比较状态、动力学、渲染与运行时闭环。组件贡献在其实际承担的环节展开。'), '',
-        table([tr('Stage', '阶段'), tr('Role in the survey', '综述中的位置'), tr('Organizing question', '组织问题')], [
-            ['**Stage 1**', tr('End-to-end video world models: background and comparisons', '端到端视频世界模型：背景与对照'), tr('What can observation history preserve and predict?', '观测历史能够保留与预测什么？')],
-            ['**Stage 2**', tr('**Code World Models: primary focus**', '**Code World Models：主体重点**'), tr('How do executable state and rules connect to generative rendering?', '可执行状态与规则如何连接生成式渲染？')],
-            ['**Stage 3**', tr('Target design, maturing components, and early prototypes', '目标架构、逐渐成熟的组件与早期原型'), tr('How can native 3D/4D state, dynamics, neural rendering, and semantic control cooperate?', '原生 3D/4D 状态、动力学、神经渲染与语义控制如何协作？')],
+        '<details>', '<summary><strong>' + tr('Survey Framework: Three-Stage Responsibility Allocation, Two-Timescale Contract &amp; Evaluation', '综述核心框架：三阶段职责划分、双时间尺度契约与评测通道') + '</strong></summary>', '',
+        tr('Sec 2 formalizes the two-timescale operational contract (`s̃_{t+1} ~ F_{k(t)}(s_t, a_t)` → `c_{t+1} = Π(s̃_{t+1}, v_{t+1})` → `o_{t+1} = R_θ(c_{t+1}, h_t, r_t)` → `s_{t+1} = Γ(s̃_{t+1}, Φ(o_{t+1}); F_{k(t)})`, with slow rule revision `M`); Sec 3–6 compare state, dynamics, rendering, and runtime closure.',
+           'Sec 2 形式化了双时间尺度操作契约（`s̃_{t+1} ~ F_{k(t)}(s_t, a_t)` → `c_{t+1} = Π(s̃_{t+1}, v_{t+1})` → `o_{t+1} = R_θ(c_{t+1}, h_t, r_t)` → `s_{t+1} = Γ(s̃_{t+1}, Φ(o_{t+1}); F_{k(t)})`，以及外层慢速规则修订 `M`）；Sec 3–6 分别剖析状态载体、动力学与权威归属、渲染与记忆及闭环写回。'), '',
+        table([tr('Stage', '阶段'), tr('State &amp; Dynamics Allocation', '状态与动力学职责'), tr('Primary Bottleneck', '核心瓶颈')], [
+            ['**Stage 1 · Implicit Neural**', tr('Frame history / latents; implicit backbone transitions', '帧历史或潜变量；隐式主干网络承担转移'), tr('Off-screen evolution &amp; non-editable entity state', '视野外持续演化与实体状态不可直接编辑')],
+            ['**Stage 2 · Code WMs (Focus)**', tr('Executable code / proxies; deterministic program or engine rules', '可执行代码或几何代理；程序/引擎确定性执行规则'), tr('Automated authoring brittleness &amp; proxy appearance leakage', '代码自动编写脆弱性与白模外观泄漏')],
+            ['**Stage 3 · Learnable (Outlook)**', tr('Shared explicit 3D/4D or entity state; learned dynamics + online calibration', '共享显式 3D/4D 或实体状态；学习型动力学与在线校准修订'), tr('Unified closed-loop state authority across open worlds', '开放世界下端到端统一的闭环状态权威机制')],
         ]), '',
-        tr('Stage 3 is a design direction and a set of component contributions; inclusion here does not establish that a complete system satisfies that design.',
-           'Stage 3 包含目标设计与组件进展，不将相关组件直接视为已经实现完整目标架构的系统。'), '',
-        table([tr('Technical section', '技术主体'), tr('Code WM comparisons', 'Code WM 内部比较')], [
-            ['Sec 3 · World State Substrates', tr('Ledgers, entities, geometry, rule facts, commitment granularity, off-screen persistence', '状态表、实体、几何、规则事实、承诺粒度与视野外持久性')],
-            ['Sec 4 · World Dynamics and Control', tr('Program acquisition, engine reuse, execution, hierarchical control, state authority', '程序获取、引擎复用、执行、分层控制与状态决定权')],
-            ['Sec 5 · Generative Neural Rendering', tr('Conditioning interfaces, geometric memory, training, streaming, proxy fidelity', '条件接口、几何记忆、训练、流式生成与 proxy 保真度')],
-            ['Sec 6 · Closing the Loop', tr('Feedback channels, writeback gating, world edits, save/load, live steering', '反馈通道、回写门控、世界编辑、存取档与实时操控')],
+        tr('Stage 3 frames a forward-looking architectural horizon rather than a single completed open-world system; individual prototypes demonstrate specific pillars.',
+           'Stage 3 代表面向未来的架构远景与前沿组件突破，而非单一已完全闭环的开放世界成品系统。'), '',
+        table([tr('Technical section', '技术主体'), tr('Key interfaces &amp; comparisons', '核心接口与比较维度')], [
+            ['Sec 3 · World State Substrates', tr('Explicit schemas &amp; proxies, native 3D/4D spatial substrates, commitment granularity, off-screen persistence', '显式状态表与白模代理、原生 3D/4D 空间载体、承诺粒度与视野外持久性')],
+            ['Sec 4 · World Dynamics and Control', tr('Program/engine execution, learned 3D/4D dynamics, MLLM controllers, authoritative state ownership', '程序/引擎执行、学习型 3D/4D 动力学、MLLM 控制与状态冲突权威归属')],
+            ['Sec 5 · Generative Neural Rendering', tr('Conditioning interfaces `Π`, 3D appearance memory `r_t`, causal streaming routes, proxy leakage invariance', '条件投影接口 `Π`、3D 外观记忆 `r_t`、因果流式训练与抗代理泄漏不变性')],
+            ['Sec 6 · Closing the Loop', tr('Observation writeback gating `Γ`, localized editing &amp; save/load consistency, live two-timescale steering `M`', '观测回写门控 `Γ`、局部世界编辑与存取档一致性、双时间尺度实时操控 `M`')],
         ]), '',
-        tr('Sec 7 groups evaluations into: **B1** Executable 3D/code construction and editing · **B2** Structure-to-video fidelity · **B3** Persistence, revisit consistency, and causal dynamics · **B4** Downstream embodied utility.',
-           'Sec 7 按评测对象组织：**B1** 可执行 3D／代码构建与编辑 · **B2** 结构到视频保真度 · **B3** 持久性、重访一致性与因果动力学 · **B4** 下游具身效用。'), '',
+        tr('Sec 7 audits benchmarks across **three evidence channels**—**Channel 1** Observation Frames (`o_t`), **Channel 2** Runtime / Edit / Writeback Checks (`s_t, F_k, Γ, M`), and **Channel 3** Closed-Loop Policy &amp; External Trials (`π`)—paired with a **fault-attribution rule** and a **6-item minimal cross-stage reporting checklist** (catalogued below under facets **B1–B4**).',
+           'Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`）、**Channel 2** 运行时/编辑/回写检验（`s_t, F_k, Γ, M`）与 **Channel 3** 闭环策略与外部实测（`π`），配合**层间故障归因法则**与**六项跨阶段最小汇报清单**（下方目录沿用 **B1–B4** 分面索引）。'), '',
         tr('Detailed comparisons: [Code WM mechanism matrix](docs/literature/code-wm-matrix.md). Coverage and pending updates: [repository review](docs/literature/repo-check.md).',
            '详细比较见 [Code WM 机制矩阵](docs/literature/code-wm-matrix.md)。覆盖与待处理项见[Repo 核查](docs/literature/repo-check.md)。'), '', '</details>',
     ]
