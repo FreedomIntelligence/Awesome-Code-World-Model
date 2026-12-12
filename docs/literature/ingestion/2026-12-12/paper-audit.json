@@ -1,0 +1,198 @@
+{
+  "checked_on": "2026-12-12",
+  "scope": "Manuscript bibliography alignment sync (overleaf-collab 1527db4): drop 2612.01249, add 12 cited sources (444 -> 455)",
+  "records": [
+    {
+      "id": "2612.02403",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.02403",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2611.40817",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.40817",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2605.12586",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.12586",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2602.06130",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2602.06130",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2511.02778",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2511.02778",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "2404.01413",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2404.01413",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "lecun2022path",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://openreview.net/forum?id=BZ5a1r-kVsf",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "odyssey2025odyssey1",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://odyssey.systems/introducing-odyssey-1",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "primeintellect2025envhub",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://www.primeintellect.ai/blog/environments",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "metr2025rewardhacking",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "silver2025experience",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    },
+    {
+      "id": "sutton2019bitter",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_excerpt_screened",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+          "location": "Survey manuscript citation (overleaf-collab 1527db4) & primary bibliography metadata",
+          "depth": "metadata"
+        }
+      ],
+      "notes": [
+        "Synced from verified survey manuscript bibliography (commit 1527db4); primary metadata and citation placement checked."
+      ]
+    }
+  ]
+}

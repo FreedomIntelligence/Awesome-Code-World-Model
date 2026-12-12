@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-12",
   "status": "discussion-draft",
   "scope": "One of three public family assignments per classified record, split by how much of the world code carries: WorldCoder-type (state and rules only), Code-as-World-type (whitebox/proxy world plus generative rendering), or VibeWorlding-type (full 3D world in code, static scenes included). Every other record carries an unassigned_group: \"gui\" (Other · GUI world models), \"benchmark\" (Other · Benchmarks, with benchmark_target naming what it evaluates), or \"survey\" (related surveys, shown at the top of the README).",
   "families": {
@@ -4797,21 +4797,6 @@
       "unassigned_group": "comparator"
     },
     {
-      "id": "2612.01249",
-      "coarse_family": null,
-      "coarse_family_label": "Unassigned / 未归类",
-      "source_provenance": "manuscript_sync_2026_12_11",
-      "assignment_status": "reviewed-proposal",
-      "evidence_urls": [
-        "https://arxiv.org/abs/2612.01249"
-      ],
-      "evidence_depth": "metadata",
-      "annotated_on": "2026-12-11",
-      "unassigned_group": "survey",
-      "comparison": "Complementary survey focused on code world model architectures and capabilities; our survey formalizes the non-circular two-timescale operational contract, writeback gating, and layer-level fault attribution.",
-      "comparison_zh": "聚焦代码世界模型架构与能力梳理；本综述进一步形式化无循环双时间尺度操作契约、回写门控与层间故障归因协议。"
-    },
-    {
       "id": "2610.12468",
       "coarse_family": null,
       "coarse_family_label": "Unassigned / 未归类",
@@ -5720,6 +5705,160 @@
       "annotated_on": "2026-12-11",
       "unassigned_group": "benchmark",
       "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2612.02403",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.02403"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12"
+    },
+    {
+      "id": "2611.40817",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.40817"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12"
+    },
+    {
+      "id": "2605.12586",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2605.12586"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12"
+    },
+    {
+      "id": "2602.06130",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2602.06130"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "2511.02778",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2511.02778"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2404.01413",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2404.01413"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "lecun2022path",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://openreview.net/forum?id=BZ5a1r-kVsf"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "odyssey2025odyssey1",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://odyssey.systems/introducing-odyssey-1"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "primeintellect2025envhub",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://www.primeintellect.ai/blog/environments"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "metr2025rewardhacking",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://metr.org/blog/2025-06-05-recent-reward-hacking/"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "silver2025experience",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
+    },
+    {
+      "id": "sutton2019bitter",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "manuscript_sync_2026_12_12",
+      "assignment_status": "reviewed-proposal",
+      "evidence_urls": [
+        "https://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+      ],
+      "evidence_depth": "metadata",
+      "annotated_on": "2026-12-12",
+      "unassigned_group": "comparator"
     }
   ]
 }

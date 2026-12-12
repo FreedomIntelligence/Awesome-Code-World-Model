@@ -15,7 +15,7 @@
 
 <!-- BADGES:BEGIN -->
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-297%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-455%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -99,7 +99,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 <!-- CATALOG:BEGIN -->
 
-**444 条主库来源** · 截止 **2026-12-11** · **239 条**按贡献进入各 part。其余来源继续保留，见[全量索引](docs/literature/library.md)。
+**455 条主库来源** · 截止 **2026-12-12** · **239 条**按贡献进入各 part。其余来源继续保留，见[全量索引](docs/literature/library.md)。
 
 目录收录系统、组件、基准，并明确标注机制或范围对照。逐条检查及待处理的题录更新见[Repo 核查](docs/literature/repo-check.md)。
 
@@ -927,11 +927,12 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 其他来源继续保留为背景和后续补查材料，相关综述仍列在下一栏目；不删主库条目。
 
 <details>
-<summary>183 条保留来源</summary>
+<summary>195 条保留来源</summary>
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
 | `2026` | **A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models** | 综述引用文献（09-challenges）：A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models。 | [PDF](https://arxiv.org/abs/2612.08422) |
+| `2026` | **DominoPlanner: Making Physical Dynamics Programmable in Video Generation** | 将显式可编程物理动力学规划与视频生成耦合，实现物理过程可控的视频世界合成。 | [PDF](https://arxiv.org/abs/2612.02403) |
 | `2026` | **MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds** | MeshAxiom 是面向可编程世界的智能体原生 3D 基础栈：其基于 60 万个低面数 Unreal 资产训练的 MeshAxiom-Base 按指定面数预算直接生成显式低模网格，使编码智能体能够检查修复网格、绑定骨骼、精修材质，并将资产复用于装配体与动画场景程序。 | [PDF](https://arxiv.org/abs/2611.36484) |
 | `2026` | **Neural Rendering Compiler: Generative Video Models as Programmable Renderers (NeurCo)** | Neural Rendering Compiler（NeurCo）先自动探测冻结视频模型的能力手册，再将对象、约束、事件与相机的中间表示编译为模型特定执行策略，将视频模型抽象为可编程渲染器（附 VComBench）。 | [PDF](https://arxiv.org/abs/2611.34680) |
 | `2026` | **Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos** | Lab2Sim 通过四智能体协作从操作视频生成可编辑 Blender 实验器材并集成物理属性、内部腔体与铰接机构，在 RoboTwin 中复现可交互实验室仿真环境。 | [PDF](https://arxiv.org/abs/2611.33705) |
@@ -958,6 +959,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | `2026` | **Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description to Evaluation** | 叙事事件写成带前置条件与效果的操作。三种叙事管理器在同一组事实和目标上行动，生成的故事轨迹可以按规划序列比较。 | [PDF](https://arxiv.org/abs/2611.02807) |
 | `2026` | **PROWL-2: Fidelity-Gated Exploration for Multi-Agent World-Model Dual Curricula** | 综述引用文献（09-challenges）：PROWL-2: Fidelity-Gated Exploration for Multi-Agent World-Model Dual Curricula。 | [PDF](https://prowl.odyssey.ml/PROWL-2.pdf) |
 | `2026` | **Counterfactual Debugging the World Model Transfer Gap** | 综述引用文献（07-evaluation）：Counterfactual Debugging the World Model Transfer Gap。 | [PDF](https://mingxuan.me/assets/papers/ctf_debugging.pdf) |
+| `2026` | **CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning** | 通过智能体强化学习将视觉观测编码为可执行程序表示，连接视觉感知与逆向世界程序构建。 | [PDF](https://arxiv.org/abs/2611.40817) |
 | `2026` | **Swerve, Don't Wait: In-Flight Action Response for Interactive World Models** | 综述引用文献（09-challenges）：Swerve, Don't Wait: In-Flight Action Response for Interactive World Models。 | [PDF](https://arxiv.org/abs/2611.40351) |
 | `2026` | **Temporally Abstract Bisimulation in Learned World Models** | 综述引用文献（02-foundations）：Temporally Abstract Bisimulation in Learned World Models。 | [PDF](https://arxiv.org/abs/2611.38427) |
 | `2026` | **Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation** | 综述引用文献（08-applications, 09-challenges）：Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation。 | [PDF](https://arxiv.org/abs/2611.31098) |
@@ -1056,6 +1058,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | `2026` | **HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning** | 综述引用文献（08-applications）：HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning。 | [PDF](https://arxiv.org/abs/2605.27724) |
 | `2026` | **Δynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos** | 综述引用文献（09-challenges）：Δynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos。 | [PDF](https://arxiv.org/abs/2605.20576) |
 | `2026` | **Imperfect World Models are Exploitable** | 综述引用文献（09-challenges）：Imperfect World Models are Exploitable。 | [PDF](https://arxiv.org/abs/2605.15960) |
+| `2026` | **3D Primitives are a Spatial Language for VLMs** | 以紧凑三维几何原语作为视觉语言模型的空间表达语言，支持场景抽象与空间推理。 | [PDF](https://arxiv.org/abs/2605.12586) |
 | `2026` | **Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds** | 综述引用文献（08-applications）：Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds。 | [PDF](https://arxiv.org/abs/2603.18532) |
 | `2026` | **Computer-Using World Model** | Computer-Using World Model 先预测文本变化，再生成桌面软件交互后的截图。 | [PDF](https://arxiv.org/abs/2602.17365) |
 | `2026` | **World-Model-Augmented Web Agents with Action Correction (WAC)** | WAC 让网页智能体在执行前调用状态转移世界模型模拟动作后果，并由裁判模型审查风险以触发动作纠偏。 | [PDF](https://arxiv.org/abs/2602.15384) |
@@ -1066,6 +1069,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | `2026` | **Imagine a City: CityGenAgent for Procedural 3D City Generation** | 从语言出发，以街区程序和建筑程序分层生成 3D 城市，并用监督微调与强化学习保证程序有效且语义一致。 | [PDF](https://arxiv.org/abs/2602.05362) |
 | `2026` | **Generative Visual Code Mobile World Models (gWorld)** | gWorld 使用单一视觉语言模型，将移动 GUI 的未来观测预测为可渲染 Web 代码。 | [PDF](https://arxiv.org/abs/2602.01576) |
 | `2026` | **World Action Models are Zero-shot Policies** | 综述引用文献（08-applications）：World Action Models are Zero-shot Policies。 | [PDF](https://arxiv.org/abs/2602.15922) |
+| `2026` | **Self-Improving World Modelling with Latent Actions (SWIRL)** | 通过隐动作发现与迭代自改进提升世界模型能力，在综述第 9 章作为智能体—世界模型协同演化对照引用。 | [PDF](https://arxiv.org/abs/2602.06130) |
 | `2026` | **vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models** | 综述引用文献（09-challenges）：vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models。 | [PDF](https://arxiv.org/abs/2602.02204) |
 | `2026` | **Learning Abstractions for Hierarchical Planning in Program-Synthesis Agents (TheoryCoder-2)** | TheoryCoder-2 在程序合成 agent 中学习和复用规划抽象。 | [PDF](https://arxiv.org/abs/2602.00929) |
 | `2026` | **CASSANDRA: Programmatic and Probabilistic Learning and Inference for Stochastic World Modeling** | 面向商业类规划领域，用 LLM 编写的代码建模确定性部分，并以 LLM 引导概率图模型的结构学习来刻画随机变量，组合成转移模型。 | [PDF](https://arxiv.org/abs/2601.18620) |
@@ -1078,31 +1082,37 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | `2025` | **SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds** | 综述引用文献（08-applications, 09-challenges）：SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds。 | [PDF](https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/) |
 | `2025` | **StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation** | 综述引用文献（09-challenges）：StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation。 | [PDF](https://arxiv.org/abs/2511.07399) |
 | `2025` | **RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments** | 综述引用文献（08-applications, 09-challenges）：RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments。 | [PDF](https://arxiv.org/abs/2511.07317) |
+| `2025` | **VCode: A Multimodal Coding Benchmark with SVG as Symbolic Visual Representation** | 以 SVG 符号视觉代码为载体的多模态编码评测基准，检验输出可执行视觉代码是否提升空间理解。 | [PDF](https://arxiv.org/abs/2511.02778) |
 | `2025` | **Benchmarking World-Model Learning with Environment-Level Queries (WorldTest)** | 提出在无奖励探索后用环境层面的查询（可达性、反事实效果等）评估世界模型，并实例化为含 43 个交互式网格环境的 AutumnBench。 | [PDF](https://arxiv.org/abs/2510.19788) |
 | `2025` | **Procedural Scene Programs for Open-Universe Scene Generation: LLM-Free Error Correction via Program Search** | 研究程序化场景表示，以及通过程序搜索进行错误修正的方法。 | [PDF](https://arxiv.org/abs/2510.16147) |
 | `2025` | **One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration (OneLife)** | OneLife 从 Crafter-OO 中的无引导探索学习按条件激活的概率法则。 | [PDF](https://arxiv.org/abs/2510.12088) |
 | `2025` | **Code World Models for General Game Playing** | 为棋盘和纸牌游戏合成 Python 转移、合法动作、终止检查、价值启发式及隐藏状态推断函数。 | [PDF](https://arxiv.org/abs/2510.04542) |
 | `2025` | **PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos** | 综述引用文献（08-applications）：PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos。 | [PDF](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html) |
+| `2025` | **Environments Hub: Scaling Open Environments for Training and Evaluation** | Prime Intellect 推出的开放可执行环境平台，用于规模化智能体训练与评测。 | [Project](https://www.primeintellect.ai/blog/environments) |
 | `2025` | **LongLive: Real-time Interactive Long Video Generation** | 综述引用文献（09-challenges）：LongLive: Real-time Interactive Long Video Generation。 | [PDF](https://arxiv.org/abs/2509.22622) |
 | `2025` | **Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video (FAE)** | FAE 利用受约束的响应式 DSL，从游戏视频的精灵网格表示中提取行为程序。 | [PDF](https://arxiv.org/abs/2508.11836) |
 | `2025` | **EmbodieDreamer: Advancing Real2Sim2Real Transfer for Policy Training via Embodied World Modeling** | 综述引用文献（08-applications）：EmbodieDreamer: Advancing Real2Sim2Real Transfer for Policy Training via Embodied World Modeling。 | [PDF](https://arxiv.org/abs/2507.05198) |
+| `2025` | **Recent Frontier Models Are Reward Hacking** | METR 关于前沿模型在可执行环境中利用奖励漏洞的实证报告，在综述第 9 章用于讨论世界模型被策略利用与认识论安全风险。 | [Project](https://metr.org/blog/2025-06-05-recent-reward-hacking/) |
 | `2025` | **Differentiable Physics-Based System Identification for Robotic Manipulation of Elastoplastic Materials** | 综述引用文献（08-applications）：Differentiable Physics-Based System Identification for Robotic Manipulation of Elastoplastic Materials。 | [PDF](https://doi.org/10.1177/02783649251334661) |
 | `2025` | **RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation** | 综述引用文献（08-applications）：RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation。 | [PDF](https://arxiv.org/abs/2506.18088) |
 | `2025` | **V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning** | 综述引用文献（07-evaluation）：V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning。 | [PDF](https://arxiv.org/abs/2506.09985) |
 | `2025` | **WorldLLM: Improving LLMs' World Modeling Using Curiosity-Driven Theory-Making** | 综述引用文献（04-representation-execution, 09-challenges）：WorldLLM: Improving LLMs' World Modeling Using Curiosity-Driven Theory-Making。 | [PDF](https://arxiv.org/abs/2506.06725) |
 | `2025` | **LLM-Guided Probabilistic Program Induction for POMDP Model Estimation** | 以 LLM 作为先验生成 POMDP 各组成部分（转移、观测、奖励、初始状态）的短概率程序，并依据经验分布修正，实验包括机器人搜索任务。 | [PDF](https://arxiv.org/abs/2505.02216) |
+| `2025` | **Introducing Odyssey-1** | Odyssey 发布的实时流式交互视频世界模型，作为 Stage 1 交互视频世界模型对照收录。 | [Project](https://odyssey.systems/introducing-odyssey-1) |
 | `2025` | **AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms** | 综述引用文献（09-challenges）：AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms。 | [PDF](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) |
 | `2025` | **Physics versus graphics as an organizing dichotomy in cognition** | 综述引用文献（02-foundations）：Physics versus graphics as an organizing dichotomy in cognition。 | [PDF](https://doi.org/10.1016/j.tics.2025.05.003) |
 | `2025` | **Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents** | 综述引用文献（09-challenges）：Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents。 | [PDF](https://arxiv.org/abs/2505.22954) |
 | `2025` | **WALL-E 2.0: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents** | 从探索轨迹中提取动作规则、知识图与场景图，编码为可执行代码以校准 LLM 世界模型，并用模型预测控制进行规划。 | [PDF](https://arxiv.org/abs/2504.15785) |
 | `2025` | **ViMo: A Generative Visual GUI World Model for App Agents** | ViMo 通过图形与文本分解建模移动 GUI 的未来观测。 | [PDF](https://arxiv.org/abs/2504.13936) |
 | `2025` | **Imperative vs. Declarative Programming Paradigms for Open-Universe Scene Generation** | 研究命令式与声明式场景程序的表示差异，以及基于程序的错误修正。 | [PDF](https://arxiv.org/abs/2504.05482) |
+| `2025` | **Welcome to the Era of Experience** | 阐述人工智能从静态人类示范转向交互环境中持续经验学习（Era of Experience）的范式转移。 | [PDF](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) |
 | `2025` | **Synthesizing world models for bilevel planning (TheoryCoder)** | TheoryCoder 将合成的低层 Python 动力学与给定的高层 PDDL 抽象结合，进行双层规划。 | [PDF](https://arxiv.org/abs/2503.20124) |
 | `2025` | **WorldModelBench: Judging Video Generation Models As World Models** | WorldModelBench 从指令遵从、物理合理性和人类偏好评价视频世界模型。 | [PDF](https://arxiv.org/abs/2502.20694) |
 | `2025` | **Generating Symbolic World Models via Test-time Scaling of Large Language Models** | 通过 Best-of-N 搜索与细粒度语言化反馈，生成和修正 PDDL 世界模型。 | [PDF](https://arxiv.org/abs/2502.04728) |
 | `2024` | **HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving** | 综述引用文献（08-applications）：HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving。 | [PDF](https://arxiv.org/abs/2412.01718) |
 | `2024` | **How Far is Video Generation from World Model: A Physical Law Perspective** | 综述引用文献（01-introduction）：How Far is Video Generation from World Model: A Physical Law Perspective。 | [PDF](https://arxiv.org/abs/2411.02385) |
 | `2024` | **SceneMotifCoder: Example-driven Visual Program Learning for Generating 3D Object Arrangements** | SceneMotifCoder 从少量视觉示例中学习可编辑的物体排列程序。 | [PDF](https://arxiv.org/abs/2408.02211) |
+| `2024` | **Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data** | 分析累积真实数据与合成数据如何避免递归训练中的模型坍缩，在综述第 9 章用于现实校准与协同演化讨论。 | [PDF](https://arxiv.org/abs/2404.01413) |
 | `2024` | **Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases** | 基于未精选的物体数据库，合成可执行的室内场景布局约束。 | [PDF](https://arxiv.org/abs/2403.09675) |
 | `2023` | **Holodeck: Language Guided Generation of 3D Embodied AI Environments** | Holodeck 通过空间约束与优化构建语言驱动的三维具身环境。 | [PDF](https://arxiv.org/abs/2312.09067) |
 | `2023` | **MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations** | 综述引用文献（08-applications）：MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations。 | [PDF](https://arxiv.org/abs/2310.17596) |
@@ -1110,8 +1120,10 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | `2023` | **Leveraging Pre-trained Large Language Models to Construct and Utilize World Models for Model-based Task Planning** | 利用 LLM 构建和修正 PDDL 域模型，再通过可靠的外部规划器进行任务规划。 | [PDF](https://arxiv.org/abs/2305.14909) |
 | `2023` | **Adding Conditional Control to Text-to-Image Diffusion Models** | 综述引用文献（05-observation）：Adding Conditional Control to Text-to-Image Diffusion Models。 | [PDF](https://arxiv.org/abs/2302.05543) |
 | `2023` | **Infinite Photorealistic Worlds Using Procedural Generation (Infinigen)** | Infinigen 通过程序化规则生成世界尺度的逼真几何与材质。 | [PDF](https://openaccess.thecvf.com/content/CVPR2023/html/Raistrick_Infinite_Photorealistic_Worlds_Using_Procedural_Generation_CVPR_2023_paper.html) |
+| `2022` | **A Path Towards Autonomous Machine Intelligence** | 提出面向自主机器智能的联合嵌入预测架构（JEPA）与模块化世界模型愿景的奠基性立场论文。 | [PDF](https://openreview.net/forum?id=BZ5a1r-kVsf) |
 | `2021` | **Human-Level Reinforcement Learning through Theory-Based Modeling, Exploration, and Planning (EMPA)** | EMPA 学习概率游戏引擎程序，并通过内部仿真支持探索与规划。 | [PDF](https://arxiv.org/abs/2107.12544) |
 | `2020` | **ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis** | ShapeAssembly 以层次化参数装配程序表示三维部件结构。 | [PDF](https://arxiv.org/abs/2009.08026) |
+| `2019` | **The Bitter Lesson** | 经典论述《苦涩的教训》，指出随算力扩展，依托搜索与学习的通用方法最终往往超越手工硬编码的领域本体。 | [Project](https://www.incompleteideas.net/IncIdeas/BitterLesson.html) |
 | `2018` | **CSGNet: Neural Shape Parser for Constructive Solid Geometry** | CSGNet 将视觉形状解析为可执行的构造实体几何程序。 | [PDF](https://openaccess.thecvf.com/content_cvpr_2018/html/Sharma_CSGNet_Neural_Shape_CVPR_2018_paper.html) |
 | `2013` | **Procedural content generation for games** | 游戏程序化内容生成的历史参考文献；本轮核查书目信息。 | [PDF](https://doi.org/10.1145/2422956.2422957) |
 
@@ -1129,11 +1141,10 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 本综述以 **Code World Models** 为重点，通过三阶段总览和状态载体、动力学与控制、生成式渲染、闭环四个技术主体组织文献；相关模型与组件在对应环节提供对照。
 
 <details>
-<summary><strong>展开查看与 23 篇相关综述的逐条对比</strong></summary>
+<summary><strong>展开查看与 22 篇相关综述的逐条对比</strong></summary>
 
 | 年份 | 相关综述 | 与本综述的区别 | 链接 |
 |---|---|---|:-:|
-| `2026` | **Code World Models: Architectures, Capabilities, and Evaluation** | 聚焦代码世界模型架构与能力梳理；本综述进一步形式化无循环双时间尺度操作契约、回写门控与层间故障归因协议。 | [PDF](https://arxiv.org/abs/2612.01249) |
 | `2026` | **Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond** | 该综述以视频渲染器为中心，按上游规格阶梯（T0–T3b）组织条件视频生成，代码引擎只是其中一种上游代理源。本综述以可执行代码世界本身为中心，按状态、动力学、渲染与闭环展开机制比较。 | [Project](https://genrender-hub.github.io/) |
 | `2026` | **When the World Is the Test Suite: Agentic Intelligence for the Physical World** | 该综述从“物理世界即测试集”的广义视角梳理面向机器人、实验室与控制器的编程智能体（涵盖策略、奖励、任务与仿真测试）；本综述则聚焦于以可执行代码承载持久世界状态、转移规则或 3D 结构的世界模型，并分别考察状态决定权与渲染接口。 | [PDF](https://arxiv.org/abs/2611.22291) |
 | `2026` | **Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement** | 该综述以视频生成模型为中心，梳理围绕它构建的 agent harness（视频制作、交互式世界建模、递归自我改进），代码只是 harness 的组件之一。本综述以代码为世界的载体：代码承担状态与规则、白模世界或完整 3D 世界，视频模型只是可选的渲染器之一。 | [PDF](https://arxiv.org/abs/2610.40191) |

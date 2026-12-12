@@ -2,7 +2,7 @@
 
 [返回文献目录](../../README.zh-CN.md) · [完整题录](../catalogue.md)
 
-完整保留主库 **444 条来源**，收录截止 2026-12-11。本表每条书目只列一次；README 可按不同章节用途重复展示。
+完整保留主库 **455 条来源**，收录截止 2026-12-12。本表每条书目只列一次；README 可按不同章节用途重复展示。
 
 其中 239 条按实际贡献进入repo各part（含明确标注的对照）；其余继续保留。题名、年份与主链接来自同一份主库。
 
@@ -260,12 +260,12 @@
 
 <a id="retained"></a>
 
-## 保留来源与补查队列（205）
+## 保留来源与补查队列（216）
 
 | 年份 | 来源 | Repo位置 | 阅读范围 |
 |---|---|---|---|
 | 2026 | <a id="p-2612-08422"></a>[A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models](https://arxiv.org/abs/2612.08422) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-08422) |
-| 2026 | <a id="p-2612-01249"></a>[Code World Models: Architectures, Capabilities, and Evaluation](https://arxiv.org/abs/2612.01249) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-01249) |
+| 2026 | <a id="p-2612-02403"></a>[DominoPlanner: Making Physical Dynamics Programmable in Video Generation](https://arxiv.org/abs/2612.02403) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-2612-02403) |
 | 2026 | <a id="p-genrender"></a>[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://genrender-hub.github.io/) | 保留来源／相关综述 | [官方项目页](audit/2026-12-01/paper-ledger.md#p-genrender) |
 | 2026 | <a id="p-2611-36484"></a>[MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds](https://arxiv.org/abs/2611.36484) | 保留来源／相关综述 | [完整摘要](promotion.md#p-2611-36484) |
 | 2026 | <a id="p-2611-34680"></a>[Neural Rendering Compiler: Generative Video Models as Programmable Renderers](https://arxiv.org/abs/2611.34680) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-34680) |
@@ -294,6 +294,7 @@
 | 2026 | <a id="p-2611-02807"></a>[Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description to Evaluation](https://arxiv.org/abs/2611.02807) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-02807) |
 | 2026 | <a id="p-odyssey2026prowl2"></a>[PROWL-2: Fidelity-Gated Exploration for Multi-Agent World-Model Dual Curricula](https://prowl.odyssey.ml/PROWL-2.pdf) | 保留来源／相关综述 | [官方项目页](ingestion/2026-12-11/README.md#p-odyssey2026prowl2) |
 | 2026 | <a id="p-li2026ctfdebugging"></a>[Counterfactual Debugging the World Model Transfer Gap](https://mingxuan.me/assets/papers/ctf_debugging.pdf) | 保留来源／相关综述 | [官方项目页](ingestion/2026-12-11/README.md#p-li2026ctfdebugging) |
+| 2026 | <a id="p-2611-40817"></a>[CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-2611-40817) |
 | 2026 | <a id="p-2611-40351"></a>[Swerve, Don't Wait: In-Flight Action Response for Interactive World Models](https://arxiv.org/abs/2611.40351) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2611-40351) |
 | 2026 | <a id="p-2611-38427"></a>[Temporally Abstract Bisimulation in Learned World Models](https://arxiv.org/abs/2611.38427) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2611-38427) |
 | 2026 | <a id="p-2611-31098"></a>[Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://arxiv.org/abs/2611.31098) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2611-31098) |
@@ -405,6 +406,7 @@
 | 2026 | <a id="p-2605-27724"></a>[HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning](https://arxiv.org/abs/2605.27724) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2605-27724) |
 | 2026 | <a id="p-2605-20576"></a>[Δynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos](https://arxiv.org/abs/2605.20576) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2605-20576) |
 | 2026 | <a id="p-2605-15960"></a>[Imperfect World Models are Exploitable](https://arxiv.org/abs/2605.15960) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2605-15960) |
+| 2026 | <a id="p-2605-12586"></a>[3D Primitives are a Spatial Language for VLMs](https://arxiv.org/abs/2605.12586) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-2605-12586) |
 | 2026 | <a id="p-2604-22748"></a>[Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond](https://arxiv.org/abs/2604.22748) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2604-22748) |
 | 2026 | <a id="p-2603-18532"></a>[Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds](https://arxiv.org/abs/2603.18532) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2603-18532) |
 | 2026 | <a id="p-2602-17365"></a>[Computer-Using World Model](https://arxiv.org/abs/2602.17365) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2602-17365) |
@@ -416,6 +418,7 @@
 | 2026 | <a id="p-2602-05362"></a>[Imagine a City: CityGenAgent for Procedural 3D City Generation](https://arxiv.org/abs/2602.05362) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2602-05362) |
 | 2026 | <a id="p-2602-01576"></a>[Generative Visual Code Mobile World Models](https://arxiv.org/abs/2602.01576) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2602-01576) |
 | 2026 | <a id="p-2602-15922"></a>[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2602-15922) |
+| 2026 | <a id="p-2602-06130"></a>[Self-Improving World Modelling with Latent Actions](https://arxiv.org/abs/2602.06130) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-2602-06130) |
 | 2026 | <a id="p-2602-02204"></a>[vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models](https://arxiv.org/abs/2602.02204) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2602-02204) |
 | 2026 | <a id="p-2602-00929"></a>[Learning Abstractions for Hierarchical Planning in Program-Synthesis Agents](https://arxiv.org/abs/2602.00929) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2602-00929) |
 | 2026 | <a id="p-2601-18620"></a>[CASSANDRA: Programmatic and Probabilistic Learning and Inference for Stochastic World Modeling](https://arxiv.org/abs/2601.18620) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2601-18620) |
@@ -429,27 +432,32 @@
 | 2025 | <a id="p-deepmind2025sima2"></a>[SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds](https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/) | 保留来源／相关综述 | [官方项目页](ingestion/2026-12-11/README.md#p-deepmind2025sima2) |
 | 2025 | <a id="p-2511-07399"></a>[StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation](https://arxiv.org/abs/2511.07399) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2511-07399) |
 | 2025 | <a id="p-2511-07317"></a>[RLVE: Scaling Up Reinforcement Learning for Language Models with Adaptive Verifiable Environments](https://arxiv.org/abs/2511.07317) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2511-07317) |
+| 2025 | <a id="p-2511-02778"></a>[VCode: A Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://arxiv.org/abs/2511.02778) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-2511-02778) |
 | 2025 | <a id="p-2510-19788"></a>[Benchmarking World-Model Learning with Environment-Level Queries](https://arxiv.org/abs/2510.19788) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2510-19788) |
 | 2025 | <a id="p-2510-16147"></a>[Procedural Scene Programs for Open-Universe Scene Generation: LLM-Free Error Correction via Program Search](https://arxiv.org/abs/2510.16147) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2510-16147) |
 | 2025 | <a id="p-2510-12088"></a>[One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration](https://arxiv.org/abs/2510.12088) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2510-12088) |
 | 2025 | <a id="p-2510-04542"></a>[Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2510-04542) |
 | 2025 | <a id="p-jiang2025phystwin"></a>[PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-jiang2025phystwin) |
+| 2025 | <a id="p-primeintellect2025envhub"></a>[Environments Hub: Scaling Open Environments for Training and Evaluation](https://www.primeintellect.ai/blog/environments) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-primeintellect2025envhub) |
 | 2025 | <a id="p-2509-22622"></a>[LongLive: Real-time Interactive Long Video Generation](https://arxiv.org/abs/2509.22622) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2509-22622) |
 | 2025 | <a id="p-2509-07996"></a>[3D and 4D World Modeling: A Survey](https://arxiv.org/abs/2509.07996) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2509-07996) |
 | 2025 | <a id="p-2508-11836"></a>[Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video](https://arxiv.org/abs/2508.11836) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2508-11836) |
 | 2025 | <a id="p-2507-05198"></a>[EmbodieDreamer: Advancing Real2Sim2Real Transfer for Policy Training via Embodied World Modeling](https://arxiv.org/abs/2507.05198) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2507-05198) |
+| 2025 | <a id="p-metr2025rewardhacking"></a>[Recent Frontier Models Are Reward Hacking](https://metr.org/blog/2025-06-05-recent-reward-hacking/) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-metr2025rewardhacking) |
 | 2025 | <a id="p-yang2025elastoplastic"></a>[Differentiable Physics-Based System Identification for Robotic Manipulation of Elastoplastic Materials](https://doi.org/10.1177/02783649251334661) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-yang2025elastoplastic) |
 | 2025 | <a id="p-2506-18088"></a>[RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://arxiv.org/abs/2506.18088) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2506-18088) |
 | 2025 | <a id="p-2506-09985"></a>[V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://arxiv.org/abs/2506.09985) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2506-09985) |
 | 2025 | <a id="p-2506-06725"></a>[WorldLLM: Improving LLMs' World Modeling Using Curiosity-Driven Theory-Making](https://arxiv.org/abs/2506.06725) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2506-06725) |
 | 2025 | <a id="p-2505-05474"></a>[3D Scene Generation: A Survey](https://arxiv.org/abs/2505.05474) | 保留来源／相关综述 | [完整摘要](ingestion/2026-12-01/README.md#p-2505-05474) |
 | 2025 | <a id="p-2505-02216"></a>[LLM-Guided Probabilistic Program Induction for POMDP Model Estimation](https://arxiv.org/abs/2505.02216) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2505-02216) |
+| 2025 | <a id="p-odyssey2025odyssey1"></a>[Introducing Odyssey-1](https://odyssey.systems/introducing-odyssey-1) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-odyssey2025odyssey1) |
 | 2025 | <a id="p-deepmind2025alphaevolve"></a>[AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) | 保留来源／相关综述 | [官方项目页](ingestion/2026-12-11/README.md#p-deepmind2025alphaevolve) |
 | 2025 | <a id="p-balaban2025physicsgraphics"></a>[Physics versus graphics as an organizing dichotomy in cognition](https://doi.org/10.1016/j.tics.2025.05.003) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-balaban2025physicsgraphics) |
 | 2025 | <a id="p-2505-22954"></a>[Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2505-22954) |
 | 2025 | <a id="p-2504-15785"></a>[WALL-E 2.0: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents](https://arxiv.org/abs/2504.15785) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2504-15785) |
 | 2025 | <a id="p-2504-13936"></a>[ViMo: A Generative Visual GUI World Model for App Agents](https://arxiv.org/abs/2504.13936) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2504-13936) |
 | 2025 | <a id="p-2504-05482"></a>[Imperative vs. Declarative Programming Paradigms for Open-Universe Scene Generation](https://arxiv.org/abs/2504.05482) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2504-05482) |
+| 2025 | <a id="p-silver2025experience"></a>[Welcome to the Era of Experience](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-silver2025experience) |
 | 2025 | <a id="p-2503-20124"></a>[Synthesizing world models for bilevel planning](https://arxiv.org/abs/2503.20124) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2503-20124) |
 | 2025 | <a id="p-2503-18971"></a>[LLMs as Planning Formalizers: A Survey for Leveraging Large Language Models to Construct Automated Planning Models](https://arxiv.org/abs/2503.18971) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2503-18971) |
 | 2025 | <a id="p-2502-20694"></a>[WorldModelBench: Judging Video Generation Models As World Models](https://arxiv.org/abs/2502.20694) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2502-20694) |
@@ -457,6 +465,7 @@
 | 2024 | <a id="p-2412-01718"></a>[HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving](https://arxiv.org/abs/2412.01718) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2412-01718) |
 | 2024 | <a id="p-2411-02385"></a>[How Far is Video Generation from World Model: A Physical Law Perspective](https://arxiv.org/abs/2411.02385) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2411-02385) |
 | 2024 | <a id="p-2408-02211"></a>[SceneMotifCoder: Example-driven Visual Program Learning for Generating 3D Object Arrangements](https://arxiv.org/abs/2408.02211) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2408-02211) |
+| 2024 | <a id="p-2404-01413"></a>[Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data](https://arxiv.org/abs/2404.01413) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-2404-01413) |
 | 2024 | <a id="p-2403-09675"></a>[Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases](https://arxiv.org/abs/2403.09675) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2403-09675) |
 | 2023 | <a id="p-2312-09067"></a>[Holodeck: Language Guided Generation of 3D Embodied AI Environments](https://arxiv.org/abs/2312.09067) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2312-09067) |
 | 2023 | <a id="p-2310-17596"></a>[MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations](https://arxiv.org/abs/2310.17596) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2310-17596) |
@@ -465,8 +474,10 @@
 | 2023 | <a id="p-moerland2023mbrl"></a>[Model-based Reinforcement Learning: A Survey](https://doi.org/10.1561/2200000086) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-moerland2023mbrl) |
 | 2023 | <a id="p-2302-05543"></a>[Adding Conditional Control to Text-to-Image Diffusion Models](https://arxiv.org/abs/2302.05543) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2302-05543) |
 | 2023 | <a id="p-infinigen2023"></a>[Infinite Photorealistic Worlds Using Procedural Generation](https://openaccess.thecvf.com/content/CVPR2023/html/Raistrick_Infinite_Photorealistic_Worlds_Using_Procedural_Generation_CVPR_2023_paper.html) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-infinigen2023) |
+| 2022 | <a id="p-lecun2022path"></a>[A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-lecun2022path) |
 | 2021 | <a id="p-2107-12544"></a>[Human-Level Reinforcement Learning through Theory-Based Modeling, Exploration, and Planning](https://arxiv.org/abs/2107.12544) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2107-12544) |
 | 2020 | <a id="p-2009-08026"></a>[ShapeAssembly: Learning to Generate Programs for 3D Shape Structure Synthesis](https://arxiv.org/abs/2009.08026) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2009-08026) |
+| 2019 | <a id="p-sutton2019bitter"></a>[The Bitter Lesson](https://www.incompleteideas.net/IncIdeas/BitterLesson.html) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-sutton2019bitter) |
 | 2018 | <a id="p-csgnet2018"></a>[CSGNet: Neural Shape Parser for Constructive Solid Geometry](https://openaccess.thecvf.com/content_cvpr_2018/html/Sharma_CSGNet_Neural_Shape_CVPR_2018_paper.html) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-csgnet2018) |
 | 2013 | <a id="p-pcg2013"></a>[Procedural content generation for games](https://doi.org/10.1145/2422956.2422957) | 保留来源／相关综述 | [完整摘要](audit/2026-12-01/paper-ledger.md#p-pcg2013) |
 

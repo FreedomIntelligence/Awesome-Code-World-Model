@@ -1235,22 +1235,6 @@
       ]
     },
     {
-      "id": "2612.01249",
-      "identity_check": "primary_source_matched",
-      "content_check": "abstract_excerpt_screened",
-      "position_check": "reviewed_with_stated_boundary",
-      "evidence": [
-        {
-          "url": "https://arxiv.org/abs/2612.01249",
-          "location": "Survey manuscript citation (overleaf-collab 4fca400) & primary bibliography metadata",
-          "depth": "metadata"
-        }
-      ],
-      "notes": [
-        "Synced from verified survey manuscript bibliography (commit 4fca400); primary metadata and citation placement checked."
-      ]
-    },
-    {
       "id": "2610.12468",
       "identity_check": "primary_source_matched",
       "content_check": "abstract_excerpt_screened",

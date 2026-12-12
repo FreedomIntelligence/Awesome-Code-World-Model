@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "active",
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-12",
   "description": "Contribution-based Sec 2–7 reading organization for the canonical bilingual READMEs. Bibliographic metadata stays in data/papers.json; manuscript citation locations are a separate read-only snapshot.",
   "systems": [
     {

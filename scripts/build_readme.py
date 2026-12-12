@@ -467,6 +467,11 @@ def outputs(root=ROOT):
         dec11 = json.loads(dec11_path.read_text(encoding='utf-8'))
         require(not (set(audit_records) & {p['id'] for p in dec11['records']}), 'Duplicate 2026-12-11 audit source')
         audit_records.update({p['id']: dict(p, ledger='ingestion/2026-12-11/README.md') for p in dec11['records']})
+    dec12_path = root / 'docs/literature/ingestion/2026-12-12/paper-audit.json'
+    if dec12_path.exists():
+        dec12 = json.loads(dec12_path.read_text(encoding='utf-8'))
+        require(not (set(audit_records) & {p['id'] for p in dec12['records']}), 'Duplicate 2026-12-12 audit source')
+        audit_records.update({p['id']: dict(p, ledger='ingestion/2026-12-12/README.md') for p in dec12['records']})
     require(set(audit_records) == set(by_id), 'Audit source coverage mismatch')
     return {
         root / 'README.md': render_readme(catalogue, view, by_id, classification, (root / 'README.md').read_text(encoding='utf-8')),

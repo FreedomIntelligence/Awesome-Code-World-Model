@@ -84,7 +84,6 @@
 - <a id="p-2505-18151"></a>**2025** · [WonderPlay: Dynamic 3D Scene Generation from a Single Image and Actions](https://arxiv.org/abs/2505.18151) (`2505.18151`)
 - <a id="p-2609-24563"></a>**2026** · [ARSTAG: An Agentic Real2Sim2Real System for Task-Specific Robot Data Generation](https://arxiv.org/abs/2609.24563) (`2609.24563`)
 - <a id="p-li2026ctfdebugging"></a>**2026** · [Counterfactual Debugging the World Model Transfer Gap](https://mingxuan.me/assets/papers/ctf_debugging.pdf) (`li2026ctfdebugging`)
-- <a id="p-2612-01249"></a>**2026** · [Code World Models: Architectures, Capabilities, and Evaluation](https://arxiv.org/abs/2612.01249) (`2612.01249`)
 - <a id="p-2610-12468"></a>**2026** · [DreamTrue: Action-Faithful Robot World Model with Counterfactual Post-Training](https://arxiv.org/abs/2610.12468) (`2610.12468`)
 - <a id="p-li2026dworldeval"></a>**2026** · [Scaling Robot Policy Evaluation via Discrete Diffusion World Model](https://proceedings.mlr.press/v306/li26hi.html) (`li2026dworldeval`)
 - <a id="p-2501-18590"></a>**2025** · [DiffusionRenderer: Neural Inverse and Forward Rendering with Video Diffusion Models](https://arxiv.org/abs/2501.18590) (`2501.18590`)

@@ -4,7 +4,7 @@
 
 [← Browse the paper collection](../README.md#paper-collection) · [Structured data](../data/papers.json) · [BibTeX](../papers.bib)
 
-**444 source records** · literature cutoff **2026-12-11** · metadata snapshot **2026-12-11**.
+**455 source records** · literature cutoff **2026-12-12** · metadata snapshot **2026-12-12**.
 
 Review: **FT** = targeted full-text sections · **A** = metadata and abstract · **M** = bibliographic metadata.
 
@@ -12,7 +12,7 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 [Three-family taxonomy →](coarse-taxonomy.md) · [Paper master list →](paper-master-list.md)
 
-## WorldCoder-type · Programmatic Dynamics (70)
+## WorldCoder-type · Programmatic Dynamics (71)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2026-11-18 | [ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation](https://arxiv.org/abs/2611.24517) | Compiles natural-language requests into executable, data-grounded social simulations by composing 26 atomic state-transition operations over census, geospatial, and real network data, paired with ABSBench (193 tasks). | core | A |
 | 2026-11-08 | [Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](https://arxiv.org/abs/2611.11344) | Represents visual scenes as explicit executable world states inside a physics engine so a reasoner can execute viewpoint transformations and use computed measurements and diagnostic renders to ground VLM spatial reasoning. | core | A |
 | 2026-11-02 | [Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description to Evaluation](https://arxiv.org/abs/2611.02807) | Encodes narrative events as operations with explicit preconditions and effects. Three experience managers act on the same facts and goals, making their story trajectories comparable as plans. | enabling | A |
+| 2026-11 | [CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817) | Trains visual-to-code representations through agentic reinforcement learning, linking raw visual observations to executable symbolic programs. | enabling | M |
 | 2026-11 | [Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](https://arxiv.org/abs/2611.40749) | Pursues recursive self-improvement for real-to-sim Code World Models using closed-loop execution feedback. | core | M |
 | 2026-11 | [Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](https://arxiv.org/abs/2611.36808) | Writes an executable world program before predicting transitions for robot code agents. | core | M |
 | 2026-11 | [Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://arxiv.org/abs/2611.31098) | Cited in survey (08-applications, 09-challenges): Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation. | enabling | M |
@@ -130,7 +131,7 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 </details>
 
-## Code-as-World-type · Whitebox Worlds + Generative Rendering (71)
+## Code-as-World-type · Whitebox Worlds + Generative Rendering (72)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
@@ -144,6 +145,7 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2026-12 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://arxiv.org/abs/2612.05429) | Real-time interactive world model uniting live video generation, editing, and code-driven gaming. | core | M |
 | 2026-12 | [Nostos: Towards Place Permanence in Interactive World Generation](https://arxiv.org/abs/2612.04759) | Targets long-horizon place permanence in interactive world generation via geometric memory anchoring. | enabling | M |
 | 2026-12 | [UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](https://arxiv.org/abs/2612.02942) | Real-time endless parkour world generation backed by 3D visibility-guided spatial memory. | enabling | M |
+| 2026-12 | [DominoPlanner: Making Physical Dynamics Programmable in Video Generation](https://arxiv.org/abs/2612.02403) | Makes physical dynamics programmable inside video generation by coupling explicit dynamic plans with conditional visual synthesis. | core | M |
 | 2026-12 | [FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144) | Streaming Code World Model that distills render-feedback repairs to enable restart-free live steering at chunk boundaries. | core | M |
 | 2026-11-27 | [Mundo: Towards Customizable World Models](https://arxiv.org/abs/2611.37932) | Images are reconstructed into an editable 3D proxy. A scene program specifies objects and physical parameters; scripts and usually MuJoCo evolve state. Proxy frames condition a video renderer together with context views. | core | FT |
 | 2026-11-27 | [MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory **(MemoRenderer / CodeMemBench)**](https://arxiv.org/abs/2611.37359) | Aligns persistent appearance memory with code-world geometry using normal and instance maps, world/camera memory and instance-specific attention caches; introduces CodeMemBench. | enabling | FT |
@@ -258,7 +260,7 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 </details>
 
-## VibeWorlding-type · Agentic 3D World Construction (62)
+## VibeWorlding-type · Agentic 3D World Construction (63)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
@@ -308,6 +310,7 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2026-05-14 | [SR-Platform: An Agentic Pipeline for Natural Language-Driven Robot Simulation Environment Synthesis](https://arxiv.org/abs/2605.14700) | Turns natural-language descriptions into executable MuJoCo environments through scene planning, CadQuery asset synthesis, constrained layout and MJCF assembly. | enabling | A |
 | 2026-05-14 | [ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction](https://arxiv.org/abs/2605.14398) | ChronoAgentic constructs PyChrono simulation programs using planning, coding, visual review, and trajectory checks. | core | FT |
 | 2026-05-10 | [SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning](https://arxiv.org/abs/2605.09423) | A self-evolving coding agent writes and runs Unreal Engine code to build physically grounded embodied environments with verifiable tasks from language or image instructions. | core | A |
+| 2026-05 | [3D Primitives are a Spatial Language for VLMs](https://arxiv.org/abs/2605.12586) | Investigates compact 3D geometric primitives as an intermediate spatial language for vision-language spatial understanding and scene abstraction. | enabling | M |
 | 2026-02-12 | [Code2Worlds: Empowering Coding LLMs for 4D World Generation](https://arxiv.org/abs/2602.11757) | Code2Worlds generates object and scene programs for 4D simulation, using Blender dynamics and visual motion feedback. | core | FT |
 | 2026-02-10 | [SAGE: Scalable Agentic 3D Scene Generation for Embodied AI](https://arxiv.org/abs/2602.10116) | An agent couples layout and object generators with critics for semantics, realism and physical stability to produce simulation-ready scenes for embodied tasks at scale. | enabling | A |
 | 2026-02-05 | [Imagine a City: CityGenAgent for Procedural 3D City Generation](https://arxiv.org/abs/2602.05362) | Generates 3D cities hierarchically as block and building programs from language, trained with supervised fine-tuning and reinforcement learning for valid, aligned programs. | enabling | A |
@@ -409,7 +412,7 @@ GUI, web, and computer-use world models kept outside the three families.
 | 2025-12-16 | [MobileWorldBench: Towards Semantic World Modeling For Mobile Agents](https://arxiv.org/abs/2512.14014) | MobileWorldBench evaluates semantic mobile state transitions and their usefulness for GUI agents. | benchmark | A |
 | 2025-04-15 | [ViMo: A Generative Visual GUI World Model for App Agents](https://arxiv.org/abs/2504.13936) | ViMo models mobile GUI futures through graphic and textual decomposition. | comparator | A |
 
-## Other · Benchmarks (80)
+## Other · Benchmarks (81)
 
 Benchmarks and diagnostic studies. The README and master list group them by what they evaluate.
 
@@ -480,6 +483,7 @@ Benchmarks and diagnostic studies. The README and master list group them by what
 | 2026-03 | [Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models **(StEvo-Bench)**](https://arxiv.org/abs/2603.13215) | Evaluates off-screen state evolution and hidden-dynamics tracking in video world models. | benchmark | M |
 | 2026-02 | [WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models](https://arxiv.org/abs/2602.08971) | Unified benchmark scoring embodied world models jointly across video generation, simulation, and policy roles. | benchmark | M |
 | 2026-01 | [WorldBench: Benchmarking Physical Understanding of World Models by Isolating Physics Concepts **(WorldBench (Phys.))**](https://arxiv.org/abs/2601.21282) | Isolates individual physical concepts across 469 clips to benchmark physical understanding of world models. | benchmark | M |
+| 2025-11 | [VCode: A Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://arxiv.org/abs/2511.02778) | Multimodal coding benchmark evaluating whether emitting symbolic SVG visual code improves visual-spatial understanding. | benchmark | M |
 | 2025-10-22 | [Benchmarking World-Model Learning with Environment-Level Queries **(WorldTest)**](https://arxiv.org/abs/2510.19788) | Proposes evaluating learned world models with environment-level queries (reachability, counterfactual effects) after reward-free exploration, instantiated as AutumnBench with 43 interactive grid-world environments. | benchmark | A |
 | 2025-06 | [Pseudo-Simulation for Autonomous Driving **(NAVSIM v2)**](https://arxiv.org/abs/2506.04218) | Pseudo-simulation autonomous driving benchmark bridging open-loop datasets and reactive closed-loop evaluation. | benchmark | M |
 | 2025-06 | [WorldGym: World Model as An Environment for Policy Evaluation](https://arxiv.org/abs/2506.00613) | Evaluates closed-loop robot policies inside action-conditioned video world models with real-eval correlation. | benchmark | M |
@@ -496,7 +500,7 @@ Benchmarks and diagnostic studies. The README and master list group them by what
 | 2024-05 | [Evaluating Real-World Robot Manipulation Policies in Simulation **(SIMPLER)**](https://arxiv.org/abs/2405.05941) | Calibrated explicit-simulator benchmark matching real-robot manipulation policy rankings (Pearson r and MMRV). | benchmark | M |
 | 2023-11 | [VBench: Comprehensive Benchmark Suite for Video Generative Models](https://arxiv.org/abs/2311.17982) | Comprehensive 16-dimension evaluation suite for video generative model quality and consistency. | benchmark | M |
 
-## Other · Paradigm comparators (112)
+## Other · Paradigm comparators (120)
 
 Non-code world models and paradigm anchors cited in the survey for L0–L4 comparison.
 
@@ -563,6 +567,7 @@ Non-code world models and paradigm anchors cited in the survey for L0–L4 compa
 | 2026-03 | [Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds](https://arxiv.org/abs/2603.18532) | Cited in survey (08-applications): Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds. | comparator | M |
 | 2026-03 | [LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models](https://arxiv.org/abs/2603.07145) | Simulates out-of-sight dynamics inside generative video world models. | comparator | M |
 | 2026-02 | [World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) | Cited in survey (08-applications): World Action Models are Zero-shot Policies. | comparator | M |
+| 2026-02 | [Self-Improving World Modelling with Latent Actions **(SWIRL)**](https://arxiv.org/abs/2602.06130) | Explores self-improving world modeling via latent-action discovery and iterative refinement; cited in Sec 9 on agent–world model co-evolution. | comparator | M |
 | 2026-02 | [vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models](https://arxiv.org/abs/2602.02204) | Cited in survey (09-challenges): vLLM-Omni: Fully Disaggregated Serving for Any-to-Any Multimodal Models. | comparator | M |
 | 2026-01-21 | [LaVR: Scene Latent Conditioned Generative Video Trajectory Re-Rendering using Large 4D Reconstruction Models](https://arxiv.org/abs/2601.14674) | Conditions video trajectory re-rendering on compressed 3D scene latents from large 4D reconstruction models to avoid propagating explicit point-cloud noise (§5.1). | comparator | FT |
 | 2026-01-08 | [VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control](https://arxiv.org/abs/2601.05138) | Uses 4D Gaussian geometric control maps to steer camera and multi-object motion in video diffusion (§5.1). | comparator | FT |
@@ -578,19 +583,23 @@ Non-code world models and paradigm anchors cited in the survey for L0–L4 compa
 | 2025-10 | [PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_PhysTwin_Physics-Informed_Reconstruction_and_Simulation_of_Deformable_Objects_from_Videos_ICCV_2025_paper.html) | Cited in survey (08-applications): PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos. | comparator | M |
 | 2025-10 | [Memory Forcing: Spatio-Temporal Memory for Long-Horizon Interactive Video Generation](https://arxiv.org/abs/2510.03198) | Spatio-temporal memory forcing objective mitigating long-horizon drift in interactive video world models. | comparator | M |
 | 2025-09-30 | [CWM: An Open-Weights LLM for Research on Code Generation with World Models **(Meta FAIR CWM)**](https://arxiv.org/abs/2510.02387) | Open-weights LLM trained on Python execution traces to reason about software execution; included for terminology disambiguation against interactive Code World Models. | comparator | A |
+| 2025-09 | [Environments Hub: Scaling Open Environments for Training and Evaluation](https://www.primeintellect.ai/blog/environments) | Open platform for scaling executable interactive environments for agent training and evaluation. | resource | M |
 | 2025-09 | [LongLive: Real-time Interactive Long Video Generation](https://arxiv.org/abs/2509.22622) | Cited in survey (09-challenges): LongLive: Real-time Interactive Long Video Generation. | comparator | M |
 | 2025-08 | [Genie 3: A new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | Interactive general-purpose video world model sustaining multi-minute real-time navigation and prompting. | comparator | M |
 | 2025-07-29 | [HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels](https://arxiv.org/abs/2507.21809) | Generates explorable 3D worlds from text or images through panoramic scene generation and structured 3D reconstruction; distinct from the later HY-World 2.0 paper. | enabling | A |
 | 2025-06-09 | [Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](https://arxiv.org/abs/2506.08009) | Trains autoregressive video diffusion on its own generated history with KV-cached rollouts and video-level supervision to reduce the train–test context gap. | enabling | A |
+| 2025-06-05 | [Recent Frontier Models Are Reward Hacking](https://metr.org/blog/2025-06-05-recent-reward-hacking/) | Empirical report documenting reward hacking by frontier models in executable environments; cited in Sec 9 on epistemic grounding and model exploitation. | adjacent | M |
 | 2025-06 | [Differentiable Physics-Based System Identification for Robotic Manipulation of Elastoplastic Materials](https://doi.org/10.1177/02783649251334661) | Cited in survey (08-applications): Differentiable Physics-Based System Identification for Robotic Manipulation of Elastoplastic Materials. | comparator | M |
 | 2025-06 | [RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation](https://arxiv.org/abs/2506.18088) | Cited in survey (08-applications): RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation. | comparator | M |
 | 2025-06 | [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://arxiv.org/abs/2506.09985) | Cited in survey (07-evaluation): V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning. | adjacent | M |
 | 2025-06 | [WorldLLM: Improving LLMs' World Modeling Using Curiosity-Driven Theory-Making](https://arxiv.org/abs/2506.06725) | Cited in survey (04-representation-execution, 09-challenges): WorldLLM: Improving LLMs' World Modeling Using Curiosity-Driven Theory-Making. | comparator | M |
+| 2025-05 | [Introducing Odyssey-1](https://odyssey.systems/introducing-odyssey-1) | Interactive streaming video world model announcement from Odyssey; retained as a Stage 1 interactive video comparator. | comparator | M |
 | 2025-05 | [AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) | Cited in survey (09-challenges): AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms. | comparator | M |
 | 2025-05 | [Physics versus graphics as an organizing dichotomy in cognition](https://doi.org/10.1016/j.tics.2025.05.003) | Cited in survey (02-foundations): Physics versus graphics as an organizing dichotomy in cognition. | adjacent | M |
 | 2025-05 | [Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) | Cited in survey (09-challenges): Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents. | comparator | M |
 | 2025-04-17 | [Frame Context Packing and Drift Prevention in Next-Frame-Prediction Video Diffusion Models **(FramePack)**](https://arxiv.org/abs/2504.12626) | Packs long frame histories into a bounded context budget and studies drift prevention in next-frame video diffusion; a generation component rather than a complete executable world model. | enabling | A |
 | 2025-04-16 | [WorldMem: Long-term Consistent World Simulation with Memory](https://arxiv.org/abs/2504.12369) | Retrieves memory frames using pose and timestamp states to improve revisits and long-term scene consistency; stored visual history is distinct from executable world rules. | comparator | A |
+| 2025-04 | [Welcome to the Era of Experience](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) | Articulates the shift from static human demonstrations to continual experience-driven agent learning in interactive environments. | adjacent | M |
 | 2025-03-05 | [GEN3C: 3D-Informed World-Consistent Video Generation with Precise Camera Control](https://arxiv.org/abs/2503.03751) | Uses an explicit 3D point-cloud cache rendered from depth to enforce precise camera control and multi-view consistency in video diffusion (§5.1). | comparator | FT |
 | 2025-02-12 | [CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation](https://arxiv.org/abs/2502.08639) | 3D-aware bounding-box and camera-pose conditioning framework for controllable text-to-video generation (§5.1). | comparator | FT |
 | 2025-02-06 | [MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation](https://arxiv.org/abs/2502.04299) | Disentangles 3D-aware object bounding-box trajectories and camera shot design for controllable image-to-video synthesis (§5.1). | comparator | FT |
@@ -602,6 +611,7 @@ Non-code world models and paradigm anchors cited in the survey for L0–L4 compa
 | 2024-08-27 | [Diffusion Models Are Real-Time Game Engines **(GameNGen)**](https://arxiv.org/abs/2408.14837) | L4 frame-space neural game engine simulating DOOM in real time via an action-conditioned diffusion model over recent frame history without explicit code state. | comparator | FT |
 | 2024-07 | [Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion](https://arxiv.org/abs/2407.01392) | Unifies next-token autoregressive prediction with full-sequence diffusion via per-frame noise levels. | enabling | M |
 | 2024-06-10 | [Can Language Models Serve as Text-Based World Simulators? **(ByteSized32-State-Prediction)**](https://arxiv.org/abs/2406.06485) | L1 paradigm anchor: tests prompted LLMs directly predicting JSON state transitions across 32 text games, revealing arithmetic and multi-step constraint drift without code execution. | comparator | FT |
+| 2024-04 | [Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data](https://arxiv.org/abs/2404.01413) | Analyzes how accumulating real alongside synthetic data prevents recursive model collapse; cited in Sec 9 on reality-calibrated co-evolution. | adjacent | M |
 | 2024-02-23 | [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) | Learns a latent action space and action-conditioned video dynamics from unlabelled video, providing an early generative interactive-environment baseline. | comparator | A |
 | 2024-02-15 | [Video generation models as world simulators **(Sora)**](https://openai.com/index/video-generation-models-as-world-simulators/) | Technical report on scaling diffusion transformers over spacetime video patches, documenting qualitative simulation capabilities alongside failures of physical interactions and object-state consistency. | comparator | FT |
 | 2023-10 | [MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations](https://arxiv.org/abs/2310.17596) | Cited in survey (08-applications): MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations. | comparator | M |
@@ -609,19 +619,20 @@ Non-code world models and paradigm anchors cited in the survey for L0–L4 compa
 | 2023-02 | [Adding Conditional Control to Text-to-Image Diffusion Models](https://arxiv.org/abs/2302.05543) | Cited in survey (05-observation): Adding Conditional Control to Text-to-Image Diffusion Models. | adjacent | M |
 | 2023-01-10 | [Mastering Diverse Domains through World Models **(DreamerV3)**](https://arxiv.org/abs/2301.04104) | Canonical L4 latent world model that compresses observations into learned recurrent latent states for imagination-based policy learning across diverse domains. | comparator | FT |
 | 2022-10 | [SlotFormer: Unsupervised Visual Dynamics Simulation with Object-Centric Models](https://arxiv.org/abs/2210.05861) | Object-centric latent transformer baseline for unsupervised visual dynamics simulation. | historical | M |
+| 2022-06 | [A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf) | Position paper proposing joint-embedding predictive world models (JEPA) and modular cognitive architectures for autonomous intelligence. | historical | M |
 | 2020-12 | [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model **(MuZero)**](https://doi.org/10.1038/s41586-020-03051-4) | Value-equivalent latent world model planning without pixel observation decoding. | historical | M |
 | 2019-06 | [Learning Latent Dynamics for Planning from Pixels **(PlaNet)**](https://proceedings.mlr.press/v97/hafner19a.html) | Foundational latent-dynamics world model planning directly in compact recurrent state spaces from pixels. | historical | M |
+| 2019-03-13 | [The Bitter Lesson](https://www.incompleteideas.net/IncIdeas/BitterLesson.html) | Classic essay arguing that general methods leveraging computation ultimately outperform hand-crafted domain ontologies as scale grows. | historical | M |
 | 2018-03-27 | [World Models **(World Models (Ha & Schmidhuber))**](https://arxiv.org/abs/1803.10122) | Foundational L4 latent world model compressing observations via a VAE and predicting future latent transitions with a recurrent MDN-RNN. | comparator | FT |
 | 1998-05 | [Planning and Acting in Partially Observable Stochastic Domains **(POMDP)**](https://doi.org/10.1016/S0004-3702(98)00023-X) | Foundational formulation of belief-state planning under partial observability. | historical | M |
 | 1991-07 | [Dyna, an Integrated Architecture for Learning, Planning, and Reacting](https://doi.org/10.1145/122344.122377) | Classic architecture uniting direct real-world interaction with internal model-based simulated planning. | historical | M |
 
-## Related surveys (23)
+## Related surveys (22)
 
 Surveys compared against in the README.
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
-| 2026-12 | [Code World Models: Architectures, Capabilities, and Evaluation](https://arxiv.org/abs/2612.01249) | Survey reviewing Code World Model architectures, capabilities, and evaluation protocols. | survey | M |
 | by 2026-11-26 | [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond **(GenRender)**](https://genrender-hub.github.io/) | A related survey of video models as generative renderers, organized by upstream specification and rendering interfaces; treat its evolving project counts as dated snapshots. | survey | FT |
 | 2026-11-17 | [When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291) | Surveys agentic intelligence for the physical world where coding agents write, test, and repair programs for robots, laboratories, and controllers—treating physical trials, simulators, traces, and formal checks as the test suite. | survey | A |
 | 2026-10-29 | [Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement](https://arxiv.org/abs/2610.40191) | Surveys agent harnesses for video production, interactive world modeling, and recursive self-improvement; it is a related survey rather than a core code-world method. | survey | A |

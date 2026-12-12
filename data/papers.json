@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-11",
-  "literature_cutoff": "2026-12-11",
+  "updated_on": "2026-12-12",
+  "literature_cutoff": "2026-12-12",
   "description": "Curated source records for a code world model survey. Source counts are bibliographic records, not unique-method counts. Review depth refers to citation and mechanism checking, not experiment reproduction.",
   "sections": [
     {
@@ -12968,35 +12968,6 @@
       "summary": "Cited in survey (07-evaluation): Counterfactual Debugging the World Model Transfer Gap."
     },
     {
-      "id": "2612.01249",
-      "citation_key": "cwm_2612_01249",
-      "title": "Code World Models: Architectures, Capabilities, and Evaluation",
-      "authors": [
-        "Yuqi Li",
-        "Zike Wu",
-        "Junming Liu",
-        "Huiran Duan",
-        "Jizhong Xiao",
-        "Renjie Liao",
-        "Yingli Tian",
-        "Hao Wu"
-      ],
-      "year": 2026,
-      "first_public_date": "2026-12",
-      "source_url": "https://arxiv.org/abs/2612.01249",
-      "review_depth": "metadata",
-      "reviewed_on": "2026-12-11",
-      "section": null,
-      "scope": "survey",
-      "code_roles": [],
-      "tags": [
-        "survey",
-        "world-model"
-      ],
-      "summary": "Survey reviewing Code World Model architectures, capabilities, and evaluation protocols.",
-      "arxiv_id": "2612.01249"
-    },
-    {
       "id": "2610.12468",
       "citation_key": "cwm_2610_12468",
       "title": "DreamTrue: Action-Faithful Robot World Model with Counterfactual Post-Training",
@@ -15110,6 +15081,339 @@
       "summary": "Evaluates and trains object permanence and occluded-entity retention in interactive world models.",
       "alias": "WROP",
       "arxiv_id": "2609.28654"
+    },
+    {
+      "id": "2612.02403",
+      "citation_key": "cwm_2612_02403",
+      "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+      "alias": "DominoPlanner",
+      "authors": [
+        "Jinfa Huang",
+        "Yusheng Xie",
+        "Yipeng Gao",
+        "Junzhe Sun",
+        "Tianyi Xiong",
+        "Chenxi Liu",
+        "Tan Wang",
+        "Quanzeng You",
+        "Mubarak Shah",
+        "Ali Thabet",
+        "Jiebo Luo"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12",
+      "source_url": "https://arxiv.org/abs/2612.02403",
+      "arxiv_id": "2612.02403",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "programmable-dynamics",
+        "video-generation",
+        "physical-simulation"
+      ],
+      "summary": "Makes physical dynamics programmable inside video generation by coupling explicit dynamic plans with conditional visual synthesis."
+    },
+    {
+      "id": "2611.40817",
+      "citation_key": "yu2026codingdino",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "alias": "CodingDINO",
+      "authors": [
+        "Qize Yu",
+        "Hanzhen Zhang",
+        "Yue Chen",
+        "Jiarui Lu",
+        "Tianxing Chen",
+        "Siqiao Huang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-11",
+      "source_url": "https://arxiv.org/abs/2611.40817",
+      "arxiv_id": "2611.40817",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": "worldcoder",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "inverse-world-program",
+        "visual-coding",
+        "agentic-rl"
+      ],
+      "summary": "Trains visual-to-code representations through agentic reinforcement learning, linking raw visual observations to executable symbolic programs."
+    },
+    {
+      "id": "2605.12586",
+      "citation_key": "liu2026spatialprimitives",
+      "title": "3D Primitives are a Spatial Language for VLMs",
+      "authors": [
+        "Junze Liu",
+        "Kun Qian",
+        "Florian Dubost",
+        "Kai Zhong",
+        "Arvind Srinivasan",
+        "Nan Chen"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-05",
+      "source_url": "https://arxiv.org/abs/2605.12586",
+      "arxiv_id": "2605.12586",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": "vibeworlding",
+      "scope": "enabling",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "3d-primitives",
+        "spatial-reasoning",
+        "vlm"
+      ],
+      "summary": "Investigates compact 3D geometric primitives as an intermediate spatial language for vision-language spatial understanding and scene abstraction."
+    },
+    {
+      "id": "2602.06130",
+      "citation_key": "qiu2026swirl",
+      "title": "Self-Improving World Modelling with Latent Actions",
+      "alias": "SWIRL",
+      "authors": [
+        "Yifu Qiu",
+        "Zheng Zhao",
+        "Waylon Li",
+        "Yftah Ziser",
+        "Anna Korhonen",
+        "Shay B. Cohen"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-02",
+      "source_url": "https://arxiv.org/abs/2602.06130",
+      "arxiv_id": "2602.06130",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "self-improving",
+        "latent-actions",
+        "world-model"
+      ],
+      "summary": "Explores self-improving world modeling via latent-action discovery and iterative refinement; cited in Sec 9 on agent–world model co-evolution."
+    },
+    {
+      "id": "2511.02778",
+      "citation_key": "lin2025vcode",
+      "title": "VCode: A Multimodal Coding Benchmark with SVG as Symbolic Visual Representation",
+      "alias": "VCode",
+      "authors": [
+        "Kevin Qinghong Lin",
+        "Yuhao Zheng",
+        "Hangyu Ran",
+        "Dantong Zhu",
+        "Dongxing Mao",
+        "Linjie Li"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-11",
+      "source_url": "https://arxiv.org/abs/2511.02778",
+      "arxiv_id": "2511.02778",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "multimodal-coding",
+        "symbolic-visual"
+      ],
+      "summary": "Multimodal coding benchmark evaluating whether emitting symbolic SVG visual code improves visual-spatial understanding."
+    },
+    {
+      "id": "2404.01413",
+      "citation_key": "gerstgrasser2024collapse",
+      "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+      "authors": [
+        "Matthias Gerstgrasser",
+        "Rylan Schaeffer",
+        "Apratim Dey",
+        "Rafael Rafailov",
+        "Henry Sleight",
+        "John Hughes"
+      ],
+      "year": 2024,
+      "first_public_date": "2024-04",
+      "source_url": "https://arxiv.org/abs/2404.01413",
+      "arxiv_id": "2404.01413",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "synthetic-data",
+        "model-collapse",
+        "co-evolution"
+      ],
+      "summary": "Analyzes how accumulating real alongside synthetic data prevents recursive model collapse; cited in Sec 9 on reality-calibrated co-evolution."
+    },
+    {
+      "id": "lecun2022path",
+      "citation_key": "lecun2022path",
+      "title": "A Path Towards Autonomous Machine Intelligence",
+      "authors": [
+        "Yann LeCun"
+      ],
+      "year": 2022,
+      "first_public_date": "2022-06",
+      "source_url": "https://openreview.net/forum?id=BZ5a1r-kVsf",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "historical",
+      "code_roles": [],
+      "tags": [
+        "world-model",
+        "jepa",
+        "foundations"
+      ],
+      "summary": "Position paper proposing joint-embedding predictive world models (JEPA) and modular cognitive architectures for autonomous intelligence."
+    },
+    {
+      "id": "odyssey2025odyssey1",
+      "citation_key": "odyssey2025odyssey1",
+      "title": "Introducing Odyssey-1",
+      "alias": "Odyssey-1",
+      "authors": [
+        "Odyssey"
+      ],
+      "corporate_authors": [
+        "Odyssey"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-05",
+      "source_type": "project",
+      "source_url": "https://odyssey.systems/introducing-odyssey-1",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "comparator",
+      "code_roles": [],
+      "tags": [
+        "video-world-model",
+        "interactive-video",
+        "comparator"
+      ],
+      "summary": "Interactive streaming video world model announcement from Odyssey; retained as a Stage 1 interactive video comparator."
+    },
+    {
+      "id": "primeintellect2025envhub",
+      "citation_key": "primeintellect2025envhub",
+      "title": "Environments Hub: Scaling Open Environments for Training and Evaluation",
+      "alias": "Environments Hub",
+      "authors": [
+        "Prime Intellect"
+      ],
+      "corporate_authors": [
+        "Prime Intellect"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-09",
+      "source_type": "project",
+      "source_url": "https://www.primeintellect.ai/blog/environments",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "resource",
+      "code_roles": [],
+      "tags": [
+        "open-environments",
+        "agent-training",
+        "experience"
+      ],
+      "summary": "Open platform for scaling executable interactive environments for agent training and evaluation."
+    },
+    {
+      "id": "metr2025rewardhacking",
+      "citation_key": "metr2025rewardhacking",
+      "title": "Recent Frontier Models Are Reward Hacking",
+      "authors": [
+        "METR"
+      ],
+      "corporate_authors": [
+        "METR"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-06-05",
+      "source_type": "project",
+      "source_url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "reward-hacking",
+        "epistemic-safety",
+        "co-evolution"
+      ],
+      "summary": "Empirical report documenting reward hacking by frontier models in executable environments; cited in Sec 9 on epistemic grounding and model exploitation."
+    },
+    {
+      "id": "silver2025experience",
+      "citation_key": "silver2025experience",
+      "title": "Welcome to the Era of Experience",
+      "alias": "Era of Experience",
+      "authors": [
+        "David Silver",
+        "Richard S. Sutton"
+      ],
+      "year": 2025,
+      "first_public_date": "2025-04",
+      "source_url": "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "adjacent",
+      "code_roles": [],
+      "tags": [
+        "era-of-experience",
+        "agent-learning",
+        "co-evolution"
+      ],
+      "summary": "Articulates the shift from static human demonstrations to continual experience-driven agent learning in interactive environments."
+    },
+    {
+      "id": "sutton2019bitter",
+      "citation_key": "sutton2019bitter",
+      "title": "The Bitter Lesson",
+      "authors": [
+        "Richard S. Sutton"
+      ],
+      "year": 2019,
+      "first_public_date": "2019-03-13",
+      "source_type": "project",
+      "source_url": "https://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "review_depth": "metadata",
+      "reviewed_on": "2026-12-12",
+      "section": null,
+      "scope": "historical",
+      "code_roles": [],
+      "tags": [
+        "scaling",
+        "general-methods",
+        "foundations"
+      ],
+      "summary": "Classic essay arguing that general methods leveraging computation ultimately outperform hand-crafted domain ontologies as scale grows."
     }
   ]
 }
