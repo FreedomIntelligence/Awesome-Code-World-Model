@@ -2,9 +2,9 @@
 
 [返回文献目录](../../README.zh-CN.md) · [完整题录](../catalogue.md)
 
-完整保留主库 **455 条来源**，收录截止 2026-12-12。本表每条书目只列一次；README 可按不同章节用途重复展示。
+完整保留主库 **475 条来源**，收录截止 2026-12-14。本表每条书目只列一次；README 可按不同章节用途重复展示。
 
-其中 239 条按实际贡献进入repo各part（含明确标注的对照）；其余继续保留。题名、年份与主链接来自同一份主库。
+其中 259 条按实际贡献进入repo各part（含明确标注的对照）；其余继续保留。题名、年份与主链接来自同一份主库。
 
 [Repo各part中的来源](#mapped) · [保留来源与补查队列](#retained) · [Repo核查结果](repo-check.md)
 
@@ -12,10 +12,22 @@
 
 <a id="mapped"></a>
 
-## Repo各part中的来源（239）
+## Repo各part中的来源（259）
 
 | 年份 | 来源 | Repo位置 | 阅读范围 |
 |---|---|---|---|
+| 2026 | <a id="p-2612-11222"></a>[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-11222) |
+| 2026 | <a id="p-2612-10888"></a>[ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](https://arxiv.org/abs/2612.10888) | [Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-10888) |
+| 2026 | <a id="p-2612-10326"></a>[From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-10326) |
+| 2026 | <a id="p-2612-07890"></a>[CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-07890) |
+| 2026 | <a id="p-2612-07016"></a>[EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-07016) |
+| 2026 | <a id="p-2612-06940"></a>[Code-As-Policy Towards Agentic Generative Intelligence](https://arxiv.org/abs/2612.06940) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-06940) |
+| 2026 | <a id="p-2612-07444"></a>[Building New York City with Agents](https://arxiv.org/abs/2612.07444) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-07444) |
+| 2026 | <a id="p-2612-06538"></a>[TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation](https://arxiv.org/abs/2612.06538) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-06538) |
+| 2026 | <a id="p-2612-05419"></a>[InterPlay: Bridging Physical Simulation and Flexible Video Generation](https://arxiv.org/abs/2612.05419) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-05419) |
+| 2026 | <a id="p-2612-08155"></a>[CS:WM: A Coactive Code World Model for Multi-Agent Environments](https://arxiv.org/abs/2612.08155) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-08155) |
+| 2026 | <a id="p-2612-04169"></a>[DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory](https://arxiv.org/abs/2612.04169) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-04169) |
+| 2026 | <a id="p-2612-03471"></a>[Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](https://arxiv.org/abs/2612.03471) | [Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-03471) |
 | 2026 | <a id="p-google2026astraverse"></a>[Astraverse: Programming Worlds](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/) | [Sec 2](../../README.zh-CN.md#papers-sec-02) | [官方项目页](ingestion/2026-12-11/README.md#p-google2026astraverse) |
 | 2026 | <a id="p-2612-15470"></a>[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-15470) |
 | 2026 | <a id="p-2612-15307"></a>[WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | [Sec 6](../../README.zh-CN.md#papers-sec-06) | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-15307) |
@@ -31,17 +43,23 @@
 | 2026 | <a id="p-2612-02942"></a>[UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](https://arxiv.org/abs/2612.02942) | [Sec 5](../../README.zh-CN.md#papers-sec-05) | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-02942) |
 | 2026 | <a id="p-2612-02018"></a>[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://arxiv.org/abs/2612.02018) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-02018) |
 | 2026 | <a id="p-2612-01144"></a>[FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144) | [Sec 6](../../README.zh-CN.md#papers-sec-06) | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-01144) |
+| 2026 | <a id="p-2611-40848"></a>[ClayBench: Evaluating Text-to-Clay-to-Video Generation](https://arxiv.org/abs/2611.40848) | [Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2611-40848) |
+| 2026 | <a id="p-2611-40692"></a>[SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes](https://arxiv.org/abs/2611.40692) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2611-40692) |
 | 2026 | <a id="p-mundo"></a>[Mundo: Towards Customizable World Models](https://arxiv.org/abs/2611.37932) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [官方项目页](audit/2026-12-01/paper-ledger.md#p-mundo) |
 | 2026 | <a id="p-2611-37359"></a>[MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](https://arxiv.org/abs/2611.37359) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [定向正文](ingestion/2026-12-01/README.md#p-2611-37359) |
+| 2026 | <a id="p-2611-37049"></a>[FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation](https://arxiv.org/abs/2611.37049) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-14/README.md#p-2611-37049) |
 | 2026 | <a id="p-2611-37003"></a>[World-R0: A Unified Representation for World Modeling](https://arxiv.org/abs/2611.37003) | [Sec 3](../../README.zh-CN.md#papers-sec-03) | [完整摘要](ingestion/2026-12-01/README.md#p-2611-37003) |
 | 2026 | <a id="p-2611-36445"></a>[Apollo World: Building Driveable Worlds at Scale](https://arxiv.org/abs/2611.36445) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-01/README.md#p-2611-36445) |
 | 2026 | <a id="p-2611-36334"></a>[BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-01/README.md#p-2611-36334) |
+| 2026 | <a id="p-2611-35782"></a>[MaLiang: Painting Playable Game Worlds from Numbers](https://arxiv.org/abs/2611.35782) | [Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2611-35782) |
 | 2026 | <a id="p-2611-35702"></a>[From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model](https://arxiv.org/abs/2611.35702) | [Sec 2](../../README.zh-CN.md#papers-sec-02)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-01/README.md#p-2611-35702) |
 | 2026 | <a id="p-2611-34849"></a>[Real2SimLab: A Unified Platform for Real-to-Simulation Transfer](https://arxiv.org/abs/2611.34849) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-34849) |
 | 2026 | <a id="p-2611-34671"></a>[DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) | [Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2611-34671) |
 | 2026 | <a id="p-2611-34656"></a>[Do We Still Need Reinforcement Learning When We Can Read the World Model?](https://arxiv.org/abs/2611.34656) | [Sec 2](../../README.zh-CN.md#papers-sec-02) | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-34656) |
+| 2026 | <a id="p-2611-34457"></a>[ProxyGenBench: Benchmarking Proxy-Guided Video Generation](https://arxiv.org/abs/2611.34457) | [Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2611-34457) |
 | 2026 | <a id="p-2611-34414"></a>[SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling](https://arxiv.org/abs/2611.34414) | [Sec 3](../../README.zh-CN.md#papers-sec-03) | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-34414) |
 | 2026 | <a id="p-2611-33728"></a>[Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction](https://arxiv.org/abs/2611.33728) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-33728) |
+| 2026 | <a id="p-2611-38025"></a>[PlayRender: Streaming Neural Rendering for Interactive Worlds](https://arxiv.org/abs/2611.38025) | [Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2611-38025) |
 | 2026 | <a id="p-2611-32811"></a>[Interactive Neural Computers](https://arxiv.org/abs/2611.32811) | [Sec 2](../../README.zh-CN.md#papers-sec-02) | [定向正文](audit/2026-12-01/paper-ledger.md#p-2611-32811) |
 | 2026 | <a id="p-2611-32786"></a>[Simulator-as-Proxy World Model for Robot Manipulation](https://arxiv.org/abs/2611.32786) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2611-32786) |
 | 2026 | <a id="p-2611-32445"></a>[A Mesh to Remember: Persistent Appearance for Interactive Video Worlds](https://arxiv.org/abs/2611.32445) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2611-32445) |
@@ -117,10 +135,12 @@
 | 2026 | <a id="p-2610-17651"></a>[Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation](https://arxiv.org/abs/2610.17651) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2610-17651) |
 | 2026 | <a id="p-2610-17630"></a>[From Pixels to Executable Physics: Behavior-Grounded World Models for Embodied Action Consequence Prediction](https://arxiv.org/abs/2610.17630) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2610-17630) |
 | 2026 | <a id="p-streamrender_h3"></a>[StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) | [Sec 2](../../README.zh-CN.md#papers-sec-02)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [官方项目页](audit/2026-12-01/paper-ledger.md#p-streamrender_h3) |
+| 2026 | <a id="p-2610-15722"></a>[PhySimCode: A Benchmark and Evaluation Method for Physics Video to Code Generation](https://arxiv.org/abs/2610.15722) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2610-15722) |
 | 2026 | <a id="p-2610-15166"></a>[ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling](https://arxiv.org/abs/2610.15166) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2610-15166) |
 | 2026 | <a id="p-2610-12374"></a>[AgentGarten: Code Worlds for Evolving Agents](https://arxiv.org/abs/2610.12374) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2610-12374) |
 | 2026 | <a id="p-2610-10622"></a>[WorldBench: Evaluating LLMs on Three.js Voxel World Generation](https://arxiv.org/abs/2610.10622) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2610-10622) |
 | 2026 | <a id="p-2610-08780"></a>[DepthWorld: 3D World Model for Robot Manipulation](https://arxiv.org/abs/2610.08780) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-01/README.md#p-2610-08780) |
+| 2026 | <a id="p-2610-08720"></a>[WorldSolver: Can LLM Agents Simulate the Physical Dynamics via Solver Generation?](https://arxiv.org/abs/2610.08720) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2610-08720) |
 | 2026 | <a id="p-2610-08684"></a>[RenderBench: Benchmarking Render-to-Real Video Transfer with Reconstructed Digital Twins](https://arxiv.org/abs/2610.08684) | [Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](audit/2026-12-01/paper-ledger.md#p-2610-08684) |
 | 2026 | <a id="p-2610-07031"></a>[Artemis: Geometry-Grounded Multi-Agent Driving World Models with Shared 3D State and Progressive Memory Update](https://arxiv.org/abs/2610.07031) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-01/README.md#p-2610-07031) |
 | 2026 | <a id="p-2610-04432"></a>[Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2610-04432) |
@@ -264,9 +284,9 @@
 
 | 年份 | 来源 | Repo位置 | 阅读范围 |
 |---|---|---|---|
+| 2026 | <a id="p-genrender"></a>[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) | 保留来源／相关综述 | [官方项目页](audit/2026-12-01/paper-ledger.md#p-genrender) |
 | 2026 | <a id="p-2612-08422"></a>[A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models](https://arxiv.org/abs/2612.08422) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-08422) |
 | 2026 | <a id="p-2612-02403"></a>[DominoPlanner: Making Physical Dynamics Programmable in Video Generation](https://arxiv.org/abs/2612.02403) | 保留来源／相关综述 | [摘要摘句初筛](ingestion/2026-12-12/README.md#p-2612-02403) |
-| 2026 | <a id="p-genrender"></a>[Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://genrender-hub.github.io/) | 保留来源／相关综述 | [官方项目页](audit/2026-12-01/paper-ledger.md#p-genrender) |
 | 2026 | <a id="p-2611-36484"></a>[MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds](https://arxiv.org/abs/2611.36484) | 保留来源／相关综述 | [完整摘要](promotion.md#p-2611-36484) |
 | 2026 | <a id="p-2611-34680"></a>[Neural Rendering Compiler: Generative Video Models as Programmable Renderers](https://arxiv.org/abs/2611.34680) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-34680) |
 | 2026 | <a id="p-2611-33705"></a>[Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos](https://arxiv.org/abs/2611.33705) | 保留来源／相关综述 | [摘要摘句初筛](audit/2026-12-01/paper-ledger.md#p-2611-33705) |

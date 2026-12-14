@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-12",
+  "updated_on": "2026-12-14",
   "status": "discussion-draft",
   "scope": "One of three public family assignments per classified record, split by how much of the world code carries: WorldCoder-type (state and rules only), Code-as-World-type (whitebox/proxy world plus generative rendering), or VibeWorlding-type (full 3D world in code, static scenes included). Every other record carries an unassigned_group: \"gui\" (Other · GUI world models), \"benchmark\" (Other · Benchmarks, with benchmark_target naming what it evaluates), or \"survey\" (related surveys, shown at the top of the README).",
   "families": {
@@ -2542,6 +2542,7 @@
       "source_provenance": "official_project",
       "assignment_status": "reviewed-proposal",
       "evidence_urls": [
+        "https://arxiv.org/abs/2612.02428",
         "https://genrender-hub.github.io/",
         "https://github.com/GenRender-Hub/Awesome-Generative-Renderers"
       ],
@@ -5859,6 +5860,258 @@
       "evidence_depth": "metadata",
       "annotated_on": "2026-12-12",
       "unassigned_group": "comparator"
+    },
+    {
+      "id": "2612.07016",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_search_2026-12-07",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.07016"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.07444",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_search_2026-12-07",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.07444"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2611.40692",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_search_2026-12-07",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.40692"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2612.08155",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.08155"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.10326",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.10326"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.04169",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.04169"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.11222",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.11222"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2611.38025",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.38025"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2611.37049",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.37049"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2611.35782",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.35782"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.05419",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.05419"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.07890",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.07890"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.06940",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.06940"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.10888",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.10888"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2612.03471",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.03471"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14"
+    },
+    {
+      "id": "2611.34457",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.34457"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "code_as_world"
+    },
+    {
+      "id": "2611.40848",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.40848"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "code_as_world"
+    },
+    {
+      "id": "2612.06538",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.06538"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2610.15722",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.15722"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "worldcoder"
+    },
+    {
+      "id": "2610.08720",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "peer_awesome_audit_2026-12-14",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.08720"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-14",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "worldcoder"
     }
   ]
 }
