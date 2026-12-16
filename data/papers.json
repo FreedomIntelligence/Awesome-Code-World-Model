@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-14",
-  "literature_cutoff": "2026-12-14",
+  "updated_on": "2026-12-16",
+  "literature_cutoff": "2026-12-16",
   "description": "Curated source records for a code world model survey. Source counts are bibliographic records, not unique-method counts. Review depth refers to citation and mechanism checking, not experiment reproduction.",
   "sections": [
     {
@@ -16119,6 +16119,51 @@
       "summary": "Benchmarks whether LLM coding agents can identify physical models and synthesize executable numerical solvers that accurately simulate complex physical dynamics over time.",
       "alias": "WorldSolver",
       "evidence_notes": "Evaluates end-to-end solver synthesis rather than calling prebuilt game-engine physics."
+    },
+    {
+      "id": "2612.22951",
+      "citation_key": "cwm_2612_22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "authors": [
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan",
+        "Chunhua Shen"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-14",
+      "source_url": "https://arxiv.org/abs/2612.22951",
+      "arxiv_id": "2612.22951",
+      "review_depth": "targeted_fulltext",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-16",
+      "metadata_checked_on": "2026-12-16",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "just-in-time-world",
+        "3d-boxes",
+        "2d-box-interface",
+        "streaming-video",
+        "async-construction",
+        "npc-programs"
+      ],
+      "summary": "Agentic world model (JiT-World) where background coding agents author 3D boxes and NPC interaction programs on demand ahead of the user, while a world engine projects occlusion-aware 2D boxes to a 4-step DMD streaming video renderer trained on 2D box tracks from real videos with pose-retrieved past clips.",
+      "alias": "JiT-World",
+      "evidence_notes": "Cuts boundary waiting time for a new 64-object 32m x 32m forest region from 7.69s (coarse meshes) to 0.00s (3D boxes), and improves revisit consistency via pose-based history retrieval (DINO 0.825 vs 0.711 previous-block-only)."
     }
   ]
 }

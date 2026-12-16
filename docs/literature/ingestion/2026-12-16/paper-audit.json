@@ -1,0 +1,22 @@
+{
+  "checked_on": "2026-12-16",
+  "scope": "Incremental ingestion of 1 verified arXiv source (JiT-World, arXiv:2612.22951) onto 475-source corpus; prior audit and ingestion snapshots remain immutable.",
+  "records": [
+    {
+      "id": "2612.22951",
+      "identity_check": "primary_source_matched",
+      "content_check": "targeted_fulltext_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.22951v1",
+          "location": "Abstract, Sections 1-5, Figures 1-5, Tables 1 & 4",
+          "depth": "targeted_fulltext"
+        }
+      ],
+      "notes": [
+        "Primary arXiv metadata and targeted fulltext (pp. 1-9) reviewed on 2026-12-16. Asynchronous construction and NPC agents author 3D boxes and executable programs while a 4-step DMD video model streams 17-frame blocks from projected 2D boxes and pose-retrieved past clips; no pixel-to-state writeback."
+      ]
+    }
+  ]
+}

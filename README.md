@@ -15,7 +15,7 @@
 
 <!-- BADGES:BEGIN -->
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-475%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-476%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -58,10 +58,10 @@ Coherent video frames alone do not guarantee that off-screen changes persist or 
 | Repository Part | Focus | Core Question | Sources |
 |---|---|---|---:|
 | **[Sec 2 · Foundations and Paradigm Evolution](#papers-sec-02)** | Three-stage overview | How do end-to-end video models, Code WMs, and emerging decoupled components relate? | **49** |
-| **[Sec 3 · World State Substrates](#papers-sec-03)** | State substrates | What persists beyond the current frame, and at what granularity? | **54** |
+| **[Sec 3 · World State Substrates](#papers-sec-03)** | State substrates | What persists beyond the current frame, and at what granularity? | **55** |
 | **[Sec 4 · World Dynamics and Control](#papers-sec-04)** | Execution & authority | Who computes action consequences, and which state is authoritative? | **69** |
-| **[Sec 5 · Generative Neural Rendering](#papers-sec-05)** | Conditioning & appearance | How does world state constrain appearance over time? | **81** |
-| **[Sec 6 · Closing the Loop](#papers-sec-06)** | Feedback, editing & steering | What can observations and live edits change in a running world? | **48** |
+| **[Sec 5 · Generative Neural Rendering](#papers-sec-05)** | Conditioning & appearance | How does world state constrain appearance over time? | **82** |
+| **[Sec 6 · Closing the Loop](#papers-sec-06)** | Feedback, editing & steering | What can observations and live edits change in a running world? | **49** |
 | **[Sec 7 · Evaluation and Benchmarks](#papers-sec-07)** | B1–B4 evaluation | Which layer does a benchmark test, under what conditions? | **90** |
 
 The agreed Sec 2–7 outline is retained. Repository entries are organized by their actual contributions; comparisons are labeled separately. Counts are unique within each part and include its comparisons.
@@ -99,7 +99,7 @@ Detailed comparisons: [Code WM mechanism matrix](docs/literature/code-wm-matrix.
 
 <!-- CATALOG:BEGIN -->
 
-**475 library sources** · updated through **2026-12-14** · **259** sources organized into the repository parts. [Full library](docs/literature/library.md).
+**476 library sources** · updated through **2026-12-16** · **260** sources organized into the repository parts. [Full library](docs/literature/library.md).
 
 The repository list includes systems, components, benchmarks, and clearly marked comparisons. Per-entry checks and pending bibliographic updates are in the [repository review](docs/literature/repo-check.md).
 
@@ -234,6 +234,7 @@ The repository list includes systems, components, benchmarks, and clearly marked
 
 | Year | Paper | Summary | Link |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | Agentic world model (JiT-World) where background coding agents author 3D boxes and NPC interaction programs on demand ahead of the user, while a world engine projects occlusion-aware 2D boxes to a 4-step DMD streaming video renderer trained on 2D box tracks from real videos with pose-retrieved past clips. | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **CodeV: Taming Video Generation via Agentic Coding** | Hierarchical coding-agent framework that constructs and verifies spatiotemporal 3D clay proxies to tame complex layouts, camera motion, and multi-entity dynamics for downstream video generation. | [PDF](https://arxiv.org/abs/2612.07890) |
 | `2026` | **CS:WM: A Coactive Code World Model for Multi-Agent Environments** | Factorized Coactive Code World Model for multi-agent environments that separates executable multi-agent dynamics from per-observer visual synthesis to preserve causal consistency under concurrent actions and partial observability. | [PDF](https://arxiv.org/abs/2612.08155) |
 | `2026` | **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory** | Driving video world model conditioned on a code-defined blocks world specifying both traffic participants and static scene geometry, paired with instance-level memory that associates cached tokens with specific entities across long rollouts. | [PDF](https://arxiv.org/abs/2612.04169) |
@@ -530,6 +531,7 @@ The repository list includes systems, components, benchmarks, and clearly marked
 
 | Year | Paper | Summary | Link |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | Agentic world model (JiT-World) where background coding agents author 3D boxes and NPC interaction programs on demand ahead of the user, while a world engine projects occlusion-aware 2D boxes to a 4-step DMD streaming video renderer trained on 2D box tracks from real videos with pose-retrieved past clips. | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model (ST-CWM)** | Spatiotemporal Code World Model (ST-CWM) that drives both robot simulation and video rendering from a single bounded editable task specification so visual synthesis preserves the spatial and temporal events triggering each robot action. | [PDF](https://arxiv.org/abs/2612.10326) |
 | `2026` | **CodeV: Taming Video Generation via Agentic Coding** | Hierarchical coding-agent framework that constructs and verifies spatiotemporal 3D clay proxies to tame complex layouts, camera motion, and multi-entity dynamics for downstream video generation. | [PDF](https://arxiv.org/abs/2612.07890) |
 | `2026` | **Code-As-Policy Towards Agentic Generative Intelligence (Code-As-Policy Generative)** | Training-free framework in which coding MLLMs compile explicit scene states and state-transition programs to steer downstream generative models. | [PDF](https://arxiv.org/abs/2612.06940) |
@@ -603,6 +605,7 @@ The repository list includes systems, components, benchmarks, and clearly marked
 
 | Year | Paper | Summary | Link |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | Agentic world model (JiT-World) where background coding agents author 3D boxes and NPC interaction programs on demand ahead of the user, while a world engine projects occlusion-aware 2D boxes to a 4-step DMD streaming video renderer trained on 2D box tracks from real videos with pose-retrieved past clips. | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling** | Multi-modal, multi-fidelity dataset specifically built for proxy-conditioned world-model rendering and geometry memory. | [PDF](https://arxiv.org/abs/2612.11702) |
 | `2026` | **BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving** | An explicit traffic simulator projects HD maps and 3D boxes to seven cameras, while a causal diffusion renderer synthesizes surround video through staged distillation. | [PDF](https://arxiv.org/abs/2611.36334) |
 | `2026` | **MaLiang: Painting Playable Game Worlds from Numbers** | Conditions a video diffusion transformer directly on a per-pixel integer Numerical Canvas (scene, characters, body parts, effects) via a 9.4M class-pooling encoder—bypassing proxy video rendering and streaming at 22 FPS on one GPU while reflecting live game-rule edits. | [PDF](https://arxiv.org/abs/2611.35782) |
@@ -765,6 +768,7 @@ The repository list includes systems, components, benchmarks, and clearly marked
 
 | Year | Paper | Summary | Link |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | Agentic world model (JiT-World) where background coding agents author 3D boxes and NPC interaction programs on demand ahead of the user, while a world engine projects occlusion-aware 2D boxes to a 4-step DMD streaming video renderer trained on 2D box tracks from real videos with pose-retrieved past clips. | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **CS:WM: A Coactive Code World Model for Multi-Agent Environments** | Factorized Coactive Code World Model for multi-agent environments that separates executable multi-agent dynamics from per-observer visual synthesis to preserve causal consistency under concurrent actions and partial observability. | [PDF](https://arxiv.org/abs/2612.08155) |
 | `2026` | **WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction** | Reality-grounded agentic world model supporting open-ended interaction and grounded state evolution. | [PDF](https://arxiv.org/abs/2612.15307) |
 | `2026` | **Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming** | Real-time interactive world model uniting live video generation, editing, and code-driven gaming. | [PDF](https://arxiv.org/abs/2612.05429) |

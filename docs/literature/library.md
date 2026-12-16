@@ -2,9 +2,9 @@
 
 [返回文献目录](../../README.zh-CN.md) · [完整题录](../catalogue.md)
 
-完整保留主库 **475 条来源**，收录截止 2026-12-14。本表每条书目只列一次；README 可按不同章节用途重复展示。
+完整保留主库 **476 条来源**，收录截止 2026-12-16。本表每条书目只列一次；README 可按不同章节用途重复展示。
 
-其中 259 条按实际贡献进入repo各part（含明确标注的对照）；其余继续保留。题名、年份与主链接来自同一份主库。
+其中 260 条按实际贡献进入repo各part（含明确标注的对照）；其余继续保留。题名、年份与主链接来自同一份主库。
 
 [Repo各part中的来源](#mapped) · [保留来源与补查队列](#retained) · [Repo核查结果](repo-check.md)
 
@@ -12,10 +12,11 @@
 
 <a id="mapped"></a>
 
-## Repo各part中的来源（259）
+## Repo各part中的来源（260）
 
 | 年份 | 来源 | Repo位置 | 阅读范围 |
 |---|---|---|---|
+| 2026 | <a id="p-2612-22951"></a>[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [定向正文](ingestion/2026-12-16/README.md#p-2612-22951) |
 | 2026 | <a id="p-2612-11222"></a>[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-11222) |
 | 2026 | <a id="p-2612-10888"></a>[ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](https://arxiv.org/abs/2612.10888) | [Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-10888) |
 | 2026 | <a id="p-2612-10326"></a>[From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-10326) |

@@ -15,7 +15,7 @@
 
 <!-- BADGES:BEGIN -->
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-475%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-476%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -58,10 +58,10 @@
 | Repo Part | 组织重点 | 核心问题 | 来源数 |
 |---|---|---|---:|
 | **[Sec 2 · 基础与范式演化](#papers-sec-02)** | 三阶段总览 | 端到端视频、Code WM 与新型解耦组件如何联系？ | **49** |
-| **[Sec 3 · 世界状态载体](#papers-sec-03)** | 状态载体 | 哪些事实跨帧持久存在，以什么粒度存储？ | **54** |
+| **[Sec 3 · 世界状态载体](#papers-sec-03)** | 状态载体 | 哪些事实跨帧持久存在，以什么粒度存储？ | **55** |
 | **[Sec 4 · 世界动力学与控制](#papers-sec-04)** | 执行与状态决定权 | 谁计算动作后果，冲突时采用哪个状态？ | **69** |
-| **[Sec 5 · 生成式神经渲染](#papers-sec-05)** | 条件接口与外观 | 世界状态如何约束持续生成的外观？ | **81** |
-| **[Sec 6 · 闭环](#papers-sec-06)** | 反馈、编辑与操控 | 观察与在线编辑可以改变运行中世界的哪些部分？ | **48** |
+| **[Sec 5 · 生成式神经渲染](#papers-sec-05)** | 条件接口与外观 | 世界状态如何约束持续生成的外观？ | **82** |
+| **[Sec 6 · 闭环](#papers-sec-06)** | 反馈、编辑与操控 | 观察与在线编辑可以改变运行中世界的哪些部分？ | **49** |
 | **[Sec 7 · 评测与基准](#papers-sec-07)** | B1–B4 评测体系 | 基准测试哪个环节，使用什么条件和指标？ | **90** |
 
 保留已确认的 Sec 2–7 标题与四个技术主体；repo 条目按实际贡献组织，对照来源单列。各 part 内按来源去重，数量包含其对照文献。
@@ -99,7 +99,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 <!-- CATALOG:BEGIN -->
 
-**475 条主库来源** · 截止 **2026-12-14** · **259 条**按贡献进入各 part。其余来源继续保留，见[全量索引](docs/literature/library.md)。
+**476 条主库来源** · 截止 **2026-12-16** · **260 条**按贡献进入各 part。其余来源继续保留，见[全量索引](docs/literature/library.md)。
 
 目录收录系统、组件、基准，并明确标注机制或范围对照。逐条检查及待处理的题录更新见[Repo 核查](docs/literature/repo-check.md)。
 
@@ -234,6 +234,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **CodeV: Taming Video Generation via Agentic Coding** | CodeV 通过分层编码智能体构建并校验时空 3D 粘土（clay）代理，为下游视频生成提供精确的空间布局、机位运动与多实体动态控制。 | [PDF](https://arxiv.org/abs/2612.07890) |
 | `2026` | **CS:WM: A Coactive Code World Model for Multi-Agent Environments** | CS:WM 提出面向多智能体环境的协同代码世界模型，将多智能体并发交互的可执行动力学与各观测者视角的视觉渲染解耦，在部分可观测条件下保持跨视角因果一致性。 | [PDF](https://arxiv.org/abs/2612.08155) |
 | `2026` | **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory** | DriveBlox 用代码定义的积木世界同时规范交通参与者与静态场景几何，并引入实例级记忆将缓存视觉 token 绑定到具体实体，提升长程自动驾驶视频生成的控制精度与一致性。 | [PDF](https://arxiv.org/abs/2612.04169) |
@@ -530,6 +531,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model (ST-CWM)** | ST-CWM（Spatiotemporal Code World Model）以统一的可编辑任务规则契约同时约束机器人物理仿真与视频渲染，防止渲染过程篡改触发动作的时空事件条件。 | [PDF](https://arxiv.org/abs/2612.10326) |
 | `2026` | **CodeV: Taming Video Generation via Agentic Coding** | CodeV 通过分层编码智能体构建并校验时空 3D 粘土（clay）代理，为下游视频生成提供精确的空间布局、机位运动与多实体动态控制。 | [PDF](https://arxiv.org/abs/2612.07890) |
 | `2026` | **Code-As-Policy Towards Agentic Generative Intelligence (Code-As-Policy Generative)** | Code-As-Policy 提出免训练框架，由具备编程能力的多模态大模型将场景状态与转移规则编译为可执行程序以驱动生成模型。 | [PDF](https://arxiv.org/abs/2612.06940) |
@@ -603,6 +605,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling** | 面向白模代理条件世界渲染与几何记忆训练的多模态多保真度数据集。 | [PDF](https://arxiv.org/abs/2612.11702) |
 | `2026` | **BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving** | 由显式交通仿真器向七个相机投影 HD map 与三维包围框，因果扩散渲染器经分阶段蒸馏生成环视视频。 | [PDF](https://arxiv.org/abs/2611.36334) |
 | `2026` | **MaLiang: Painting Playable Game Worlds from Numbers** | MaLiang 通过轻量级类别池化编码器将游戏规则直接编辑的逐像素整数画布（Numerical Canvas）送入视频扩散 Transformer，省去引擎渲染代理视频步骤，单卡 22 FPS 流式响应实时规则修改。 | [PDF](https://arxiv.org/abs/2611.35782) |
@@ -765,6 +768,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **CS:WM: A Coactive Code World Model for Multi-Agent Environments** | CS:WM 提出面向多智能体环境的协同代码世界模型，将多智能体并发交互的可执行动力学与各观测者视角的视觉渲染解耦，在部分可观测条件下保持跨视角因果一致性。 | [PDF](https://arxiv.org/abs/2612.08155) |
 | `2026` | **WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction** | 面向开放式交互的现实锚定智能体世界模型。 | [PDF](https://arxiv.org/abs/2612.15307) |
 | `2026` | **Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming** | 融合实时视频交互、在线编辑与代码驱动游戏机制的世界模型系统。 | [PDF](https://arxiv.org/abs/2612.05429) |

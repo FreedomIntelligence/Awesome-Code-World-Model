@@ -4,7 +4,7 @@
 
 [← Browse the paper collection](../README.md#paper-collection) · [Structured data](../data/papers.json) · [BibTeX](../papers.bib)
 
-**475 source records** · literature cutoff **2026-12-14** · metadata snapshot **2026-12-14**.
+**476 source records** · literature cutoff **2026-12-16** · metadata snapshot **2026-12-16**.
 
 Review: **FT** = targeted full-text sections · **A** = metadata and abstract · **M** = bibliographic metadata.
 
@@ -133,10 +133,11 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 
 </details>
 
-## Code-as-World-type · Whitebox Worlds + Generative Rendering (84)
+## Code-as-World-type · Whitebox Worlds + Generative Rendering (85)
 
 | Date | Paper | Mechanism / relevance | Scope | Review |
 |---|---|---|---|---|
+| 2026-12-14 | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go **(JiT-World)**](https://arxiv.org/abs/2612.22951) | Agentic world model (JiT-World) where background coding agents author 3D boxes and NPC interaction programs on demand ahead of the user, while a world engine projects occlusion-aware 2D boxes to a 4-step DMD streaming video renderer trained on 2D box tracks from real videos with pose-retrieved past clips. | core | FT |
 | 2026-12-07 | [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) | Programmable driving world model grounding both the streets and dynamic traffic of Seoul by coupling an LLM agent that compiles what-if requests into traffic/signal simulation with street-grounded generative video rendering. | core | A |
 | 2026-12-07 | [ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](https://arxiv.org/abs/2612.10888) | Task-agnostic video editing framework that reconstructs edit-local executable 3D proxies to specify targeted geometric and motion edits before rendering consistent edited videos. | core | A |
 | 2026-12-07 | [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model **(ST-CWM)**](https://arxiv.org/abs/2612.10326) | Spatiotemporal Code World Model (ST-CWM) that drives both robot simulation and video rendering from a single bounded editable task specification so visual synthesis preserves the spatial and temporal events triggering each robot action. | core | A |
@@ -223,8 +224,9 @@ Review depth describes citation and mechanism checking. Dates prefixed **by** ar
 | 2023-08 | [3D Gaussian Splatting for Real-Time Radiance Field Rendering](https://arxiv.org/abs/2308.04079) | Cited in survey (05-observation): 3D Gaussian Splatting for Real-Time Radiance Field Rendering. | enabling | M |
 
 <details>
-<summary>Evidence notes (58)</summary>
+<summary>Evidence notes (59)</summary>
 
+- **JiT-World:** Cuts boundary waiting time for a new 64-object 32m x 32m forest region from 7.69s (coarse meshes) to 0.00s (3D boxes), and improves revisit consistency via pose-based history retrieval (DINO 0.825 vs 0.711 previous-block-only).
 - **Seoul Drive Model:** Extends real-city world grounding from static street appearance to reactive traffic flows and signal dynamics.
 - **ProxyEditor:** Applies edit-local executable 3D proxies to controllable video editing.
 - **ST-CWM:** Targets coupled spatial-temporal requirements in indoor navigation and manipulation demonstrations.
