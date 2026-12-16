@@ -1,12 +1,12 @@
 // Auto-generated from FreedomIntelligence/Awesome-Code-World-Model by scripts/sync_survey_data.py
 window.CWM_DATA = {
-  "updated_on": "2026-12-14",
-  "literature_cutoff": "2026-12-14",
-  "total_sources": 475,
-  "repo_organized_count": 259,
+  "updated_on": "2026-12-16",
+  "literature_cutoff": "2026-12-16",
+  "total_sources": 476,
+  "repo_organized_count": 260,
   "section_counts": {
     "worldcoder": 72,
-    "code_as_world": 84,
+    "code_as_world": 85,
     "vibeworlding": 64
   },
   "group_counts": {
@@ -17,10 +17,10 @@ window.CWM_DATA = {
   },
   "part_counts": {
     "02": 49,
-    "03": 54,
+    "03": 55,
     "04": 69,
-    "05": 81,
-    "06": 48,
+    "05": 82,
+    "06": 49,
     "07": 90
   },
   "eval_tier_counts": {
@@ -80,8 +80,8 @@ window.CWM_DATA = {
       "title_zh": "世界状态载体",
       "question_en": "What persists beyond the current frame, and at what granularity?",
       "question_zh": "哪些事实跨帧持久存在，以什么粒度存储？",
-      "count": 54,
-      "primary_count": 48,
+      "count": 55,
+      "primary_count": 49,
       "comparison_count": 6,
       "subsections": [
         {
@@ -90,9 +90,9 @@ window.CWM_DATA = {
           "title_zh": "符号表、包围盒与白模代理",
           "focus_en": "Compare Code WM ledgers, entity boxes, executable scenes, and the limitations of frame history.",
           "focus_zh": "比较 Code WM 的状态表、实体包围盒和可执行场景，并以帧历史作为对照。",
-          "primary_count": 21,
+          "primary_count": 22,
           "comparison_count": 0,
-          "total_count": 21
+          "total_count": 22
         },
         {
           "key": "3.2",
@@ -176,8 +176,8 @@ window.CWM_DATA = {
       "title_zh": "生成式神经渲染",
       "question_en": "How does world state constrain appearance over time?",
       "question_zh": "世界状态如何约束持续生成的外观？",
-      "count": 81,
-      "primary_count": 71,
+      "count": 82,
+      "primary_count": 72,
       "comparison_count": 10,
       "subsections": [
         {
@@ -186,9 +186,9 @@ window.CWM_DATA = {
           "title_zh": "条件接口与几何记忆",
           "focus_en": "Compare projected proxies, geometric signals, references, and coordinate-indexed appearance memory.",
           "focus_zh": "比较投影 proxy、几何信号、参考图及坐标索引的外观记忆。",
-          "primary_count": 54,
+          "primary_count": 55,
           "comparison_count": 1,
-          "total_count": 55
+          "total_count": 56
         },
         {
           "key": "5.2",
@@ -196,9 +196,9 @@ window.CWM_DATA = {
           "title_zh": "Sim-to-Real 训练与实时流式生成",
           "focus_en": "Compare data pairing, adaptation, causal sampling, latency, and memory budgets.",
           "focus_zh": "比较数据配对、适配、因果采样、时延与记忆预算。",
-          "primary_count": 22,
+          "primary_count": 23,
           "comparison_count": 5,
-          "total_count": 27
+          "total_count": 28
         },
         {
           "key": "5.3",
@@ -219,8 +219,8 @@ window.CWM_DATA = {
       "title_zh": "闭环",
       "question_en": "What can observations and live edits change in a running world?",
       "question_zh": "观察与在线编辑可以改变运行中世界的哪些部分？",
-      "count": 48,
-      "primary_count": 39,
+      "count": 49,
+      "primary_count": 40,
       "comparison_count": 9,
       "subsections": [
         {
@@ -249,9 +249,9 @@ window.CWM_DATA = {
           "title_zh": "实时操控与双时间尺度执行",
           "focus_en": "Compare continuous execution with staged, validated semantic or rule edits.",
           "focus_zh": "比较持续执行与分阶段检查、提交的语义或规则编辑。",
-          "primary_count": 14,
+          "primary_count": 15,
           "comparison_count": 5,
-          "total_count": 19
+          "total_count": 20
         }
       ]
     },
@@ -727,7 +727,7 @@ window.CWM_DATA = {
       "description_en": "Code keeps persistent state and rules over a whitebox/proxy world; a generative renderer supplies appearance.",
       "title_zh": "Code-as-World-type · 白模世界 + 生成式渲染",
       "description_zh": "代码维护白模/proxy 世界的持久状态与规则，由生成式渲染器补全外观。",
-      "count": 84
+      "count": 85
     },
     {
       "id": "vibeworlding",
@@ -739,6 +739,82 @@ window.CWM_DATA = {
     }
   ],
   "papers": [
+    {
+      "id": "2612.22951",
+      "citation_key": "cwm_2612_22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "alias": "JiT-World",
+      "authors": [
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan",
+        "Chunhua Shen"
+      ],
+      "year": 2026,
+      "date_sort": "2026-12-14",
+      "date_display": "2026-12-14",
+      "source_url": "https://arxiv.org/abs/2612.22951",
+      "arxiv_id": "2612.22951",
+      "doi": null,
+      "source_type": "paper",
+      "section": "code_as_world",
+      "unassigned_group": null,
+      "benchmark_target": null,
+      "eval_tier": null,
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "just-in-time-world",
+        "3d-boxes",
+        "2d-box-interface",
+        "streaming-video",
+        "async-construction",
+        "npc-programs"
+      ],
+      "review_depth": "targeted_fulltext",
+      "review_badge": "FT",
+      "summary_en": "Agentic world model (JiT-World) where background coding agents author 3D boxes and NPC interaction programs on demand ahead of the user, while a world engine projects occlusion-aware 2D boxes to a 4-step DMD streaming video renderer trained on 2D box tracks from real videos with pose-retrieved past clips.",
+      "summary_zh": "JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。",
+      "evidence_notes": "Cuts boundary waiting time for a new 64-object 32m x 32m forest region from 7.69s (coarse meshes) to 0.00s (3D boxes), and improves revisit consistency via pose-based history retrieval (DINO 0.825 vs 0.711 previous-block-only).",
+      "comparison_en": null,
+      "comparison_zh": null,
+      "related_ids": [],
+      "repo_secs": [
+        "03",
+        "05",
+        "06"
+      ],
+      "repo_subsecs": [
+        "3.1",
+        "5.1",
+        "5.2",
+        "6.3"
+      ],
+      "repo_roles": {
+        "03": "primary",
+        "05": "primary",
+        "06": "primary"
+      },
+      "in_repo_parts": true,
+      "primary_part": "03",
+      "stage": "Stage 2",
+      "feedback_regime": null,
+      "feedback_note_en": null,
+      "feedback_note_zh": null,
+      "bibtex": "@misc{cwm_2612_22951,\n  title = {{Just-in-Time Worlds: An Agentic World Model That Grows Where You Go}},\n  author = {Canyu Zhao and Xunzhi Xiang and Zhu Yu and Wenbo Hu and Kunhao Liu and Hao Chen and Mingyu Liu and Weijie Wang and Hua Geng and Duochao Shi and Liyang Li and Ying Shan and Chunhua Shen},\n  year = {2026},\n  eprint = {2612.22951},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2612.22951},\n}"
+    },
     {
       "id": "2612.11222",
       "citation_key": "cwm_2612_11222",
