@@ -54,15 +54,44 @@ jobs:
       - name: Sync papers.json into gh-pages survey/data.js
         run: python3 main-repo/scripts/sync_survey_data.py --out gh-pages-repo/survey/data.js
 
+      - name: Refresh GEO static pre-render & llms.txt on gh-pages
+        if: hashFiles('gh-pages-repo/scripts/build_geo.py') != ''
+        run: python3 gh-pages-repo/scripts/build_geo.py --root gh-pages-repo
+
       - name: Commit and push updated survey data to gh-pages
         working-directory: gh-pages-repo
         run: |
-          if git diff --quiet survey/data.js; then
-            echo "survey/data.js is already up to date."
+          git add survey/data.js
+          for f in survey/index.html llms.txt llms-full.txt sitemap.xml; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "gh-pages survey data and GEO assets are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add survey/data.js
-          git commit -m "chore(survey): auto-sync survey/data.js from main (${GITHUB_SHA::7})"
+          git commit -m "chore(survey): auto-sync survey/data.js and GEO assets from main (${GITHUB_SHA::7})"
           git push origin gh-pages
+
+      - name: Notify IndexNow (Bing / AI Search) if configured
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          if [ -z "$INDEXNOW_KEY" ]; then
+            echo "INDEXNOW_KEY secret not configured; skipping IndexNow notification."
+            exit 0
+          fi
+          curl -fsSL -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{
+              \"host\": \"freedomintelligence.github.io\",
+              \"key\": \"${INDEXNOW_KEY}\",
+              \"keyLocation\": \"https://freedomintelligence.github.io/Awesome-Code-World-Model/${INDEXNOW_KEY}.txt\",
+              \"urlList\": [
+                \"https://freedomintelligence.github.io/Awesome-Code-World-Model/\",
+                \"https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/\",
+                \"https://freedomintelligence.github.io/Awesome-Code-World-Model/llms.txt\",
+                \"https://freedomintelligence.github.io/Awesome-Code-World-Model/llms-full.txt\"
+              ]
+            }" || echo "IndexNow notification skipped"

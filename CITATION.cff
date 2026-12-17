@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Toward Programmable World Models: State, Dynamics, and Rendering Beyond Video Generation"
+message: "If you use this survey, taxonomy, interactive atlas, or bibliography in your research, please cite it as below."
+type: dataset
+authors:
+  - name: "FreedomAI Team"
+    website: "https://github.com/FreedomIntelligence"
+repository-code: "https://github.com/FreedomIntelligence/Awesome-Code-World-Model"
+url: "https://freedomintelligence.github.io/Awesome-Code-World-Model/"
+abstract: >-
+  Open research survey, 476+ source interactive literature atlas, and curated bibliography
+  on Programmable World Models and Code World Models (CWMs). Organizes the field across
+  Stage 1 implicit neural/video world models, Stage 2 Code World Models, and Stage 3
+  learnable programmable worlds through a two-timescale operational contract covering
+  persistent world state substrates, executable dynamics and control, generative neural
+  rendering, closed-loop writeback and editing, and B1-B4 evaluation benchmarks.
+keywords:
+  - "Awesome Code World Models"
+  - "Code World Models"
+  - "Programmable World Models"
+  - "Executable World Models"
+  - "World Models"
+  - "World Model Survey"
+  - "Generative Neural Rendering"
+  - "3D World Models"
+  - "4D World Models"
+  - "Embodied AI"
+  - "Interactive Video Generation"
+date-released: "2026-12-04"

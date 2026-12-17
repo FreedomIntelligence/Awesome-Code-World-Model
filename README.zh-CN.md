@@ -55,7 +55,7 @@
 
 <!-- NAVIGATION:BEGIN -->
 
-[全量文献库](docs/literature/library.md) · [Repo 条目与各 part 核查](docs/literature/repo-check.md) · [稿件文献对齐](docs/literature/tex-alignment.md)
+[全量文献库](docs/literature/library.md) · [机制矩阵](docs/literature/code-wm-matrix.md) · [Repo 条目与各 part 核查](docs/literature/repo-check.md) · [稿件文献对齐](docs/literature/tex-alignment.md) · [LLM 摘要 (`llms.txt`)](llms.txt) · [完整 LLM 文献包](https://freedomintelligence.github.io/Awesome-Code-World-Model/llms-full.txt)
 
 | Repo Part | 组织重点 | 核心问题 | 来源数 |
 |---|---|---|---:|
@@ -70,16 +70,17 @@
 
 <!-- NAVIGATION:END -->
 
-<details>
-<summary><strong>综述核心框架：三阶段职责划分、双时间尺度契约与评测通道</strong></summary>
+<!-- FRAMEWORK:BEGIN -->
 
-Sec 2 形式化了双时间尺度操作契约（`s̃_{t+1} ~ F_{k(t)}(s_t, a_t)` → `c_{t+1} = Π(s̃_{t+1}, v_{t+1})` → `o_{t+1} = R_θ(c_{t+1}, h_t, r_t)` → `s_{t+1} = Γ(s̃_{t+1}, Φ(o_{t+1}); F_{k(t)})`，以及外层慢速规则修订 `M`）；Sec 3–6 分别剖析状态载体、动力学与权威归属、渲染与记忆及闭环写回。
+### 综述核心框架：三阶段职责划分、双时间尺度契约与评测通道
+
+**什么是代码世界模型（Code World Model, CWM）？** 在**可编程世界模型（Programmable World Models）**谱系下，代码世界模型（Stage 2，如 CWM、PWM、BoxWorld、State World Models、Oneira、WorldRuler、Matrix-Game 4.0）在生成式神经渲染之前先由可执行程序、类型化状态表或 3D 代理引擎权威计算世界状态转移。Sec 2 形式化了双时间尺度操作契约（`s̃_{t+1} ~ F_{k(t)}(s_t, a_t)` → `c_{t+1} = Π(s̃_{t+1}, v_{t+1})` → `o_{t+1} = R_θ(c_{t+1}, h_t, r_t)` → `s_{t+1} = Γ(s̃_{t+1}, Φ(o_{t+1}); F_{k(t)})`，配合外层慢速规则修订 `M`）。
 
 | 阶段 | 状态与动力学职责 | 核心瓶颈 |
 |---|---|---|
-| **Stage 1 · Implicit Neural** | 帧历史或潜变量；隐式主干网络承担转移 | 视野外持续演化与实体状态不可直接编辑 |
-| **Stage 2 · Code WMs (Focus)** | 可执行代码或几何代理；程序/引擎确定性执行规则 | 代码自动编写脆弱性与白模外观泄漏 |
-| **Stage 3 · Learnable (Outlook)** | 共享显式 3D/4D 或实体状态；学习型动力学与在线校准修订 | 开放世界下端到端统一的闭环状态权威机制 |
+| **Stage 1 · Implicit Neural** | 帧历史或潜变量；隐式主干网络承担转移（如 Genie 4、DreamDojo、GameNGen） | 视野外持续演化与实体状态不可直接编辑（WBench-Long 长时一致性 82.5% → 19.4%） |
+| **Stage 2 · Code WMs (Focus)** | 可执行代码或几何代理；程序/引擎确定性执行规则（如 CWM、PWM、State World Models、WorldRuler、Matrix-Game 4.0） | 代码自动编写脆弱性与白模外观泄漏（WorldState-Bench 反事实规则遵循率 32% → 92%） |
+| **Stage 3 · Learnable (Outlook)** | 共享显式 3D/4D 或实体状态；学习型动力学与在线校准修订（如 PlayGen2、MASS、UniState、PointWorld、PRIO） | 开放世界下端到端统一的闭环状态权威机制 |
 
 Stage 3 代表面向未来的架构远景与前沿组件突破，而非单一已完全闭环的开放世界成品系统。
 
@@ -92,9 +93,9 @@ Stage 3 代表面向未来的架构远景与前沿组件突破，而非单一已
 
 Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`）、**Channel 2** 运行时/编辑/回写检验（`s_t, F_k, Γ, M`）与 **Channel 3** 闭环策略与外部实测（`π`），配合**层间故障归因法则**与**六项跨阶段最小汇报清单**（下方目录沿用 **B1–B4** 分面索引）。
 
-详细比较见 [Code WM 机制矩阵](docs/literature/code-wm-matrix.md)。覆盖与待处理项见[Repo 核查](docs/literature/repo-check.md)。
+详细比较见 [Code WM 机制矩阵](docs/literature/code-wm-matrix.md) · 机器可读数据：[`data/papers.json`](data/papers.json)、[`papers.bib`](papers.bib)、[`llms.txt`](llms.txt)、[完整 `llms-full.txt`](https://freedomintelligence.github.io/Awesome-Code-World-Model/llms-full.txt) · 覆盖与核查见[Repo 核查](docs/literature/repo-check.md)。
 
-</details>
+<!-- FRAMEWORK:END -->
 
 <a id="paper-collection"></a>
 ## 文献目录

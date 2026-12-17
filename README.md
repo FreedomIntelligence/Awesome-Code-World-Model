@@ -55,7 +55,7 @@ Coherent video frames alone do not guarantee that off-screen changes persist or 
 
 <!-- NAVIGATION:BEGIN -->
 
-[Full library](docs/literature/library.md) · [Repository review](docs/literature/repo-check.md) · [Manuscript bibliography alignment](docs/literature/tex-alignment.md)
+[Full library](docs/literature/library.md) · [Mechanism matrix](docs/literature/code-wm-matrix.md) · [Repository review](docs/literature/repo-check.md) · [Manuscript alignment](docs/literature/tex-alignment.md) · [LLM summary (`llms.txt`)](llms.txt) · [Full LLM dossier](https://freedomintelligence.github.io/Awesome-Code-World-Model/llms-full.txt)
 
 | Repository Part | Focus | Core Question | Sources |
 |---|---|---|---:|
@@ -70,16 +70,17 @@ The agreed Sec 2–7 outline is retained. Repository entries are organized by th
 
 <!-- NAVIGATION:END -->
 
-<details>
-<summary><strong>Survey Framework: Three-Stage Responsibility Allocation, Two-Timescale Contract &amp; Evaluation</strong></summary>
+<!-- FRAMEWORK:BEGIN -->
 
-Sec 2 formalizes the two-timescale operational contract (`s̃_{t+1} ~ F_{k(t)}(s_t, a_t)` → `c_{t+1} = Π(s̃_{t+1}, v_{t+1})` → `o_{t+1} = R_θ(c_{t+1}, h_t, r_t)` → `s_{t+1} = Γ(s̃_{t+1}, Φ(o_{t+1}); F_{k(t)})`, with slow rule revision `M`); Sec 3–6 compare state, dynamics, rendering, and runtime closure.
+### Survey Framework: Three-Stage Allocation, Two-Timescale Contract & Evaluation
+
+**What is a Code World Model (CWM)?** Within **Programmable World Models**, Code World Models (Stage 2—e.g., CWM, PWM, BoxWorld, State World Models, Oneira, WorldRuler, Matrix-Game 4.0) execute explicit programs, typed state tables, or 3D proxy engines authoritatively before conditional neural rendering. Sec 2 formalizes the two-timescale operational contract (`s̃_{t+1} ~ F_{k(t)}(s_t, a_t)` → `c_{t+1} = Π(s̃_{t+1}, v_{t+1})` → `o_{t+1} = R_θ(c_{t+1}, h_t, r_t)` → `s_{t+1} = Γ(s̃_{t+1}, Φ(o_{t+1}); F_{k(t)})`, with outer slow rule revision `M`).
 
 | Stage | State &amp; Dynamics Allocation | Primary Bottleneck |
 |---|---|---|
-| **Stage 1 · Implicit Neural** | Frame history / latents; implicit backbone transitions | Off-screen evolution &amp; non-editable entity state |
-| **Stage 2 · Code WMs (Focus)** | Executable code / proxies; deterministic program or engine rules | Automated authoring brittleness &amp; proxy appearance leakage |
-| **Stage 3 · Learnable (Outlook)** | Shared explicit 3D/4D or entity state; learned dynamics + online calibration | Unified closed-loop state authority across open worlds |
+| **Stage 1 · Implicit Neural** | Frame history / latents; implicit backbone transitions (e.g., Genie 4, DreamDojo, GameNGen) | Off-screen evolution &amp; non-editable entity state (82.5% → 19.4% consistency drop on WBench-Long) |
+| **Stage 2 · Code WMs (Focus)** | Executable code / proxies; deterministic program or engine rules (e.g., CWM, PWM, State World Models, WorldRuler, Matrix-Game 4.0) | Automated authoring brittleness &amp; proxy appearance leakage (raises rule compliance 32% → 92% on WorldState-Bench) |
+| **Stage 3 · Learnable (Outlook)** | Shared explicit 3D/4D or entity state; learned dynamics + online calibration (e.g., PlayGen2, MASS, UniState, PointWorld, PRIO) | Unified closed-loop state authority across open worlds |
 
 Stage 3 frames a forward-looking architectural horizon rather than a single completed open-world system; individual prototypes demonstrate specific pillars.
 
@@ -92,9 +93,9 @@ Stage 3 frames a forward-looking architectural horizon rather than a single comp
 
 Sec 7 audits benchmarks across **three evidence channels**—**Channel 1** Observation Frames (`o_t`), **Channel 2** Runtime / Edit / Writeback Checks (`s_t, F_k, Γ, M`), and **Channel 3** Closed-Loop Policy &amp; External Trials (`π`)—paired with a **fault-attribution rule** and a **6-item minimal cross-stage reporting checklist** (catalogued below under facets **B1–B4**).
 
-Detailed comparisons: [Code WM mechanism matrix](docs/literature/code-wm-matrix.md). Coverage and pending updates: [repository review](docs/literature/repo-check.md).
+Detailed comparisons: [Code WM mechanism matrix](docs/literature/code-wm-matrix.md) · Machine-readable data: [`data/papers.json`](data/papers.json), [`papers.bib`](papers.bib), [`llms.txt`](llms.txt), [Full `llms-full.txt`](https://freedomintelligence.github.io/Awesome-Code-World-Model/llms-full.txt) · Coverage review: [repository review](docs/literature/repo-check.md).
 
-</details>
+<!-- FRAMEWORK:END -->
 
 <a id="paper-collection"></a>
 ## Paper Collection
