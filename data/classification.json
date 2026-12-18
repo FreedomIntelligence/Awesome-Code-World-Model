@@ -6124,6 +6124,248 @@
       ],
       "evidence_depth": "targeted_fulltext",
       "annotated_on": "2026-12-16"
+    },
+    {
+      "id": "2612.26709",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.26709"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.25832",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.25832"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.24569",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.24569"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.24488",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.24488"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.22396",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.22396"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.20739",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.20739"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.25288",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.25288"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.17071",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.17071"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.13678",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.13678"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2611.38151",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.38151"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.13621",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.13621"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.16144",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.16144"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.11499",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.11499"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18"
+    },
+    {
+      "id": "2612.25847",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.25847"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2612.22564",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.22564"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2612.19738",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.19738"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2611.41314",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.41314"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2612.17181",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.17181"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18",
+      "unassigned_group": "survey",
+      "comparison": "Surveys general 3D coding across CAD, procedural assets, shaders, animation scripts, and 3D/4D code generation benchmarks. Our survey focuses specifically on interactive visual world engines—dissecting persistent state substrates, authoritative execution, conditional neural rendering, guarded observation writeback, and cross-stage Stage 1–3 evaluation.",
+      "comparison_zh": "该综述覆盖 CAD、程序化资产、Shader 与 3D/4D 编程基准等广义 3D 编码领域；本综述聚焦交互式视觉世界引擎，深入剖析持久状态载体、权威执行、条件神经渲染、门控观测回写与 Stage 1–3 跨阶段评测。"
+    },
+    {
+      "id": "2612.11844",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_scan_audit_2026-12-18",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.11844"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-18",
+      "unassigned_group": "survey",
+      "comparison": "Reviews code as a general generative/control interface across seven creative and physical domains. Our survey concentrates on interactive world models, formalizing the two-timescale operational contract (state, dynamics, neural rendering, and guarded writeback) and layer-level fault attribution.",
+      "comparison_zh": "该综述跨七大领域讨论“代码作为生成与控制接口”的通用范式；本综述聚焦交互式世界模型，形式化双时间尺度操作契约（状态、动力学、神经渲染与门控回写）及层间故障归因评测。"
     }
   ]
 }

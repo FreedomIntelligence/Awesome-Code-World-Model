@@ -1,0 +1,310 @@
+{
+  "checked_on": "2026-12-18",
+  "scope": "Incremental ingestion of 19 verified Tier-1 arXiv sources onto 476-source corpus (495 total); prior audit and ingestion snapshots remain immutable.",
+  "records": [
+    {
+      "id": "2612.26709",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.26709v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.25832",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.25832v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.24569",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.24569v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.24488",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.24488v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.22396",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.22396v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.20739",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.20739v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.25288",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.25288v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.17071",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.17071v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.13678",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.13678v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2611.38151",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.38151v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.13621",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.13621v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.16144",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.16144v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.11499",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.11499v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.25847",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.25847v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.22564",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.22564v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.19738",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.19738v1",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2611.41314",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2611.41314v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.17181",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.17181v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    },
+    {
+      "id": "2612.11844",
+      "identity_check": "primary_source_matched",
+      "content_check": "abstract_reviewed",
+      "position_check": "reviewed_with_stated_boundary",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.11844v2",
+          "location": "Abstract; arXiv primary metadata",
+          "depth": "abstract"
+        }
+      ],
+      "notes": [
+        "Primary metadata and full abstract reviewed on 2026-12-18. Placement records the stated mechanism or evaluation scope without claiming independent reproduction."
+      ]
+    }
+  ]
+}
