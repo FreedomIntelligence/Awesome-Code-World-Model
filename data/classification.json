@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-19",
   "status": "discussion-draft",
   "scope": "One of three public family assignments per classified record, split by how much of the world code carries: WorldCoder-type (state and rules only), Code-as-World-type (whitebox/proxy world plus generative rendering), or VibeWorlding-type (full 3D world in code, static scenes included). Every other record carries an unassigned_group: \"gui\" (Other · GUI world models), \"benchmark\" (Other · Benchmarks, with benchmark_target naming what it evaluates), or \"survey\" (related surveys, shown at the top of the README).",
   "families": {
@@ -6366,6 +6366,167 @@
       "unassigned_group": "survey",
       "comparison": "Reviews code as a general generative/control interface across seven creative and physical domains. Our survey concentrates on interactive world models, formalizing the two-timescale operational contract (state, dynamics, neural rendering, and guarded writeback) and layer-level fault attribution.",
       "comparison_zh": "该综述跨七大领域讨论“代码作为生成与控制接口”的通用范式；本综述聚焦交互式世界模型，形式化双时间尺度操作契约（状态、动力学、神经渲染与门控回写）及层间故障归因评测。"
+    },
+    {
+      "id": "2612.25010",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.25010"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.14777",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.14777"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.06925",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.06925"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.27224",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.27224"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.24939",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.24939"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.20635",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.20635"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.16566",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.16566"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.10470",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.10470"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.23406",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.23406"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.27210",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.27210"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.29442",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.29442"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "vibeworlding"
+    },
+    {
+      "id": "2612.29238",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.29238"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2612.28590",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_peer_audit_2026-12-19",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.28590"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19",
+      "unassigned_group": "comparator"
     }
   ]
 }

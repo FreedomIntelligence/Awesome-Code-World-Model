@@ -17,7 +17,7 @@
 
 <!-- BADGES:BEGIN -->
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-495%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
+[![Project Page](https://img.shields.io/badge/Project%20Page-Live-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/) [![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-508%20Sources-18181b?style=flat-square&labelColor=000000)](https://freedomintelligence.github.io/Awesome-Code-World-Model/survey/) [![Survey PDF coming soon](https://img.shields.io/badge/Survey%20PDF-Coming%20Soon-27272a?style=flat-square&labelColor=000000)](#research-series) [![GitHub stars](https://img.shields.io/github/stars/FreedomIntelligence/Awesome-Code-World-Model?style=flat-square&logo=github&labelColor=000000&color=27272a)](https://github.com/FreedomIntelligence/Awesome-Code-World-Model/stargazers) [![PRs welcome](https://img.shields.io/badge/PRs-Welcome-27272a?style=flat-square&labelColor=000000)](CONTRIBUTING.md)
 
 <!-- BADGES:END -->
 
@@ -60,11 +60,11 @@
 | Repo Part | 组织重点 | 核心问题 | 来源数 |
 |---|---|---|---:|
 | **[Sec 2 · 基础与范式演化](#papers-sec-02)** | 三阶段总览 | 端到端视频、Code WM 与新型解耦组件如何联系？ | **50** |
-| **[Sec 3 · 世界状态载体](#papers-sec-03)** | 状态载体 | 哪些事实跨帧持久存在，以什么粒度存储？ | **63** |
-| **[Sec 4 · 世界动力学与控制](#papers-sec-04)** | 执行与状态决定权 | 谁计算动作后果，冲突时采用哪个状态？ | **77** |
-| **[Sec 5 · 生成式神经渲染](#papers-sec-05)** | 条件接口与外观 | 世界状态如何约束持续生成的外观？ | **89** |
-| **[Sec 6 · 闭环](#papers-sec-06)** | 反馈、编辑与操控 | 观察与在线编辑可以改变运行中世界的哪些部分？ | **59** |
-| **[Sec 7 · 评测与基准](#papers-sec-07)** | B1–B4 评测体系 | 基准测试哪个环节，使用什么条件和指标？ | **98** |
+| **[Sec 3 · 世界状态载体](#papers-sec-03)** | 状态载体 | 哪些事实跨帧持久存在，以什么粒度存储？ | **68** |
+| **[Sec 4 · 世界动力学与控制](#papers-sec-04)** | 执行与状态决定权 | 谁计算动作后果，冲突时采用哪个状态？ | **82** |
+| **[Sec 5 · 生成式神经渲染](#papers-sec-05)** | 条件接口与外观 | 世界状态如何约束持续生成的外观？ | **94** |
+| **[Sec 6 · 闭环](#papers-sec-06)** | 反馈、编辑与操控 | 观察与在线编辑可以改变运行中世界的哪些部分？ | **65** |
+| **[Sec 7 · 评测与基准](#papers-sec-07)** | B1–B4 评测体系 | 基准测试哪个环节，使用什么条件和指标？ | **102** |
 
 保留已确认的 Sec 2–7 标题与四个技术主体；repo 条目按实际贡献组织，对照来源单列。各 part 内按来源去重，数量包含其对照文献。
 
@@ -102,7 +102,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 <!-- CATALOG:BEGIN -->
 
-**495 条主库来源** · 截止 **2026-12-18** · **277 条**按贡献进入各 part。其余来源继续保留，见[全量索引](docs/literature/library.md)。
+**508 条主库来源** · 截止 **2026-12-19** · **290 条**按贡献进入各 part。其余来源继续保留，见[全量索引](docs/literature/library.md)。
 
 目录收录系统、组件、基准，并明确标注机制或范围对照。逐条检查及待处理的题录更新见[Repo 核查](docs/literature/repo-check.md)。
 
@@ -238,10 +238,12 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness (CEVR)** | 提出代码作为可执行视觉表示（CEVR）与 Image-to-Code-to-Image 编码智能体 harness，在显式对象、灯光与相机场景程序层实现可验证、可纠错的逼真图像生成。 | [PDF](https://arxiv.org/abs/2612.27210) |
 | `2026` | **WorldMax: Agentic Long Video Generation from a Code World** | 基于持久可执行代码世界的多智能体长视频生成框架（WorldMax）：将条件划分为粗 proxy 视频（几何/运动）、参考图（静态外观）与文本（语义）三通道，并依据 3D 前景重叠确定性推导镜头并行/串行依赖。 | [PDF](https://arxiv.org/abs/2612.25832) |
 | `2026` | **Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans** | 将编码智能体与参考视频模型围绕可验证可编辑 3D 场景程序耦合：把平面图编译为 Depth-UV-Front（DUVF）proxy 视频，配合区域路由参考条件与按持久 3D ID 缓存的对象级回访记忆。 | [PDF](https://arxiv.org/abs/2612.24569) |
 | `2026` | **Film World Model: Films as Observations of Executable Worlds** | 将小说到电影生成重构为“可执行世界演化 + 相机观测”：由动态世界图编译统一时间线 3D 模拟器输出各机位 proxy 观测以锚定多镜头外观生成，并提出六维世界持久性评测基准 SceneWorldBench。 | [PDF](https://arxiv.org/abs/2612.24488) |
 | `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
+| `2026` | **ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic** | ArtiLogic 根据产品说明书与图像自动生成兼具几何铰接结构与物理可执行控制逻辑（工作模式与装配状态依赖）的 3D 交互家电仿真资产。 | [PDF](https://arxiv.org/abs/2612.20635) |
 | `2026` | **Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning** | 将语义世界建模与几何重建耦合以从剪辑跳切电影中恢复共享 3D 世界：VLM 通过渲染对比构建初始可编程世界，再结合跨镜头对象身份与场景方向约束及点云/视频补全迭代精修。 | [PDF](https://arxiv.org/abs/2612.16144) |
 | `2026` | **Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation** | 用紧凑视觉 DSL 程序统一编码实体身份、位置、运动、时序、叠层与相机运动，经确定性编译栅格化为可预览可编辑控制视频以驱动 LoRA 微调的视频扩散模型。 | [PDF](https://arxiv.org/abs/2612.13678) |
 | `2026` | **SimNet++: From Real Captures to Physically Interactive Worlds** | 由协同 MLLM 智能体将全部 1,006 个 ScanNet++ 真实多视角扫描重建为可编辑的部件级场景程序（物体、部件、关节与物理属性），并结合部件几何对齐与观测引导的物理精修消除穿模与不稳定。 | [PDF](https://arxiv.org/abs/2612.13621) |
@@ -277,6 +279,8 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **NanoRelive: Interactive Video Replay in Real Time** | NanoRelive 将实拍场景存储为可编辑解析 Gaussian 代理与紧凑 scene tokens，通过单步神经精修实现 43 FPS 实时视角切换、时刻回看与基于代理的物体编辑。 | [PDF](https://arxiv.org/abs/2612.27224) |
+| `2026` | **RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation** | RoboCodeVerse 用 3D 编码模型将机器人操作所需的铰接资产编写为可执行程序，并由物理仿真器闭环检验可操作性与定量反馈以迭代修复。 | [PDF](https://arxiv.org/abs/2612.10470) |
 | `2026` | **Building New York City with Agents (Building NYC with Agents)** | 装备结构化领域 harness 与层次化建筑 SDK 的编码智能体依据地图、街景与航拍编写带语义部件、可动关节与室内楼层的可执行 3D 城市数字孪生，并通过 harness evolving 将前沿模型技能蒸馏至低成本智能体。 | [PDF](https://arxiv.org/abs/2612.07444) |
 | `2026` | **PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos** | 从单目视频重建可变形、可物理仿真的 4D 世界模型。 | [PDF](https://arxiv.org/abs/2612.04049) |
 | `2026` | **PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds** | 从静态几何预测物体配置空间表示，再用于物理交互动力学，无需在每个仿真步重新调用神经预测器。 | [PDF](https://arxiv.org/abs/2611.25500) |
@@ -313,6 +317,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** | CSVR 维护持久 3D 代码仿真并向每个机位投影粗着色 RGB 视频，驱动因果 LTX-2.5 渲染器单卡 H800 达 24 FPS 实时输出，系统对比了着色 RGB/白模/结构 proxy 精度与视锥外动作后切视角的一致性。 | [PDF](https://arxiv.org/abs/2612.25010) |
 | `2026` | **EvolveWM: Sustaining Continuous World State Evolution in World Models** | 显式分离世界状态演化与视觉生成：通过可执行世界程序在观测中断期间仍按世界时间持续推进状态，经状态-外观 proxy 桥接冻结视频生成器，并由程序/观测双层验证器反馈修正。 | [PDF](https://arxiv.org/abs/2612.20739) |
 | `2026` | **MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory (MemoRenderer / CodeMemBench)** | 利用法线、实例图、世界／相机记忆和实例级注意力缓存，将持久外观记忆与代码世界几何对齐，并提出 CodeMemBench。 | [PDF](https://arxiv.org/abs/2611.37359) |
 | `2026` | **A Mesh to Remember: Persistent Appearance for Interactive Video Worlds (M2R)** | M2R（Mesh to Remember）在物体网格表面持久化存储渲染特征并在重返视角时通过光栅化检索，支持动态与多智能体共享外观，零样本迁移至编码智能体生成的 3D 世界（720p 40 FPS）。 | [PDF](https://arxiv.org/abs/2611.32445) |
@@ -370,12 +375,17 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
 | `2026` | **Agentic Programming of Articulated Motion for Video Authoring and Editing (Agentic Articulated Motion)** | 由视觉工具辅助的 LLM 智能体将场景布局与铰接角色动作编写为可持久保留的 3D 可执行程序并驱动视频渲染，后续局部编辑直接修改同一程序重渲；附 ComplexMotionIndoors 基准。 | [PDF](https://arxiv.org/abs/2612.25288) |
+| `2026` | **RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation** | RehearseBot 通过多智能体将观测场景重建为带形式化任务规范的可重置物理沙箱，在真实执行前预演程序、检查安全约束并以快慢同步抑制漂移，在 ManiGuard 上将安全成功率从 11.7% 提升至 68.3%。 | [PDF](https://arxiv.org/abs/2612.24939) |
 | `2026` | **Film World Model: Films as Observations of Executable Worlds** | 将小说到电影生成重构为“可执行世界演化 + 相机观测”：由动态世界图编译统一时间线 3D 模拟器输出各机位 proxy 观测以锚定多镜头外观生成，并提出六维世界持久性评测基准 SceneWorldBench。 | [PDF](https://arxiv.org/abs/2612.24488) |
+| `2026` | **PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents** | PhysAgentGym 构建基于经典力学闭式物理定律的免标注自动验证代码执行环境，校验模型编写的 Python 仿真轨迹，并用验证筛选出的轨迹将 7B 代码模型微调至与前沿大模型持平。 | [PDF](https://arxiv.org/abs/2612.23406) |
 | `2026` | **HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds (HiDream-A1)** | 发布 HiDream-O1-Video 与可编程世界模型 HiDream-A1：后者由编码智能体构建并修改可执行环境（实体状态、物理参数与行为规则），以语义推演引导视频扩散并结合实体锚定 World Memory，同时提出覆盖 38 类 1,064 回合的 API World Bench。 | [PDF](https://arxiv.org/abs/2612.22396) |
 | `2026` | **EvolveWM: Sustaining Continuous World State Evolution in World Models** | 显式分离世界状态演化与视觉生成：通过可执行世界程序在观测中断期间仍按世界时间持续推进状态，经状态-外观 proxy 桥接冻结视频生成器，并由程序/观测双层验证器反馈修正。 | [PDF](https://arxiv.org/abs/2612.20739) |
+| `2026` | **ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic** | ArtiLogic 根据产品说明书与图像自动生成兼具几何铰接结构与物理可执行控制逻辑（工作模式与装配状态依赖）的 3D 交互家电仿真资产。 | [PDF](https://arxiv.org/abs/2612.20635) |
+| `2026` | **PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery** | PhysCoder 通过智能体算法发现从单目真实视频联合估计几何、物体位姿、相机参数与隐物理属性，自动构建物理落地的可执行仿真环境。 | [PDF](https://arxiv.org/abs/2612.16566) |
 | `2026` | **SimNet++: From Real Captures to Physically Interactive Worlds** | 由协同 MLLM 智能体将全部 1,006 个 ScanNet++ 真实多视角扫描重建为可编辑的部件级场景程序（物体、部件、关节与物理属性），并结合部件几何对齐与观测引导的物理精修消除穿模与不稳定。 | [PDF](https://arxiv.org/abs/2612.13621) |
 | `2026` | **HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation** | 以代码为中心的多智能体单图生成 3D 场景框架（HoloCode）：Arranger/Modeler/Refiner 智能体生成并基于视觉反馈精修带物体身份与 3D 变换的可执行 Blender Python 布局代码，并以可执行性与空间对齐 GRPO 奖励优化。 | [PDF](https://arxiv.org/abs/2612.11499) |
 | `2026` | **Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds** | Seoul Drive Model 将真实首尔街景与可编程交通动力学仿真结合，由 LLM 智能体把 what-if 场景需求编译为信号灯与车流规则并驱动街景视频生成。 | [PDF](https://arxiv.org/abs/2612.11222) |
+| `2026` | **RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation** | RoboCodeVerse 用 3D 编码模型将机器人操作所需的铰接资产编写为可执行程序，并由物理仿真器闭环检验可操作性与定量反馈以迭代修复。 | [PDF](https://arxiv.org/abs/2612.10470) |
 | `2026` | **From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model (ST-CWM)** | ST-CWM（Spatiotemporal Code World Model）以统一的可编辑任务规则契约同时约束机器人物理仿真与视频渲染，防止渲染过程篡改触发动作的时空事件条件。 | [PDF](https://arxiv.org/abs/2612.10326) |
 | `2026` | **EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model** | EleNav 用代码世界模型生成动态电梯社交导航仿真世界训练动作策略，并在实机部署阶段预测行人运动以在执行前修正不安全动作，在 Unitree A2-W 真机电梯大厅实测成功率达 93.3%（56/60）。 | [PDF](https://arxiv.org/abs/2612.07016) |
 | `2026` | **Code-As-Policy Towards Agentic Generative Intelligence (Code-As-Policy Generative)** | Code-As-Policy 提出免训练框架，由具备编程能力的多模态大模型将场景状态与转移规则编译为可执行程序以驱动生成模型。 | [PDF](https://arxiv.org/abs/2612.06940) |
@@ -504,6 +514,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation** | RehearseBot 通过多智能体将观测场景重建为带形式化任务规范的可重置物理沙箱，在真实执行前预演程序、检查安全约束并以快慢同步抑制漂移，在 ManiGuard 上将安全成功率从 11.7% 提升至 68.3%。 | [PDF](https://arxiv.org/abs/2612.24939) |
 | `2026` | **InterPlay: Bridging Physical Simulation and Flexible Video Generation** | InterPlay 提出免训练混合动力学框架：由 VLM 智能体决定场景中哪些物体交由物理引擎仿真，再经两阶段条件化由冻结视频模型补全人物、光学等未建模动态。 | [PDF](https://arxiv.org/abs/2612.05419) |
 | `2026` | **FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation** | FANE（Function-Aligned Neural Engine）将交互式游戏视频生成与显式游戏规则函数对齐，以提升可玩视频仿真中的底层规则一致性。 | [PDF](https://arxiv.org/abs/2611.37049) |
 | `2026` | **Simulator-as-Proxy World Model for Robot Manipulation (SimPWM)** | SimPWM 用无参规则物理仿真器维护机械臂与物体 3D proxy 再由视频模型渲染，并通过冻结仿真物体的反事实扰动检验视频渲染器是否真正遵循底层仿真状态。 | [PDF](https://arxiv.org/abs/2611.32786) |
@@ -557,10 +568,12 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | `2026` | **Film World Model: Films as Observations of Executable Worlds** | 将小说到电影生成重构为“可执行世界演化 + 相机观测”：由动态世界图编译统一时间线 3D 模拟器输出各机位 proxy 观测以锚定多镜头外观生成，并提出六维世界持久性评测基准 SceneWorldBench。 | [PDF](https://arxiv.org/abs/2612.24488) |
 | `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds (HiDream-A1)** | 发布 HiDream-O1-Video 与可编程世界模型 HiDream-A1：后者由编码智能体构建并修改可执行环境（实体状态、物理参数与行为规则），以语义推演引导视频扩散并结合实体锚定 World Memory，同时提出覆盖 38 类 1,064 回合的 API World Bench。 | [PDF](https://arxiv.org/abs/2612.22396) |
+| `2026` | **Object Anchor:Scaling Instance-Centric Generative Video Rendering** | Object Anchor 针对 3D proxy 生成式视频渲染在物体运动与视角重访中的外观漂移问题，为每个物体建立持久空间锚点以维持跨视角、跨时间的实例级外观一致。 | [PDF](https://arxiv.org/abs/2612.14777) |
 | `2026` | **Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation** | 用紧凑视觉 DSL 程序统一编码实体身份、位置、运动、时序、叠层与相机运动，经确定性编译栅格化为可预览可编辑控制视频以驱动 LoRA 微调的视频扩散模型。 | [PDF](https://arxiv.org/abs/2612.13678) |
 | `2026` | **From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model (ST-CWM)** | ST-CWM（Spatiotemporal Code World Model）以统一的可编辑任务规则契约同时约束机器人物理仿真与视频渲染，防止渲染过程篡改触发动作的时空事件条件。 | [PDF](https://arxiv.org/abs/2612.10326) |
 | `2026` | **CodeV: Taming Video Generation via Agentic Coding** | CodeV 通过分层编码智能体构建并校验时空 3D 粘土（clay）代理，为下游视频生成提供精确的空间布局、机位运动与多实体动态控制。 | [PDF](https://arxiv.org/abs/2612.07890) |
 | `2026` | **Code-As-Policy Towards Agentic Generative Intelligence (Code-As-Policy Generative)** | Code-As-Policy 提出免训练框架，由具备编程能力的多模态大模型将场景状态与转移规则编译为可执行程序以驱动生成模型。 | [PDF](https://arxiv.org/abs/2612.06940) |
+| `2026` | **OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry** | OmniStage 将独立提供且未对齐的前景主体与背景外观参考直接路由绑定到粗粒度 3D 几何代理，无需易出错的中间关键帧预对齐即可实现可控视频生成。 | [PDF](https://arxiv.org/abs/2612.06925) |
 | `2026` | **InterPlay: Bridging Physical Simulation and Flexible Video Generation** | InterPlay 提出免训练混合动力学框架：由 VLM 智能体决定场景中哪些物体交由物理引擎仿真，再经两阶段条件化由冻结视频模型补全人物、光学等未建模动态。 | [PDF](https://arxiv.org/abs/2612.05419) |
 | `2026` | **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory** | DriveBlox 用代码定义的积木世界同时规范交通参与者与静态场景几何，并引入实例级记忆将缓存视觉 token 绑定到具体实体，提升长程自动驾驶视频生成的控制精度与一致性。 | [PDF](https://arxiv.org/abs/2612.04169) |
 | `2026` | **Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds** | 先构建显式几何脚手架再驱动像素合成，实现持久一致的视频世界。 | [PDF](https://arxiv.org/abs/2612.07009) |
@@ -631,7 +644,9 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **NanoRelive: Interactive Video Replay in Real Time** | NanoRelive 将实拍场景存储为可编辑解析 Gaussian 代理与紧凑 scene tokens，通过单步神经精修实现 43 FPS 实时视角切换、时刻回看与基于代理的物体编辑。 | [PDF](https://arxiv.org/abs/2612.27224) |
 | `2026` | **AuraWorld: An Agent Harness for Self-Evolving Code to World** | 面向自演化代码世界模型的智能体框架（AuraWorld）：从单张参考图出发，编码智能体构建带验证任务代理的可执行世界，并在多轮迭代中审查修复 proxy-video 对以持续微调世界专属视频扩散渲染适配器。 | [PDF](https://arxiv.org/abs/2612.26709) |
+| `2026` | **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** | CSVR 维护持久 3D 代码仿真并向每个机位投影粗着色 RGB 视频，驱动因果 LTX-2.5 渲染器单卡 H800 达 24 FPS 实时输出，系统对比了着色 RGB/白模/结构 proxy 精度与视锥外动作后切视角的一致性。 | [PDF](https://arxiv.org/abs/2612.25010) |
 | `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation** | 用紧凑视觉 DSL 程序统一编码实体身份、位置、运动、时序、叠层与相机运动，经确定性编译栅格化为可预览可编辑控制视频以驱动 LoRA 微调的视频扩散模型。 | [PDF](https://arxiv.org/abs/2612.13678) |
 | `2026` | **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling** | 面向白模代理条件世界渲染与几何记忆训练的多模态多保真度数据集。 | [PDF](https://arxiv.org/abs/2612.11702) |
@@ -662,6 +677,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **RoboForcing: Streaming Action-Conditioned World Models across Embodiments** | RoboForcing 是基于 7,227 小时人机交互视频训练的跨构型流式动作条件视频世界模型（30B 总参 / 2.9B 激活），通过 2D 手部/夹爪投影轨迹与 4 步分块因果蒸馏实现流式生成（作为非代码流式视频世界模型对照）。 | [PDF](https://arxiv.org/abs/2612.28590) |
 | `2026` | **Streaming Code World Model (Streaming CWM)** | CWM 的因果流式实现：报告配置中单 H200 用 5.1 秒生成 0.71 秒视频块，尚非实时交互。 | [Project](https://github.com/TingtingLiao/streaming-code-world-model) |
 | `2025` | **WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling** | 面向实时交互式世界建模的长程几何一致因果流式模型。 | [PDF](https://arxiv.org/abs/2512.14614) |
 | `2025` | **Memory Forcing: Spatio-Temporal Memory for Long-Horizon Interactive Video Generation** | 利用时空记忆强迫机制缓解长时程交互视频漂移的训练方法。 | [PDF](https://arxiv.org/abs/2510.03198) |
@@ -679,6 +695,9 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** | CSVR 维护持久 3D 代码仿真并向每个机位投影粗着色 RGB 视频，驱动因果 LTX-2.5 渲染器单卡 H800 达 24 FPS 实时输出，系统对比了着色 RGB/白模/结构 proxy 精度与视锥外动作后切视角的一致性。 | [PDF](https://arxiv.org/abs/2612.25010) |
+| `2026` | **Object Anchor:Scaling Instance-Centric Generative Video Rendering** | Object Anchor 针对 3D proxy 生成式视频渲染在物体运动与视角重访中的外观漂移问题，为每个物体建立持久空间锚点以维持跨视角、跨时间的实例级外观一致。 | [PDF](https://arxiv.org/abs/2612.14777) |
+| `2026` | **OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry** | OmniStage 将独立提供且未对齐的前景主体与背景外观参考直接路由绑定到粗粒度 3D 几何代理，无需易出错的中间关键帧预对齐即可实现可控视频生成。 | [PDF](https://arxiv.org/abs/2612.06925) |
 | `2026` | **InterPlay: Bridging Physical Simulation and Flexible Video Generation** | InterPlay 提出免训练混合动力学框架：由 VLM 智能体决定场景中哪些物体交由物理引擎仿真，再经两阶段条件化由冻结视频模型补全人物、光学等未建模动态。 | [PDF](https://arxiv.org/abs/2612.05419) |
 | `2026` | **Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics (PhysVideo)** | PhysVideo 构建“仿真—渲染—测量”闭环视频生成智能体，不仅校验仿真程序，还追踪测量渲染视频中的物体运动是否忠实于仿真轨迹，以更少采样次数显著超越仅检查仿真或依赖学习裁判的基线。 | [PDF](https://arxiv.org/abs/2612.03471) |
 | `2026` | **ClayBench: Evaluating Text-to-Clay-to-Video Generation** | ClayBench 面向“文本→粘土 3D 代理（T2C）→视频渲染（C2V）”两阶段管线构建解耦评测基准，分离上游编码智能体 4D 布局失误与下游视频渲染保真失败。 | [PDF](https://arxiv.org/abs/2611.40848) |
@@ -724,7 +743,10 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
 | `2026` | **AuraWorld: An Agent Harness for Self-Evolving Code to World** | 面向自演化代码世界模型的智能体框架（AuraWorld）：从单张参考图出发，编码智能体构建带验证任务代理的可执行世界，并在多轮迭代中审查修复 proxy-video 对以持续微调世界专属视频扩散渲染适配器。 | [PDF](https://arxiv.org/abs/2612.26709) |
+| `2026` | **RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation** | RehearseBot 通过多智能体将观测场景重建为带形式化任务规范的可重置物理沙箱，在真实执行前预演程序、检查安全约束并以快慢同步抑制漂移，在 ManiGuard 上将安全成功率从 11.7% 提升至 68.3%。 | [PDF](https://arxiv.org/abs/2612.24939) |
+| `2026` | **PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents** | PhysAgentGym 构建基于经典力学闭式物理定律的免标注自动验证代码执行环境，校验模型编写的 Python 仿真轨迹，并用验证筛选出的轨迹将 7B 代码模型微调至与前沿大模型持平。 | [PDF](https://arxiv.org/abs/2612.23406) |
 | `2026` | **EvolveWM: Sustaining Continuous World State Evolution in World Models** | 显式分离世界状态演化与视觉生成：通过可执行世界程序在观测中断期间仍按世界时间持续推进状态，经状态-外观 proxy 桥接冻结视频生成器，并由程序/观测双层验证器反馈修正。 | [PDF](https://arxiv.org/abs/2612.20739) |
+| `2026` | **PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery** | PhysCoder 通过智能体算法发现从单目真实视频联合估计几何、物体位姿、相机参数与隐物理属性，自动构建物理落地的可执行仿真环境。 | [PDF](https://arxiv.org/abs/2612.16566) |
 | `2026` | **Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning** | 将语义世界建模与几何重建耦合以从剪辑跳切电影中恢复共享 3D 世界：VLM 通过渲染对比构建初始可编程世界，再结合跨镜头对象身份与场景方向约束及点云/视频补全迭代精修。 | [PDF](https://arxiv.org/abs/2612.16144) |
 | `2026` | **SimNet++: From Real Captures to Physically Interactive Worlds** | 由协同 MLLM 智能体将全部 1,006 个 ScanNet++ 真实多视角扫描重建为可编辑的部件级场景程序（物体、部件、关节与物理属性），并结合部件几何对齐与观测引导的物理精修消除穿模与不稳定。 | [PDF](https://arxiv.org/abs/2612.13621) |
 | `2026` | **Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics (PhysVideo)** | PhysVideo 构建“仿真—渲染—测量”闭环视频生成智能体，不仅校验仿真程序，还追踪测量渲染视频中的物体运动是否忠实于仿真轨迹，以更少采样次数显著超越仅检查仿真或依赖学习裁判的基线。 | [PDF](https://arxiv.org/abs/2612.03471) |
@@ -763,6 +785,8 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **NanoRelive: Interactive Video Replay in Real Time** | NanoRelive 将实拍场景存储为可编辑解析 Gaussian 代理与紧凑 scene tokens，通过单步神经精修实现 43 FPS 实时视角切换、时刻回看与基于代理的物体编辑。 | [PDF](https://arxiv.org/abs/2612.27224) |
+| `2026` | **Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness (CEVR)** | 提出代码作为可执行视觉表示（CEVR）与 Image-to-Code-to-Image 编码智能体 harness，在显式对象、灯光与相机场景程序层实现可验证、可纠错的逼真图像生成。 | [PDF](https://arxiv.org/abs/2612.27210) |
 | `2026` | **Agentic Programming of Articulated Motion for Video Authoring and Editing (Agentic Articulated Motion)** | 由视觉工具辅助的 LLM 智能体将场景布局与铰接角色动作编写为可持久保留的 3D 可执行程序并驱动视频渲染，后续局部编辑直接修改同一程序重渲；附 ComplexMotionIndoors 基准。 | [PDF](https://arxiv.org/abs/2612.25288) |
 | `2026` | **Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans** | 将编码智能体与参考视频模型围绕可验证可编辑 3D 场景程序耦合：把平面图编译为 Depth-UV-Front（DUVF）proxy 视频，配合区域路由参考条件与按持久 3D ID 缓存的对象级回访记忆。 | [PDF](https://arxiv.org/abs/2612.24569) |
 | `2026` | **HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds (HiDream-A1)** | 发布 HiDream-O1-Video 与可编程世界模型 HiDream-A1：后者由编码智能体构建并修改可执行环境（实体状态、物理参数与行为规则），以语义推演引导视频扩散并结合实体锚定 World Memory，同时提出覆盖 38 类 1,064 回合的 API World Bench。 | [PDF](https://arxiv.org/abs/2612.22396) |
@@ -806,6 +830,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 |---|---|---|:-:|
 | `2026` | **AuraWorld: An Agent Harness for Self-Evolving Code to World** | 面向自演化代码世界模型的智能体框架（AuraWorld）：从单张参考图出发，编码智能体构建带验证任务代理的可执行世界，并在多轮迭代中审查修复 proxy-video 对以持续微调世界专属视频扩散渲染适配器。 | [PDF](https://arxiv.org/abs/2612.26709) |
 | `2026` | **WorldMax: Agentic Long Video Generation from a Code World** | 基于持久可执行代码世界的多智能体长视频生成框架（WorldMax）：将条件划分为粗 proxy 视频（几何/运动）、参考图（静态外观）与文本（语义）三通道，并依据 3D 前景重叠确定性推导镜头并行/串行依赖。 | [PDF](https://arxiv.org/abs/2612.25832) |
+| `2026` | **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** | CSVR 维护持久 3D 代码仿真并向每个机位投影粗着色 RGB 视频，驱动因果 LTX-2.5 渲染器单卡 H800 达 24 FPS 实时输出，系统对比了着色 RGB/白模/结构 proxy 精度与视锥外动作后切视角的一致性。 | [PDF](https://arxiv.org/abs/2612.25010) |
 | `2026` | **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (JiT-World)** | JiT-World 将后台编码智能体的按需场景/NPC 程序构建与四步因果流式视频渲染器通过遮挡感知 2D 包围盒相连：引擎在用户到达前异步生成 3D 盒世界与可执行的 NPC 交互程序，投影为 2D 盒条件并结合相机位姿检索的历史片段渲染，且直接用真实视频追踪的 2D 盒轨迹训练，无需配对 3D 网格资产。 | [PDF](https://arxiv.org/abs/2612.22951) |
 | `2026` | **DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation** | 面向自动驾驶的智能体世界模型（DriveVerse）：在共享 harness 中集成 VLM 子智能体、交通执行层与可控多视角视频生成器，结合内层闭环交互与外层经验引导精修，并发布 90 个 Waymo 冲突场景的 DriveVerse Benchmark。 | [PDF](https://arxiv.org/abs/2612.17071) |
 | `2026` | **CS:WM: A Coactive Code World Model for Multi-Agent Environments** | CS:WM 提出面向多智能体环境的协同代码世界模型，将多智能体并发交互的可执行动力学与各观测者视角的视觉渲染解耦，在部分可观测条件下保持跨视角因果一致性。 | [PDF](https://arxiv.org/abs/2612.08155) |
@@ -858,6 +883,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language** | DriveMirror 评测编码智能体从视频与语言构建可执行 Blender 动态驾驶场景的能力，重点检验自车与交通参与者运动分离、交互保真以及视锥外轨迹合理性。 | [PDF](https://arxiv.org/abs/2612.29442) |
 | `2026` | **3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?** | 评测编码智能体能否构建单一可支撑多类活动的功能性 3D 仿真世界：涵盖 49 个整屋场景、14,219 个物体、471 项公开任务与 36,871 项隐藏交互测试，对比人工验证参考世界检验执行结果。 | [PDF](https://arxiv.org/abs/2612.25847) |
 | `2026` | **4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling** | 面向视觉接地可执行 4D 世界建模的编码智能体评测基准（4DCodeArena）：包含 158 项 Blender 任务（79 图生 + 79 视频续写），通过 4,233 项封闭原子检查分离“世界构建”与“世界状态转移”。 | [PDF](https://arxiv.org/abs/2612.22564) |
 | `2026` | **HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds (HiDream-A1)** | 发布 HiDream-O1-Video 与可编程世界模型 HiDream-A1：后者由编码智能体构建并修改可执行环境（实体状态、物理参数与行为规则），以语义推演引导视频扩散并结合实体锚定 World Memory，同时提出覆盖 38 类 1,064 回合的 API World Bench。 | [PDF](https://arxiv.org/abs/2612.22396) |
@@ -892,6 +918,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
 | `2026` | **Agentic Programming of Articulated Motion for Video Authoring and Editing (Agentic Articulated Motion)** | 由视觉工具辅助的 LLM 智能体将场景布局与铰接角色动作编写为可持久保留的 3D 可执行程序并驱动视频渲染，后续局部编辑直接修改同一程序重渲；附 ComplexMotionIndoors 基准。 | [PDF](https://arxiv.org/abs/2612.25288) |
+| `2026` | **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** | CSVR 维护持久 3D 代码仿真并向每个机位投影粗着色 RGB 视频，驱动因果 LTX-2.5 渲染器单卡 H800 达 24 FPS 实时输出，系统对比了着色 RGB/白模/结构 proxy 精度与视锥外动作后切视角的一致性。 | [PDF](https://arxiv.org/abs/2612.25010) |
 | `2026` | **PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization** | 通过多层次三维预演评测智能体视频生成与布局遵循度的基准。 | [PDF](https://arxiv.org/abs/2612.02018) |
 | `2026` | **ClayBench: Evaluating Text-to-Clay-to-Video Generation** | ClayBench 面向“文本→粘土 3D 代理（T2C）→视频渲染（C2V）”两阶段管线构建解耦评测基准，分离上游编码智能体 4D 布局失误与下游视频渲染保真失败。 | [PDF](https://arxiv.org/abs/2611.40848) |
 | `2026` | **ProxyGenBench: Benchmarking Proxy-Guided Video Generation** | ProxyGenBench 通过 60 个场景的 312 项用例系统评测代理引导视频生成的三项协同要求——结构保持、细节补全/伪影修正与多模态条件绑定，揭示 proxy 精细度过高反可能削弱补全能力的权衡。 | [PDF](https://arxiv.org/abs/2611.34457) |
@@ -910,6 +937,8 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence** | WorldAtlas 构建面向世界智能的大规模统一世界生成评测基准，综合检验生成世界在跨视角与跨时间状态持久性、物理动力学一致性及相机/动作控制响应上的表现。 | [PDF](https://arxiv.org/abs/2612.29238) |
+| `2026` | **CSVR: Code as a World Simulator, Video Models as Real-Time Renderers** | CSVR 维护持久 3D 代码仿真并向每个机位投影粗着色 RGB 视频，驱动因果 LTX-2.5 渲染器单卡 H800 达 24 FPS 实时输出，系统对比了着色 RGB/白模/结构 proxy 精度与视锥外动作后切视角的一致性。 | [PDF](https://arxiv.org/abs/2612.25010) |
 | `2026` | **Film World Model: Films as Observations of Executable Worlds** | 将小说到电影生成重构为“可执行世界演化 + 相机观测”：由动态世界图编译统一时间线 3D 模拟器输出各机位 proxy 观测以锚定多镜头外观生成，并提出六维世界持久性评测基准 SceneWorldBench。 | [PDF](https://arxiv.org/abs/2612.24488) |
 | `2026` | **TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation** | TrajPhysBench 先在物理仿真器中编写每个测试用例再生成提示词，使纯文本提示也具备精确物理轨迹族真值，用于捕捉多模态大模型裁判难以发现的运动物理错误。 | [PDF](https://arxiv.org/abs/2612.06538) |
 | `2026` | **WBench-Long: Benchmarking Interactive World Models from Minute to Hour** | 评测分钟至小时级长时程交互世界模型的基准，揭示 2 分钟到 10 分钟的一致性急剧衰减。 | [PDF](https://arxiv.org/abs/2612.05396) |
@@ -951,6 +980,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation** | RehearseBot 通过多智能体将观测场景重建为带形式化任务规范的可重置物理沙箱，在真实执行前预演程序、检查安全约束并以快慢同步抑制漂移，在 ManiGuard 上将安全成功率从 11.7% 提升至 68.3%。 | [PDF](https://arxiv.org/abs/2612.24939) |
 | `2026` | **DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation** | 面向自动驾驶的智能体世界模型（DriveVerse）：在共享 harness 中集成 VLM 子智能体、交通执行层与可控多视角视频生成器，结合内层闭环交互与外层经验引导精修，并发布 90 个 Waymo 冲突场景的 DriveVerse Benchmark。 | [PDF](https://arxiv.org/abs/2612.17071) |
 | `2026` | **EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model** | EleNav 用代码世界模型生成动态电梯社交导航仿真世界训练动作策略，并在实机部署阶段预测行人运动以在执行前修正不安全动作，在 Unitree A2-W 真机电梯大厅实测成功率达 93.3%（56/60）。 | [PDF](https://arxiv.org/abs/2612.07016) |
 | `2026` | **RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?** | 评测编码智能体从单张照片重建物理交互 3D 世界的保真度（RIFT）：基于 88 个真实激光扫描房间的 100 项任务，在 MuJoCo/Isaac Sim/SAPIEN 上评测外观、结构、交互与 Franka 机器人接触操作可用性。 | [PDF](https://arxiv.org/abs/2611.41314) |
@@ -988,6 +1018,7 @@ Sec 7 按**三类证据通道**审视基准——**Channel 1** 观测帧（`o_t`
 
 | 年份 | 论文 | 核心机制与简介 | 链接 |
 |---|---|---|:-:|
+| `2026` | **WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence** | WorldAtlas 构建面向世界智能的大规模统一世界生成评测基准，综合检验生成世界在跨视角与跨时间状态持久性、物理动力学一致性及相机/动作控制响应上的表现。 | [PDF](https://arxiv.org/abs/2612.29238) |
 | `2026` | **TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation** | TrajPhysBench 先在物理仿真器中编写每个测试用例再生成提示词，使纯文本提示也具备精确物理轨迹族真值，用于捕捉多模态大模型裁判难以发现的运动物理错误。 | [PDF](https://arxiv.org/abs/2612.06538) |
 | `2026` | **Real2SimLab: A Unified Platform for Real-to-Simulation Transfer** | Real2SimLab 为 Real-to-Sim 迁移提供统一评测与防污染数据生成平台，运行智能体根据视频编写的仿真程序并调用各基准原生评分器，覆盖 47 个编码智能体与 6 个基准。 | [PDF](https://arxiv.org/abs/2611.34849) |
 | `2026` | **ProxyGenBench: Benchmarking Proxy-Guided Video Generation** | ProxyGenBench 通过 60 个场景的 312 项用例系统评测代理引导视频生成的三项协同要求——结构保持、细节补全/伪影修正与多模态条件绑定，揭示 proxy 精细度过高反可能削弱补全能力的权衡。 | [PDF](https://arxiv.org/abs/2611.34457) |
