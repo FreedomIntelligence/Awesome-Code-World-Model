@@ -2,9 +2,9 @@
 
 [返回文献目录](../../README.zh-CN.md) · [完整题录](../catalogue.md)
 
-完整保留主库 **508 条来源**，收录截止 2026-12-19。本表每条书目只列一次；README 可按不同章节用途重复展示。
+完整保留主库 **522 条来源**，收录截止 2026-12-19。本表每条书目只列一次；README 可按不同章节用途重复展示。
 
-其中 290 条按实际贡献进入repo各part（含明确标注的对照）；其余继续保留。题名、年份与主链接来自同一份主库。
+其中 304 条按实际贡献进入repo各part（含明确标注的对照）；其余继续保留。题名、年份与主链接来自同一份主库。
 
 [Repo各part中的来源](#mapped) · [保留来源与补查队列](#retained) · [Repo核查结果](repo-check.md)
 
@@ -12,13 +12,19 @@
 
 <a id="mapped"></a>
 
-## Repo各part中的来源（290）
+## Repo各part中的来源（304）
 
 | 年份 | 来源 | Repo位置 | 阅读范围 |
 |---|---|---|---|
 | 2026 | <a id="p-2612-29442"></a>[DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](https://arxiv.org/abs/2612.29442) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-29442) |
+| 2026 | <a id="p-2612-29429"></a>[Hybrid Analytic Differentiability for Physics Simulation](https://arxiv.org/abs/2612.29429) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-29429) |
 | 2026 | <a id="p-2612-29238"></a>[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-29238) |
+| 2026 | <a id="p-2612-28941"></a>[LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models](https://arxiv.org/abs/2612.28941) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-28941) |
+| 2026 | <a id="p-2612-28870"></a>[PhyState: From RGB to Physics-Grounded 4D Latent World Models](https://arxiv.org/abs/2612.28870) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-28870) |
+| 2026 | <a id="p-2612-28765"></a>[MosaicPFN: Behavioral Operator Tables for Agent World Modeling](https://arxiv.org/abs/2612.28765) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-28765) |
 | 2026 | <a id="p-2612-28590"></a>[RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://arxiv.org/abs/2612.28590) | [Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-28590) |
+| 2026 | <a id="p-2612-28018"></a>[COMET: Compositional Memory for Temporally Consistent World Models](https://arxiv.org/abs/2612.28018) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-28018) |
+| 2026 | <a id="p-2612-27264"></a>[MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-27264) |
 | 2026 | <a id="p-2612-27224"></a>[NanoRelive: Interactive Video Replay in Real Time](https://arxiv.org/abs/2612.27224) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-27224) |
 | 2026 | <a id="p-2612-27210"></a>[Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness](https://arxiv.org/abs/2612.27210) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-27210) |
 | 2026 | <a id="p-2612-26709"></a>[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://arxiv.org/abs/2612.26709) | [Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-26709) |
@@ -36,17 +42,21 @@
 | 2026 | <a id="p-2612-20739"></a>[EvolveWM: Sustaining Continuous World State Evolution in World Models](https://arxiv.org/abs/2612.20739) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-20739) |
 | 2026 | <a id="p-2612-20635"></a>[ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic](https://arxiv.org/abs/2612.20635) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-20635) |
 | 2026 | <a id="p-2612-19738"></a>[CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication](https://arxiv.org/abs/2612.19738) | [Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-19738) |
+| 2026 | <a id="p-2612-17324"></a>[PhysHow: Grounding Procedural Knowledge into Physical Experience](https://arxiv.org/abs/2612.17324) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-17324) |
 | 2026 | <a id="p-2612-17071"></a>[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-17071) |
 | 2026 | <a id="p-2612-16566"></a>[PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery](https://arxiv.org/abs/2612.16566) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-16566) |
 | 2026 | <a id="p-2612-16144"></a>[Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning](https://arxiv.org/abs/2612.16144) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-16144) |
 | 2026 | <a id="p-2612-14777"></a>[Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777) | [Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-14777) |
 | 2026 | <a id="p-2612-13678"></a>[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-13678) |
 | 2026 | <a id="p-2612-13621"></a>[SimNet++: From Real Captures to Physically Interactive Worlds](https://arxiv.org/abs/2612.13621) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-13621) |
+| 2026 | <a id="p-2612-11712"></a>[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-11712) |
 | 2026 | <a id="p-2612-11499"></a>[HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-18/README.md#p-2612-11499) |
+| 2026 | <a id="p-2612-11280"></a>[Programmatic Discovery of Physical Dynamics](https://arxiv.org/abs/2612.11280) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-11280) |
 | 2026 | <a id="p-2612-11222"></a>[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-11222) |
 | 2026 | <a id="p-2612-10888"></a>[ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](https://arxiv.org/abs/2612.10888) | [Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-10888) |
 | 2026 | <a id="p-2612-10470"></a>[RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](https://arxiv.org/abs/2612.10470) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-19/README.md#p-2612-10470) |
 | 2026 | <a id="p-2612-10326"></a>[From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-10326) |
+| 2026 | <a id="p-2612-10313"></a>[PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation](https://arxiv.org/abs/2612.10313) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-10313) |
 | 2026 | <a id="p-2612-07890"></a>[CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-07890) |
 | 2026 | <a id="p-2612-07016"></a>[EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 7](../../README.zh-CN.md#papers-sec-07) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-07016) |
 | 2026 | <a id="p-2612-06940"></a>[Code-As-Policy Towards Agentic Generative Intelligence](https://arxiv.org/abs/2612.06940) | [Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-06940) |
@@ -57,6 +67,10 @@
 | 2026 | <a id="p-2612-08155"></a>[CS:WM: A Coactive Code World Model for Multi-Agent Environments](https://arxiv.org/abs/2612.08155) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 4](../../README.zh-CN.md#papers-sec-04)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-08155) |
 | 2026 | <a id="p-2612-04169"></a>[DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory](https://arxiv.org/abs/2612.04169) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-04169) |
 | 2026 | <a id="p-2612-03471"></a>[Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](https://arxiv.org/abs/2612.03471) | [Sec 5](../../README.zh-CN.md#papers-sec-05)、[Sec 6](../../README.zh-CN.md#papers-sec-06) | [完整摘要](ingestion/2026-12-14/README.md#p-2612-03471) |
+| 2026 | <a id="p-2612-01249"></a>[Code World Models: Architectures, Capabilities, and Evaluation](https://arxiv.org/abs/2612.01249) | [Sec 2](../../README.zh-CN.md#papers-sec-02) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-01249) |
+| 2026 | <a id="p-2612-00969"></a>[WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image](https://arxiv.org/abs/2612.00969) | [Sec 3](../../README.zh-CN.md#papers-sec-03)、[Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-00969) |
+| 2026 | <a id="p-2612-00846"></a>[ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis](https://arxiv.org/abs/2612.00846) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-00846) |
+| 2026 | <a id="p-2612-00794"></a>[ProxyCam: Extreme-View Video Reshooting with Proxy Representation](https://arxiv.org/abs/2612.00794) | [Sec 5](../../README.zh-CN.md#papers-sec-05) | [完整摘要](ingestion/2026-12-19-b/README.md#p-2612-00794) |
 | 2026 | <a id="p-google2026astraverse"></a>[Astraverse: Programming Worlds](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/) | [Sec 2](../../README.zh-CN.md#papers-sec-02) | [官方项目页](ingestion/2026-12-11/README.md#p-google2026astraverse) |
 | 2026 | <a id="p-2612-15470"></a>[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470) | [Sec 4](../../README.zh-CN.md#papers-sec-04) | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-15470) |
 | 2026 | <a id="p-2612-15307"></a>[WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | [Sec 6](../../README.zh-CN.md#papers-sec-06) | [摘要摘句初筛](ingestion/2026-12-11/README.md#p-2612-15307) |

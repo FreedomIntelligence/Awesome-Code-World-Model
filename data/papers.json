@@ -17442,6 +17442,536 @@
       "summary": "Streaming action-conditioned MoE video world model (30B total / 2.9B active) trained on 7,227 hours of human and robot videos via projected 2D hand/gripper trajectories and 4-step block-causal consistency distillation.",
       "alias": "RoboForcing",
       "evidence_notes": "Retained as a non-code streaming video world model comparator; distilled 4-step generator outperforms its 40-step causal teacher by +0.45 dB median PSNR."
+    },
+    {
+      "id": "2612.28941",
+      "citation_key": "cwm_2612_28941",
+      "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+      "authors": [
+        "Meihao Fan",
+        "Yuanlong Larry Di",
+        "Hongyang Cheng",
+        "Sicheng Hu",
+        "Weimin Ouyang",
+        "YuTong Chen",
+        "Hao Jiang",
+        "Gyeryung Oh",
+        "Yijie Xu",
+        "Peterson Co",
+        "Shaolei Zhang",
+        "Yuan Zhang",
+        "Shiji Zhou",
+        "Fangyuan Zhao",
+        "Rui Ma",
+        "Ju Fan",
+        "Zhongxia Zhao",
+        "Huajie Tan",
+        "Shanghang Zhang"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-17",
+      "source_url": "https://arxiv.org/abs/2612.28941",
+      "arxiv_id": "2612.28941",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": null,
+      "scope": "benchmark",
+      "code_roles": [],
+      "tags": [
+        "benchmark",
+        "state-memory",
+        "interaction-induced-state",
+        "video-world-model"
+      ],
+      "summary": "Benchmarks interaction-induced state memory in action-conditioned video world models across 1,947 instances and 53 task categories, separating target-revelation failures from historical state-recovery errors under extended histories and interference.",
+      "alias": "LotusTea-Bench",
+      "evidence_notes": "1,947 instances across 53 categories supporting Text Control, Direct Action, and Visual Signals; across 15 VWM settings, highest Memory Score stays below 55."
+    },
+    {
+      "id": "2612.29429",
+      "citation_key": "cwm_2612_29429",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "authors": [
+        "Eliot Xing",
+        "Eric Heiden",
+        "Miles Macklin"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-17",
+      "source_url": "https://arxiv.org/abs/2612.29429",
+      "arxiv_id": "2612.29429",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "differentiable-physics",
+        "mujoco-warp",
+        "implicit-differentiation",
+        "gpu-simulation"
+      ],
+      "summary": "Introduces hybrid analytic differentiability for GPU-batched MuJoCo Warp, combining implicit differentiation of converged constraint solves (constant memory) with autodiff and custom analytic tree derivatives without altering forward dynamics.",
+      "alias": "Hybrid Analytic Differentiability",
+      "evidence_notes": "Implements an opt-in backward pass in MuJoCo Warp for initial-value problems, trajectory optimization, and system identification without ad-hoc forward smoothing."
+    },
+    {
+      "id": "2612.27264",
+      "citation_key": "cwm_2612_27264",
+      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+      "authors": [
+        "Qi Zhu",
+        "Deyi Ji",
+        "Hanjie Xu",
+        "Jun Liao",
+        "Lingyu Lu",
+        "Haowei Wang",
+        "Siqi Li",
+        "Pei Liu",
+        "Kaiwen Zheng",
+        "Shuo Wang",
+        "Chengji Qiu",
+        "Shanwen Tan",
+        "Qiqi Wang",
+        "Yuxiang Xu",
+        "Xin Zhang",
+        "Zihao Xie",
+        "Jiale Yang",
+        "Yixiang Zhou",
+        "Dayi Zhu",
+        "Yifan Ye",
+        "Cheng Chen",
+        "Jiayi Ji",
+        "Shaofeng Zhang",
+        "Zhihang Zhong",
+        "Xue Yang",
+        "Yan Wang",
+        "Tianrun Chen"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-16",
+      "source_url": "https://arxiv.org/abs/2612.27264",
+      "arxiv_id": "2612.27264",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "3d-gaussian-splatting",
+        "geometric-memory",
+        "navigable-world",
+        "reconstruction-native"
+      ],
+      "summary": "Reconstruction-native world model unifying panoramic initialization, semantic reasoning, exploratory navigation, geometric-memory view expansion, and outlier-corrected 3D Gaussian Splatting for persistent real-time navigable 3D worlds.",
+      "alias": "MoWorld-1.5",
+      "evidence_notes": "Pipeline combines MoPano-360, MoLM, MoNav, geometric-memory world generation, and MoSpace 3DGS reconstruction."
+    },
+    {
+      "id": "2612.28765",
+      "citation_key": "cwm_2612_28765",
+      "title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+      "authors": [
+        "Hongjun Xu",
+        "Jiaxin Bai"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-17",
+      "source_url": "https://arxiv.org/abs/2612.28765",
+      "arxiv_id": "2612.28765",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "rule-induction",
+        "operator-tables",
+        "in-context-world-model",
+        "compositional-generalization"
+      ],
+      "summary": "Prior-data fitted network that represents each object's finite local transition rule as a behavioral operator table, inferring interaction graphs and reusable per-object rules from partial traces in one forward pass.",
+      "alias": "MosaicPFN",
+      "evidence_notes": "Achieves 0.3749 mean NLL vs. 1.0070 for strongest external learned baseline across 16 cells, improving target prediction in all four transfer domains."
+    },
+    {
+      "id": "2612.28018",
+      "citation_key": "cwm_2612_28018",
+      "title": "COMET: Compositional Memory for Temporally Consistent World Models",
+      "authors": [
+        "Jing Gao",
+        "Wei Wang",
+        "Xuecheng Nie",
+        "Luoqi Liu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-17",
+      "source_url": "https://arxiv.org/abs/2612.28018",
+      "arxiv_id": "2612.28018",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "spatial-memory",
+        "compositional-memory",
+        "revisit-consistency",
+        "video-world-model"
+      ],
+      "summary": "Constructs compositional spatial memories from historical observations and predicts target-view memories injected via memory attention into a DiT backbone to preserve local detail and global consistency across long-horizon revisits.",
+      "alias": "COMET",
+      "evidence_notes": "Evaluated on Minecraft long-horizon exploration revisits and real-world scenes."
+    },
+    {
+      "id": "2612.28870",
+      "citation_key": "cwm_2612_28870",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "authors": [
+        "Yuqun Wu",
+        "Vikram Voleti",
+        "Mallikarjun Byrasandra Ramalinga Reddy",
+        "Henry Che",
+        "Wei Cao",
+        "Derek Hoiem",
+        "Shenlong Wang",
+        "Shimon Vainer",
+        "Mark Boss"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-17",
+      "source_url": "https://arxiv.org/abs/2612.28870",
+      "arxiv_id": "2612.28870",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "4d-latent-world-model",
+        "point-tracks",
+        "collision-forecasting",
+        "mpc"
+      ],
+      "summary": "Forecasts physics-grounded 4D futures from single RGB frames in a compact 4D-supervised latent space, decoding future 3D point tracks, velocities, and collisions rather than pixels for downstream MPC.",
+      "alias": "PhyState",
+      "evidence_notes": "Shows 4D supervision outperforms RGB reconstruction for forecasting latents; beats video-generation baseline on real-world rope manipulation MPC."
+    },
+    {
+      "id": "2612.01249",
+      "citation_key": "cwm_2612_01249",
+      "title": "Code World Models: Architectures, Capabilities, and Evaluation",
+      "authors": [
+        "Yuqi Li",
+        "Zike Wu",
+        "Junming Liu",
+        "Huiran Duan",
+        "Jizhong Xiao",
+        "Renjie Liao",
+        "Yingli Tian",
+        "Hao Wu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-01",
+      "source_url": "https://arxiv.org/abs/2612.01249",
+      "arxiv_id": "2612.01249",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": null,
+      "scope": "survey",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "survey",
+        "code-world-model",
+        "taxonomy",
+        "evaluation"
+      ],
+      "summary": "Survey of code world models coupling executable representations with generative video, organizing the field around six responsibilities assigned to code, comparing trade-offs against learned-transition models, and mapping benchmarks to failure attribution.",
+      "alias": "Code World Models Survey",
+      "evidence_notes": "Concurrent CWM survey by Yuqi Li et al.; grounds task-dependent trade-offs via Coda-DaVinci and PairedStateBench."
+    },
+    {
+      "id": "2612.00969",
+      "citation_key": "cwm_2612_00969",
+      "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image",
+      "authors": [
+        "Lifu Wei",
+        "Songhe Wang",
+        "Shixun Huang",
+        "Siyuan Chen",
+        "Heng Zhang",
+        "Weijia Zeng",
+        "Caoliwen Wang",
+        "Yuyang Wang",
+        "Kwang Moo Yi",
+        "Chuang Gan",
+        "Bo Dong",
+        "Xiao Cui",
+        "Chao Liu",
+        "David J. Miller",
+        "Peter Yichen Chen"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-01",
+      "source_url": "https://arxiv.org/abs/2612.00969",
+      "arxiv_id": "2612.00969",
+      "review_depth": "abstract",
+      "reviewed_version": "v2",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "physics-simulator",
+        "proxy-rendering",
+        "3d-anchors",
+        "entity-memory"
+      ],
+      "summary": "Turns a single real image into action-controllable robot interaction videos by simulating task-relevant objects in a physics engine and rendering them with a foundation video model grounded by 3D anchors, entity-centric memory, and cross-view attention.",
+      "alias": "WorldLifter",
+      "evidence_notes": "Bridges partial physical simulation with video rendering without full-scene 3D reconstruction; improves downstream real-world robot policies."
+    },
+    {
+      "id": "2612.11280",
+      "citation_key": "cwm_2612_11280",
+      "title": "Programmatic Discovery of Physical Dynamics",
+      "authors": [
+        "Dennis G. Wilson",
+        "Robert Tjarko Lange",
+        "Aravinth Kulanthaivelu",
+        "Stefania Druga"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-07",
+      "source_url": "https://arxiv.org/abs/2612.11280",
+      "arxiv_id": "2612.11280",
+      "review_depth": "abstract",
+      "reviewed_version": "v2",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "programmatic-regression",
+        "physics-discovery",
+        "scientific-simulation",
+        "coding-agent"
+      ],
+      "summary": "Introduces programmatic regression and AutoSim, where coding agents write, execute, and iteratively revise readable physical simulation programs against empirical measurements, achieving lowest median terminal error on 9 of 20 physical datasets.",
+      "alias": "AutoSim",
+      "evidence_notes": "Manual audit confirms generated solvers implement inspectable physical terms and numerical schemes; lowest median terminal error on 9/20 physical datasets."
+    },
+    {
+      "id": "2612.11712",
+      "citation_key": "cwm_2612_11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei",
+        "Jianwen Xie",
+        "Yaoyao Liu",
+        "Jieneng Chen",
+        "Alan Yuille"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-07",
+      "source_url": "https://arxiv.org/abs/2612.11712",
+      "arxiv_id": "2612.11712",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "3d-program-synthesis",
+        "feedforward-vlm",
+        "execution-rl",
+        "benchmark"
+      ],
+      "summary": "Trains a vision-language model via SFT and hierarchical execution-grounded RL on 617K image-3D-code triplets (GeoFunc language, CAS-600K) to generate general-purpose editable 3D programs in a single forward pass, matching agent loops at ~200x lower cost.",
+      "alias": "Code Any Shape",
+      "evidence_notes": "Introduces GeoFunc, CAS-600K (617K triplets across 19.8K categories), and CAS-Bench; matches iterative render-and-compare agents at ~200x lower cost."
+    },
+    {
+      "id": "2612.10313",
+      "citation_key": "cwm_2612_10313",
+      "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+      "authors": [
+        "Jinpeng Xue",
+        "Yanqi Bao",
+        "Jing Huo",
+        "Zhengqing Chen",
+        "Kai Chen",
+        "Jieqi Shi",
+        "Yang Gao"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-07",
+      "source_url": "https://arxiv.org/abs/2612.10313",
+      "arxiv_id": "2612.10313",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "vibeworlding",
+      "scope": "core",
+      "code_roles": [
+        "transition",
+        "observation"
+      ],
+      "tags": [
+        "agentic-3d-scene",
+        "policy-in-the-loop",
+        "constrained-editing",
+        "embodied-navigation"
+      ],
+      "summary": "Policy-in-the-loop agentic 3D scene generation combining difficulty-aware structured scene planning, execution-grounded rollout diagnosis (standard vs. oracle), and constrained local scene editing to improve embodied navigation training efficiency.",
+      "alias": "PAGen",
+      "evidence_notes": "Avoids full-scene regeneration via constrained local editing guided by policy rollout diagnosis across HM3D V1/V2 and HSSD."
+    },
+    {
+      "id": "2612.00794",
+      "citation_key": "cwm_2612_00794",
+      "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+      "authors": [
+        "Seonggwan Ko",
+        "Cunjian Chen",
+        "Tien-Tsin Wong"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-01",
+      "source_url": "https://arxiv.org/abs/2612.00794",
+      "arxiv_id": "2612.00794",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "code_as_world",
+      "scope": "core",
+      "code_roles": [
+        "observation"
+      ],
+      "tags": [
+        "proxy-rendering",
+        "3d-primitives",
+        "camera-control",
+        "video-reshooting"
+      ],
+      "summary": "Uses an MLLM to construct coarse animated 3D-primitive proxies from source video and renders source/target proxy trajectories to LoRA-condition a video model for extreme-viewpoint video reshooting and controlled completion of revealed regions.",
+      "alias": "ProxyCam",
+      "evidence_notes": "Analyzes how proxy simplification, perturbation, and proxy completion affect extreme-view camera control and newly revealed content."
+    },
+    {
+      "id": "2612.17324",
+      "citation_key": "cwm_2612_17324",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "authors": [
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "Evans Han",
+        "Haowen Zhou",
+        "Sean Wu",
+        "Joshua B. Tenenbaum",
+        "Zhanpeng He",
+        "James Zou",
+        "Jiajun Wu"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.17324",
+      "arxiv_id": "2612.17324",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "procedural-grounding",
+        "fail-to-pass-verification",
+        "simulation-authoring",
+        "embodied-skills"
+      ],
+      "summary": "Grounds written procedural guides into verified executable simulation environments (PhysHow-Studio, 500 environments) where coding agents author scenes, safety-constrained subgoals, and physical interaction rules until passing automated physical fail-to-pass checks.",
+      "alias": "PhysHow",
+      "evidence_notes": "Achieves >90% physical validity across 500 environments; raises unseen-task agentic policy success from 25.0% to 37.5% and improves real-world tube insertion."
+    },
+    {
+      "id": "2612.00846",
+      "citation_key": "cwm_2612_00846",
+      "title": "ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis",
+      "authors": [
+        "Makoto Sato",
+        "Nobuaki Fukuchi",
+        "Kei Kase"
+      ],
+      "year": 2026,
+      "first_public_date": "2026-12-01",
+      "source_url": "https://arxiv.org/abs/2612.00846",
+      "arxiv_id": "2612.00846",
+      "review_depth": "abstract",
+      "reviewed_version": "v1",
+      "reviewed_on": "2026-12-19",
+      "metadata_checked_on": "2026-12-19",
+      "section": "worldcoder",
+      "scope": "core",
+      "code_roles": [
+        "transition"
+      ],
+      "tags": [
+        "coding-agent",
+        "tamp-program-synthesis",
+        "demonstration-generation",
+        "code-archive"
+      ],
+      "summary": "Orchestrated coding agents synthesize reusable task-and-motion-planning (TAMP) programs—task models, predicate tests, motion samplers, and trajectory checkers—from language and simulator state to generate demonstrations without further LLM calls.",
+      "alias": "ORCAs",
+      "evidence_notes": "92.7% mean program success on LIBERO-PRO; generates 1,000 demonstrations/task in ~110 min with 85% mean real-world policy success."
     }
   ]
 }

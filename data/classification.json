@@ -6527,6 +6527,179 @@
       "evidence_depth": "abstract",
       "annotated_on": "2026-12-19",
       "unassigned_group": "comparator"
+    },
+    {
+      "id": "2612.28941",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.28941"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19",
+      "unassigned_group": "benchmark",
+      "benchmark_target": "video_wm"
+    },
+    {
+      "id": "2612.29429",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.29429"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.27264",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.27264"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.28765",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.28765"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.28018",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.28018"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.28870",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.28870"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.01249",
+      "coarse_family": null,
+      "coarse_family_label": "Unassigned / 未归类",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.01249"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19",
+      "unassigned_group": "survey",
+      "comparison": "Organizes code world models around six roles assigned to executable code (rules/discrete state, physical/kinematic simulation, scene proxies, verification/gating, persistence/memory, and authoring) alongside task-dependent case studies and failure attribution. Our survey formalizes the two-timescale operational contract across state substrates, executable dynamics, neural rendering, and guarded writeback with a 500+-source bilingual taxonomy.",
+      "comparison_zh": "该同期综述按代码承担的六类职责（规则状态、物理仿真、场景代理、验证门控、持久记忆与世界构建）梳理代码世界模型并讨论失败归因；本综述侧重形式化双时间尺度操作契约（状态载体、可执行动力学、神经渲染与门控回写）及 B1–B4 分层评测体系。"
+    },
+    {
+      "id": "2612.00969",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.00969"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.11280",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.11280"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.11712",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.11712"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.10313",
+      "coarse_family": "vibeworlding",
+      "coarse_family_label": "VibeWorlding-type · Agentic 3D World Construction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.10313"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.00794",
+      "coarse_family": "code_as_world",
+      "coarse_family_label": "Code-as-World-type · Whitebox Worlds + Generative Rendering",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.00794"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.17324",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.17324"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
+    },
+    {
+      "id": "2612.00846",
+      "coarse_family": "worldcoder",
+      "coarse_family_label": "WorldCoder-type · Programmatic Dynamics / World Program Induction",
+      "source_provenance": "arxiv_peer_audit_2026-12-19-b",
+      "assignment_status": "provisional",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.00846"
+      ],
+      "evidence_depth": "abstract",
+      "annotated_on": "2026-12-19"
     }
   ]
 }
